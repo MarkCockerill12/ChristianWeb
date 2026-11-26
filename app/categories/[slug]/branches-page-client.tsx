@@ -7,7 +7,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { TopicPage } from "@/components/topic-page"
 import { useTopicPage } from "@/components/topic-context"
 import { BranchingTimeline } from "@/components/branching-timeline"
-import { branchBeliefs, branchBeliefMap, branchTimeline } from "@/topics/branches"
+import { branchBeliefs, branchBeliefMap, branchMembers, branchTimeline } from "@/topics/branches"
 import type { Topic } from "@/topics/types"
 
 const iconMap = { BookOpen, Clock, Heart, ExternalLink, CheckCircle2, Users } as const
@@ -110,6 +110,35 @@ function TimelineCard() {
   )
 }
 
+/** Membership figure beside the date; opens to show what the figure counts and where it comes from. */
+function MembersBadge({ count, detail, sources }: (typeof branchMembers)[string]) {
+  return (
+    <details className="group text-xs">
+      <summary className="inline-flex cursor-pointer list-none items-center gap-1 rounded-full bg-slate-100 px-2.5 py-0.5 font-semibold text-slate-700 shadow-xs [&::-webkit-details-marker]:hidden">
+        <Users className="h-3 w-3" aria-hidden />
+        <span>{count}</span>
+        <span className="sr-only">members: show details</span>
+      </summary>
+      <div className="mt-1.5 max-w-xl rounded-lg border bg-white p-2.5 text-[13px] leading-relaxed text-slate-700 shadow-sm">
+        <p className="m-0">{detail}</p>
+        {sources.length > 0 && (
+          <p className="m-0 mt-1 text-[12px] text-slate-500">
+            Source{sources.length > 1 ? "s" : ""}:{" "}
+            {sources.map((src, i) => (
+              <React.Fragment key={src.url}>
+                {i > 0 && "; "}
+                <a href={src.url} target="_blank" rel="noopener noreferrer" className="underline">
+                  {src.label}
+                </a>
+              </React.Fragment>
+            ))}
+          </p>
+        )}
+      </div>
+    </details>
+  )
+}
+
 interface BranchesPageClientProps {
   readonly category: Topic
 }
@@ -128,14 +157,18 @@ export default function BranchesPageClient({ category }: BranchesPageClientProps
   // Each branch card sits on a vertical timeline rail with its own date marker.
   const renderSubtopicWrapper = useCallback((sub: { id: string }, card: React.ReactNode) => {
     const date = branchTimeline.find((t) => t.id === sub.id)?.date
+    const members = branchMembers[sub.id]
     return (
       <div className="relative">
         <div className="absolute -left-[22px] sm:-left-[28px] top-6 w-3.5 h-3.5 rounded-full border-2 border-white shadow-md bg-purple-600 z-10" />
-        {date && (
-          <div className="mb-2">
-            <span className="bg-purple-100 text-purple-800 font-bold px-2.5 py-0.5 rounded-full text-xs shadow-xs">
-              {date}
-            </span>
+        {(date || members) && (
+          <div className="mb-2 flex flex-wrap items-start gap-2">
+            {date && (
+              <span className="bg-purple-100 text-purple-800 font-bold px-2.5 py-0.5 rounded-full text-xs shadow-xs">
+                {date}
+              </span>
+            )}
+            {members && <MembersBadge {...members} />}
           </div>
         )}
         {card}

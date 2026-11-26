@@ -3,7 +3,7 @@
 import { Figure } from "@/components/visuals/figure"
 import { useMemo, useState } from "react"
 
-import { branchBeliefMap, branchBeliefs, branches, branchTimeline } from "@/topics/branches"
+import { branchBeliefMap, branchBeliefs, branchMembers, branches, branchTimeline } from "@/topics/branches"
 import { StackedBar } from "@/components/visuals/charts"
 import { CompareTable, Toggle, VisualCard } from "@/components/visuals/kit"
 import { useTopicPage } from "@/components/topic-context"
@@ -22,6 +22,7 @@ function useBranches() {
           id: s.id,
           title: s.title,
           date: branchTimeline.find((t) => t.id === s.id)?.date ?? "",
+          members: branchMembers[s.id]?.count ?? "",
           beliefs: branchBeliefMap[s.id],
         })),
     [],
@@ -33,21 +34,23 @@ function Matrix() {
   return (
     <VisualCard
       title="The branches compared"
-      subtitle="The five markers shown on each branch below, in one table. Sort by any column, or filter to find the traditions that share a position."
-      note="Yes or no on each marker is a simplification of the fuller descriptions in each section."
+      subtitle="The five markers shown on each branch below, with each branch's approximate membership, in one table. Sort by any column, or filter to find the traditions that share a position."
+      note="Yes or no on each marker is a simplification of the fuller descriptions in each section. Membership figures are approximate and counted differently by each church (some include baptised children); open the figure on a branch below for its source."
     >
       <CompareTable
-        minWidth="56rem"
+        minWidth="62rem"
         compact
         searchable
         columns={[
           { key: "title", label: "Branch" },
           { key: "date", label: "Origin", numeric: true },
+          { key: "members", label: "Members" },
           ...branchBeliefs.map((b) => ({ key: b.key, label: b.label })),
         ]}
         rows={rows.map((r) => ({
           title: r.title,
           date: r.date,
+          members: r.members,
           ...Object.fromEntries(branchBeliefs.map((b) => [b.key, r.beliefs[b.key] ? "@yes" : "@no"])),
         }))}
       />

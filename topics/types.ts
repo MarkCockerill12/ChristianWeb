@@ -55,6 +55,10 @@ export interface Topic {
   /** Topics to read next, resolved to what the page needs to link to them. */
   relatedTopics?: ReadonlyArray<{ id: string; title: string; description: string }>
   timeline?: TimelineEvent[]
+  /** Short note shown above the sections, in the style of a chart note. */
+  sectionsNote?: string
+  /** Draws a decorative line down the left of the sections. */
+  sectionRail?: boolean
   subtopics?: Array<{
     id: string
     title: string

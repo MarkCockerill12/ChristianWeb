@@ -99,7 +99,7 @@ The principle of "Scripture interprets Scripture" means that an apparent contrad
 
 <?viz contradictions/genealogies?>
 
-**See also:** [Lineage of King David (Prophecy)](/categories/prophecy#section-lineage-david), [Jewish Objections to Jesus as Messiah (Other Religions)](/categories/religions#section-jewish-objections).
+**See also:** [Lineage of King David (Prophecy)](/categories/prophecy#section-lineage-david), [Jewish Objections to Jesus as Messiah (Prophecy)](/categories/prophecy#section-jewish-objections).
 `,
     },
     {

@@ -159,7 +159,7 @@ Response: Early church writings show Trinitarian thinking from the apostolic per
 
 **Malachi 3:1** has the LORD saying he will send his messenger, and then "the Lord you are seeking will come to his temple", the sender and the coming one both being the Lord[^73].
 
-**See also:** [Jewish Objections to Jesus as Messiah (Other Religions)](/categories/religions#section-jewish-objections).
+**See also:** [Jewish Objections to Jesus as Messiah (Prophecy)](/categories/prophecy#section-jewish-objections).
 `,
     },
     {

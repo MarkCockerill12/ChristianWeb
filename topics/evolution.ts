@@ -543,6 +543,34 @@ Christians may differ on the age of the earth. The historicity of Adam stands on
 `
     },
     {
+      id: "case-for-creation",
+      title: "The Case for Creation: The Evidence Offered, in One Place",
+      tags: ["Evolution", "Views"],
+      content: `
+Readers often ask whether the evidence for creation is simply missing from discussions like this one. It is not missing, but it is spread across the sections below, each time beside the scientific response. This section gathers it in one place and says plainly how each kind of evidence stands[^2].
+
+The evidence offered falls into two very different kinds, and much confusion comes from running them together. The first is evidence that the universe and life have a Creator. Every Christian view of origins shares it, including evolutionary creation. The second is evidence that the earth is young and that living things were made separately rather than descended from common ancestors. Only young earth creationism needs it.
+
+**1. Evidence for a Creator.** This is where the case is strongest, and none of it is evidence against evolution.
+
+*   **The universe had a beginning and is finely tuned.** Mainstream cosmology dates the universe to 13.8 billion years, and its physical constants fall within narrow ranges that permit life. These are the bases of the cosmological and fine-tuning arguments, set out in [Fine Tuning](/categories/fine-tuning).
+*   **The origin of life is unexplained.** No accepted mechanism takes chemistry to the first self-replicating system, and the leading RNA-world framework faces unresolved difficulties ([Where Naturalistic Explanation Runs Out](/categories/evolution#section-origin-of-life))[^416][^417].
+*   **Intelligent design.** Michael Behe argues that some molecular machines are irreducibly complex, and Stephen Meyer that the Cambrian explosion and the information in DNA require a designing intelligence[^315][^324][^326]. Mainstream biologists reply that these features have plausible evolutionary pathways, and the arguments are not accepted in the scientific literature ([Arguments Against Evolution](/categories/evolution#section-objections-to-evolution))[^327]. Even if they succeed, they point to design, not to a young earth; Behe himself accepts common descent[^61].
+
+**2. Evidence for a young earth and separate creation.** Young earth scientists offer specific evidence, all of which is examined on this page:
+
+*   **Helium in zircons** that has not had time to leak out, from the RATE project[^141][^142].
+*   **Carbon-14 in coal and diamonds** that should contain none[^144][^145].
+*   **Soft tissue in dinosaur bones**, reported by Mary Schweitzer from 2005[^83][^84].
+*   **Wrong ages from young rocks**, such as Steven Austin's millions-of-years dates for the 1986 lava dome at Mount St Helens[^124][^125].
+*   **The magnetic field and ocean salt** as clocks that would run out over billions of years[^81].
+
+Each has a published response: the zircon diffusion model, contamination and instrument background, iron preserving tissue, a laboratory method used below its stated limit, and assumptions about constant rates ([How Old Is the Earth?](/categories/evolution#section-age-of-the-earth), [Radiometric Dating: Christian Responses](/categories/evolution#section-radiometric-dating-responses))[^81][^82]. Answers in Genesis itself asks creationists to stop using several older arguments, such as moon dust[^85]. The RATE team accepted that the earth's rocks record more than 500 million years of decay at today's rates and proposed a miraculous acceleration to fit them into a young earth[^139].
+
+**How it stands.** No line of evidence for a young earth or for separate creation is accepted by mainstream geology or biology, and young earth scientists themselves often say so. Todd Wood, a young earth biologist, wrote that there is evidence for evolution, "gobs and gobs of it", and Kurt Wise said he would remain a creationist even if all the evidence turned against it, because that is what he takes Scripture to teach[^88][^86]. So the answer is that the evidence was not left out: the scientific evidence favours an old earth and common descent, the case for a young earth rests on a reading of Genesis, and the case for a Creator rests on the beginning of the universe, fine-tuning and the origin of life, which every Christian view shares.
+`
+    },
+    {
       id: "objections-to-evolution",
       title: "Arguments Against Evolution: Which Hold and Which Do Not",
       tags: ["Evolution"],

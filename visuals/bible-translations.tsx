@@ -9,18 +9,18 @@ import { cn } from "@/lib/utils"
 
 /* Positions follow each translation's stated method. */
 const SPECTRUM = [
-  { v: "LSB", at: 4, method: "Word for word", year: "2021", base: "Critical text", by: "The Master's Seminary" },
-  { v: "NASB", at: 8, method: "Word for word", year: "1971, revised 1995 and 2020", base: "Critical text", by: "Lockman Foundation" },
-  { v: "KJV", at: 14, method: "Word for word", year: "1611", base: "Textus Receptus", by: "47 Church of England scholars" },
-  { v: "NKJV", at: 17, method: "Word for word", year: "1982", base: "Textus Receptus", by: "Thomas Nelson" },
-  { v: "ESV", at: 24, method: "Essentially literal", year: "2001", base: "Critical text", by: "Crossway" },
-  { v: "NRSV", at: 30, method: "As literal as possible, as free as necessary", year: "1989, revised 2021", base: "Critical text", by: "National Council of Churches" },
-  { v: "CSB", at: 44, method: "Optimal equivalence", year: "2017", base: "Critical text", by: "Holman / Lifeway" },
-  { v: "NET", at: 49, method: "Middle, with extensive notes", year: "2005", base: "Critical text, with 60,932 notes", by: "Biblical Studies Press" },
-  { v: "NIV", at: 56, method: "Balanced, leaning thought for thought", year: "1978, revised 2011", base: "Critical text", by: "Committee on Bible Translation" },
-  { v: "NLT", at: 73, method: "Thought for thought", year: "1996, revised 2004", base: "Critical text", by: "Tyndale House" },
-  { v: "GNT", at: 79, method: "Thought for thought", year: "1976", base: "Critical text", by: "American Bible Society" },
-  { v: "The Message", at: 96, method: "Paraphrase", year: "2002", base: "Original languages, single author", by: "Eugene Peterson" },
+  { v: "LSB", name: "Legacy Standard Bible", at: 4, method: "Word for word", year: "2021", base: "Critical text", by: "The Master's Seminary" },
+  { v: "NASB", name: "New American Standard Bible", at: 8, method: "Word for word", year: "1971, revised 1995 and 2020", base: "Critical text", by: "Lockman Foundation" },
+  { v: "KJV", name: "King James Version", at: 14, method: "Word for word", year: "1611", base: "Textus Receptus", by: "47 Church of England scholars" },
+  { v: "NKJV", name: "New King James Version", at: 17, method: "Word for word", year: "1982", base: "Textus Receptus", by: "Thomas Nelson" },
+  { v: "ESV", name: "English Standard Version", at: 24, method: "Essentially literal", year: "2001", base: "Critical text", by: "Crossway" },
+  { v: "NRSV", name: "New Revised Standard Version", at: 30, method: "As literal as possible, as free as necessary", year: "1989, revised 2021", base: "Critical text", by: "National Council of Churches" },
+  { v: "CSB", name: "Christian Standard Bible", at: 44, method: "Optimal equivalence", year: "2017", base: "Critical text", by: "Holman / Lifeway" },
+  { v: "NET", name: "New English Translation", at: 49, method: "Middle, with extensive notes", year: "2005", base: "Critical text, with 60,932 notes", by: "Biblical Studies Press" },
+  { v: "NIV", name: "New International Version", at: 56, method: "Balanced, leaning thought for thought", year: "1978, revised 2011", base: "Critical text", by: "Committee on Bible Translation" },
+  { v: "NLT", name: "New Living Translation", at: 73, method: "Thought for thought", year: "1996, revised 2004", base: "Critical text", by: "Tyndale House" },
+  { v: "GNT", name: "Good News Translation", at: 79, method: "Thought for thought", year: "1976", base: "Critical text", by: "American Bible Society" },
+  { v: "The Message", name: "The Message", at: 96, method: "Paraphrase", year: "2002", base: "Original languages, single author", by: "Eugene Peterson" },
 ] as const
 
 function Spectrum() {
@@ -45,6 +45,7 @@ function Spectrum() {
               type="button"
               role="option"
               aria-selected={on}
+              title={x.name}
               onClick={() => setSel(x.v)}
               className={cn("absolute -translate-x-1/2 flex items-center", below ? "flex-col top-[30px]" : "flex-col-reverse top-[8px]")}
               style={{ left: `${x.at}%` }}
@@ -57,13 +58,14 @@ function Spectrum() {
       </div>
       <div className="mt-1 flex flex-wrap gap-1.5 sm:hidden">
         {SPECTRUM.map((x) => (
-          <button key={x.v} type="button" onClick={() => setSel(x.v)} className={cn("viz-chip", x.v === sel && "viz-chip-active")} aria-pressed={x.v === sel}>
+          <button key={x.v} type="button" title={x.name} onClick={() => setSel(x.v)} className={cn("viz-chip", x.v === sel && "viz-chip-active")} aria-pressed={x.v === sel}>
             {x.v}
           </button>
         ))}
       </div>
       <div className="viz-info rounded-lg border p-3 mt-4" aria-live="polite">
-        <span className="font-semibold">{s.v}</span>
+        <span className="font-semibold">{s.name}</span>
+        {s.name !== s.v && <span className="text-[13px] text-[color:var(--viz-muted)]"> ({s.v})</span>}
         <span className="text-[13px] text-[color:var(--viz-ink-2)]">: {s.method}</span>
         <div className="text-[12px] mt-1 text-[color:var(--viz-muted)]">
           {s.year}. New Testament base: {s.base}. Produced by {s.by}.
@@ -71,6 +73,14 @@ function Spectrum() {
       </div>
     </VisualCard>
   )
+}
+
+/** Full names for every abbreviation used in these visuals. */
+const FULL_NAME: Record<string, string> = {
+  ...Object.fromEntries(SPECTRUM.map((x) => [x.v, x.name])),
+  "NASB 1995": "New American Standard Bible (1995)",
+  RSV: "Revised Standard Version",
+  ASV: "American Standard Version",
 }
 
 const NOTES: Record<string, string> = {
@@ -105,7 +115,9 @@ function VerseComparer() {
       <div className="divide-y divide-[color:var(--viz-grid)] border-y border-[color:var(--viz-grid)]">
         {Object.entries(rows).map(([v, text]) => (
           <div key={v} className="grid grid-cols-[4.5rem_minmax(0,1fr)] gap-3 py-2 text-sm">
-            <span className="font-semibold">{v}</span>
+            <abbr className="font-semibold no-underline" title={FULL_NAME[v] ?? v}>
+              {v}
+            </abbr>
             <span className="leading-relaxed">
               {diffOnly === "words"
                 ? text.split(/(\s+)/).map((w, i) => {
@@ -193,6 +205,7 @@ function FamilyTree() {
           })}
           {NODES.map((n) => (
             <g key={n.id}>
+              <title>{`${FULL_NAME[n.label] ?? n.label}, ${n.year}`}</title>
               <rect x={X(n.col) - 50} y={Y(n.row) - 20} width={100} height={40} rx={8} fill={n.catholic ? "var(--viz-plane)" : "var(--viz-surface)"} stroke={n.id === "kjv" ? SERIES[0] : n.catholic ? SERIES[1] : "var(--viz-axis)"} strokeWidth={n.id === "kjv" ? 2.5 : 1.5} />
               <text x={X(n.col)} y={Y(n.row) - 2} textAnchor="middle" fontSize={12.5} fontWeight={600} fill="var(--viz-ink)">
                 {n.label}

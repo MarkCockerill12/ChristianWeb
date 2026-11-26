@@ -2,48 +2,37 @@
 
 import { useEffect, useMemo, useRef, useState } from "react"
 
-import INDEX from "@/visuals/data/bible-index.json"
 import { useTopicPage } from "@/components/topic-context"
 import { Rich, Toggle } from "@/components/visuals/kit"
 import { SERIES } from "@/components/visuals/charts"
 import { cn } from "@/lib/utils"
+import {
+  BAR_SPACE,
+  BOOK_START,
+  CHAPTER_BOOK,
+  CHAPTER_COUNT,
+  CHAPTERS,
+  FIRST_NT_BOOK,
+  HUE_STOPS,
+  NAMES,
+  VERSE_CHAPTER,
+  layout,
+  prepare,
+  traceArc,
+  type BookList,
+  type View,
+} from "@/components/visuals/arcs-data"
+import { acquireEngine, releaseEngine, type ArcEngine } from "@/components/visuals/arcs-engine"
 
 /**
  * Arc diagram of the Bible's cross-references, after Chris Harrison and Christoph
  * Römhild's 2007 chart. Every chapter sits on the baseline and every link is one arc.
  *
- * The full set is drawn once into its own canvas, in slices so the page stays
- * responsive; hover and selection only repaint a second canvas stacked on top.
+ * Three stacked canvases: the faint full set and a selected book's links are drawn
+ * by a worker (see arcs-engine), so painting 65,000 arcs never blocks the page; the
+ * top canvas, with the baseline, labels and the curated prophecies, is drawn here.
  */
 
-const { names: NAMES, chapters: CHAPTERS } = INDEX as { names: string[]; chapters: number[][] }
-const FIRST_NT_BOOK = 39
-const CHAPTER_COUNT = CHAPTERS.reduce((n, c) => n + c.length, 0)
-const SLICE = 3500
-const RECORD = 6
-
-/* verse id -> chapter ordinal, built once */
-const BOOK_START: number[] = []
-const VERSE_CHAPTER = (() => {
-  const total = CHAPTERS.flat().reduce((a, b) => a + b, 0)
-  const out = new Uint16Array(total)
-  let verse = 0
-  let chapter = 0
-  CHAPTERS.forEach((chs) => {
-    BOOK_START.push(chapter)
-    chs.forEach((count) => {
-      out.fill(chapter, verse, verse + count)
-      verse += count
-      chapter++
-    })
-  })
-  return out
-})()
-const CHAPTER_BOOK = (() => {
-  const out = new Uint8Array(CHAPTER_COUNT)
-  CHAPTERS.forEach((chs, b) => out.fill(b, BOOK_START[b], BOOK_START[b] + chs.length))
-  return out
-})()
 const VERSE_START = (() => {
   const out = new Uint16Array(CHAPTER_COUNT)
   let v = 0
@@ -93,59 +82,21 @@ function parseCurated(items: readonly CuratedLink[]): CuratedArc[] {
   })
 }
 
-/* Span of the link -> colour: short green, middling red and pink, long blue and violet. */
-const HUE_STOPS: ReadonlyArray<readonly [number, number]> = [[0, 125], [0.2, 40], [0.4, -15], [0.6, -60], [0.8, -130], [1, -170]]
-function hueFor(span: number) {
-  for (let i = 1; i < HUE_STOPS.length; i++) {
-    const [x1, h1] = HUE_STOPS[i]
-    if (span <= x1) {
-      const [x0, h0] = HUE_STOPS[i - 1]
-      return h0 + ((span - x0) / (x1 - x0)) * (h1 - h0)
-    }
-  }
-  return HUE_STOPS[HUE_STOPS.length - 1][1]
-}
-
-const BASELINE_RATIO = 0.5
-const LABEL_SPACE = 78
-const BAR_SPACE = 16
-
-function layout(width: number) {
-  const baseline = Math.round(width * BASELINE_RATIO) + 4
-  return { baseline, height: baseline + BAR_SPACE + LABEL_SPACE, x: (ch: number) => ((ch + 0.5) / CHAPTER_COUNT) * width }
-}
-
-function traceArc(ctx: CanvasRenderingContext2D, x1: number, x2: number, baseline: number) {
-  const rx = Math.abs(x2 - x1) / 2
-  ctx.ellipse((x1 + x2) / 2, baseline, Math.max(rx, 0.5), Math.max(rx, 0.5), 0, Math.PI, 2 * Math.PI)
-}
-
-function prepare(canvas: HTMLCanvasElement, width: number, height: number) {
-  const dpr = Math.min(window.devicePixelRatio || 1, 2)
-  canvas.width = Math.round(width * dpr)
-  canvas.height = Math.round(height * dpr)
-  canvas.style.height = `${height}px`
-  const ctx = canvas.getContext("2d") as CanvasRenderingContext2D
-  ctx.setTransform(dpr, 0, 0, dpr, 0, 0)
-  return ctx
-}
-
-type View = "all" | "ot-nt" | "curated"
-
 const VIEWS: ReadonlyArray<{ value: View; label: string }> = [
   { value: "curated", label: "The prophecies below" },
   { value: "ot-nt", label: "Old Testament to New" },
   { value: "all", label: "Every link" },
 ]
 
-const inView = (a: number, b: number, view: View) => view !== "ot-nt" || (CHAPTER_BOOK[VERSE_CHAPTER[a]] < FIRST_NT_BOOK && CHAPTER_BOOK[VERSE_CHAPTER[b]] >= FIRST_NT_BOOK)
 
 export function BibleArcs({ curated }: { readonly curated: readonly CuratedLink[] }) {
   const { openSection } = useTopicPage()
   const wrapRef = useRef<HTMLDivElement>(null)
   const baseRef = useRef<HTMLCanvasElement>(null)
+  const highlightRef = useRef<HTMLCanvasElement>(null)
   const topRef = useRef<HTMLCanvasElement>(null)
-  const [links, setLinks] = useState<DataView | null>(null)
+  const engineRef = useRef<ArcEngine | null>(null)
+  const [count, setCount] = useState<number | null>(null)
   const [failed, setFailed] = useState(false)
   const [width, setWidth] = useState(0)
   const [view, setView] = useState<View>("curated")
@@ -153,32 +104,33 @@ export function BibleArcs({ curated }: { readonly curated: readonly CuratedLink[
   const [hoverBook, setHoverBook] = useState<number | null>(null)
   const [group, setGroup] = useState<string | null>(null)
   const [hoverArc, setHoverArc] = useState<string | null>(null)
+  const [bookList, setBookList] = useState<BookList>({ total: 0, top: [] })
 
   const arcs = useMemo(() => parseCurated(curated), [curated])
   const groups = useMemo(() => Array.from(new Set(curated.map((c) => c.group))), [curated])
   const groupColor = (g: string) => SERIES[groups.indexOf(g) % SERIES.length]
-  const count = links ? links.byteLength / RECORD : 0
+  const ready = count !== null
 
-  // The data is about 390 KB, so it waits until the chart is nearly on screen.
+  // The data is about 390 KB, so the engine starts only once the chart is nearly on screen.
   useEffect(() => {
     const el = wrapRef.current
-    if (!el) return
+    const base = baseRef.current
+    const highlight = highlightRef.current
+    if (!el || !base || !highlight) return
     const io = new IntersectionObserver(
       ([entry]) => {
         if (!entry.isIntersecting) return
         io.disconnect()
-        fetch("/data/xrefs.bin")
-          .then((r) => {
-            if (!r.ok) throw new Error(String(r.status))
-            return r.arrayBuffer()
-          })
-          .then((buf) => setLinks(new DataView(buf)))
-          .catch(() => setFailed(true))
+        engineRef.current = acquireEngine(base, highlight, "/data/xrefs.bin", { onReady: setCount, onFail: () => setFailed(true) })
       },
       { rootMargin: "400px" },
     )
     io.observe(el)
-    return () => io.disconnect()
+    return () => {
+      io.disconnect()
+      if (engineRef.current) releaseEngine(base)
+      engineRef.current = null
+    }
   }, [])
 
   useEffect(() => {
@@ -191,77 +143,53 @@ export function BibleArcs({ curated }: { readonly curated: readonly CuratedLink[
   }, [])
 
   const dark = () => document.documentElement.classList.contains("dark")
+  const dpr = () => Math.min(window.devicePixelRatio || 1, 2)
+  const active = hoverBook ?? book
 
-  // Base layer: every link in the view, faint, drawn in slices.
   useEffect(() => {
-    const canvas = baseRef.current
-    if (!canvas || !links || width === 0) return
-    const { baseline, height, x } = layout(width)
-    const ctx = prepare(canvas, width, height)
-    const isDark = dark()
-    const total = links.byteLength / RECORD
-    let i = 0
-    let frame = 0
-    ctx.lineWidth = 0.6
-    const alpha = isDark ? 0.07 : view === "ot-nt" ? 0.09 : 0.055
-    const paint = () => {
-      const end = Math.min(i + SLICE, total)
-      for (; i < end; i++) {
-        const a = links.getUint16(i * RECORD, true)
-        const b = links.getUint16(i * RECORD + 2, true)
-        if (!inView(a, b, view)) continue
-        const c1 = VERSE_CHAPTER[a]
-        const c2 = VERSE_CHAPTER[b]
-        const span = Math.abs(c2 - c1) / CHAPTER_COUNT
-        ctx.strokeStyle = `hsla(${hueFor(span)},75%,${isDark ? 62 : 45}%,${alpha})`
-        ctx.beginPath()
-        traceArc(ctx, x(c1), x(c2), baseline)
-        ctx.stroke()
-      }
-      if (i < total) frame = requestAnimationFrame(paint)
+    if (!ready || width === 0) return
+    engineRef.current?.draw({ width, dpr: dpr(), view, dark: dark() })
+  }, [ready, width, view])
+
+  useEffect(() => {
+    if (!ready || width === 0) return
+    engineRef.current?.highlight(view === "curated" ? null : active, { width, dpr: dpr(), view, dark: dark() })
+  }, [ready, width, view, active])
+
+  /* The strongest links touching the selected book, for the list under the chart. */
+  useEffect(() => {
+    if (!ready || book === null || view === "curated") {
+      setBookList({ total: 0, top: [] })
+      return
     }
-    paint()
-    return () => cancelAnimationFrame(frame)
-  }, [links, width, view])
+    let live = true
+    engineRef.current?.list(book, view).then((l) => live && setBookList(l))
+    return () => {
+      live = false
+    }
+  }, [ready, book, view])
 
   // Top layer: baseline, labels and whatever is currently emphasised.
   useEffect(() => {
     const canvas = topRef.current
     if (!canvas || width === 0) return
     const { baseline, height, x } = layout(width)
-    const ctx = prepare(canvas, width, height)
+    const ctx = prepare(canvas, width, height, dpr())
     const isDark = dark()
     const ink = isDark ? "#e2e8f0" : "#0f172a"
     const muted = isDark ? "#94a3b8" : "#64748b"
-    const active = hoverBook ?? book
-
-    if (links && active !== null && view !== "curated") {
-      const start = BOOK_START[active]
-      const end = start + CHAPTERS[active].length
-      ctx.lineWidth = 0.9
-      const total = links.byteLength / RECORD
-      for (let i = 0; i < total; i++) {
-        const a = links.getUint16(i * RECORD, true)
-        const b = links.getUint16(i * RECORD + 2, true)
-        const c1 = VERSE_CHAPTER[a]
-        const c2 = VERSE_CHAPTER[b]
-        if (!((c1 >= start && c1 < end) || (c2 >= start && c2 < end)) || !inView(a, b, view)) continue
-        ctx.strokeStyle = `hsla(${hueFor(Math.abs(c2 - c1) / CHAPTER_COUNT)},85%,${isDark ? 65 : 40}%,0.42)`
-        ctx.beginPath()
-        traceArc(ctx, x(c1), x(c2), baseline)
-        ctx.stroke()
-      }
-    }
 
     if (view === "curated") {
+      // CSS variables do not resolve on a canvas, so read each group's colour once.
+      const style = getComputedStyle(canvas)
+      const colours = new Map(groups.map((g) => [g, style.getPropertyValue(groupColor(g).slice(4, -1)) || ink]))
       for (const arc of arcs) {
         const on = !group || arc.group === group
         const hot = hoverArc === arc.section
         for (const [s, t] of arc.pairs) {
           ctx.lineWidth = hot ? 3.5 : on ? 1.8 : 0.6
           ctx.globalAlpha = hot ? 1 : on ? 0.9 : 0.14
-          // CSS variables do not resolve on a canvas, so read the computed colour.
-          ctx.strokeStyle = getComputedStyle(canvas).getPropertyValue(groupColor(arc.group).slice(4, -1)) || ink
+          ctx.strokeStyle = colours.get(arc.group) ?? ink
           ctx.beginPath()
           traceArc(ctx, x(s), x(t), baseline)
           ctx.stroke()
@@ -297,7 +225,7 @@ export function BibleArcs({ curated }: { readonly curated: readonly CuratedLink[
       ctx.fillText(NAMES[b], 0, 3)
       ctx.restore()
     })
-  }, [links, width, view, book, hoverBook, arcs, group, hoverArc]) // eslint-disable-line react-hooks/exhaustive-deps
+  }, [width, view, active, arcs, group, hoverArc]) // eslint-disable-line react-hooks/exhaustive-deps
 
   function bookAt(px: number): number | null {
     const ch = Math.floor((px / width) * CHAPTER_COUNT)
@@ -348,23 +276,6 @@ export function BibleArcs({ curated }: { readonly curated: readonly CuratedLink[
     const b = bookAt(px)
     setBook((cur) => (cur === b ? null : b))
   }
-
-  /* The strongest links touching the selected book, for the list under the chart. */
-  const bookLinks = useMemo(() => {
-    if (!links || book === null || view === "curated") return []
-    const start = BOOK_START[book]
-    const end = start + CHAPTERS[book].length
-    const out: Array<readonly [number, number, number]> = []
-    const total = links.byteLength / RECORD
-    for (let i = 0; i < total; i++) {
-      const a = links.getUint16(i * RECORD, true)
-      const b = links.getUint16(i * RECORD + 2, true)
-      const c1 = VERSE_CHAPTER[a]
-      const c2 = VERSE_CHAPTER[b]
-      if (((c1 >= start && c1 < end) || (c2 >= start && c2 < end)) && inView(a, b, view)) out.push([a, b, links.getUint16(i * RECORD + 4, true)])
-    }
-    return out.sort((x, y) => y[2] - x[2])
-  }, [links, book, view])
 
   const shownBook = hoverBook ?? book
   const unlinked = arcs.filter((a) => a.pairs.length === 0 && (!group || a.group === group))
@@ -425,10 +336,11 @@ export function BibleArcs({ curated }: { readonly curated: readonly CuratedLink[
         <canvas
           ref={baseRef}
           className="absolute inset-0 w-full transition-opacity"
-          style={{ opacity: view === "curated" ? 0.3 : (hoverBook ?? book) !== null ? 0.25 : 1 }}
+          style={{ height: width ? layout(width).height : 360, opacity: view === "curated" ? 0.3 : active !== null ? 0.25 : 1 }}
         />
-        <canvas ref={topRef} className="absolute inset-0 w-full" />
-        {!links && !failed && <div className="absolute inset-x-0 top-1/3 text-center text-sm text-[color:var(--viz-muted)]">Loading links...</div>}
+        <canvas ref={highlightRef} className="absolute inset-0 w-full" style={{ height: width ? layout(width).height : 360 }} />
+        <canvas ref={topRef} className="absolute inset-0 w-full" style={{ height: width ? layout(width).height : 360 }} />
+        {!ready && !failed && <div className="absolute inset-x-0 top-1/3 text-center text-sm text-[color:var(--viz-muted)]">Loading links...</div>}
         {failed && <div className="absolute inset-x-0 top-1/3 text-center text-sm text-[color:var(--viz-muted)]">The links could not be loaded.</div>}
       </div>
 
@@ -440,8 +352,8 @@ export function BibleArcs({ curated }: { readonly curated: readonly CuratedLink[
               ? `${linked.length + unlinked.length} prophecies in this subject. Select one to open its section.`
               : "Select an arc to open that prophecy's section, or a subject above to list its prophecies."
           : shownBook !== null
-            ? `${NAMES[shownBook]}: ${book === shownBook ? `${bookLinks.length.toLocaleString("en-GB")} links in this view` : "select to list its links"}`
-            : `${count.toLocaleString("en-GB")} links across ${CHAPTER_COUNT.toLocaleString("en-GB")} chapters. Select a book to isolate it.`}
+            ? `${NAMES[shownBook]}: ${book === shownBook ? `${bookList.total.toLocaleString("en-GB")} links in this view` : "select to list its links"}`
+            : `${(count ?? 0).toLocaleString("en-GB")} links across ${CHAPTER_COUNT.toLocaleString("en-GB")} chapters. Select a book to isolate it.`}
       </div>
 
       {view === "curated" && group && (
@@ -483,13 +395,13 @@ export function BibleArcs({ curated }: { readonly curated: readonly CuratedLink[
         </div>
       )}
 
-      {view !== "curated" && book !== null && bookLinks.length > 0 && (
+      {view !== "curated" && book !== null && bookList.total > 0 && (
         <div className="mt-3">
           <div className="text-xs font-medium text-[color:var(--viz-ink-2)] mb-1">
-            Most-voted links for {NAMES[book]} (top {Math.min(bookLinks.length, 40)} of {bookLinks.length.toLocaleString("en-GB")})
+            Most-voted links for {NAMES[book]} (top {bookList.top.length} of {bookList.total.toLocaleString("en-GB")})
           </div>
           <ol className="max-h-72 overflow-y-auto grid gap-x-6 gap-y-1 sm:grid-cols-2 list-none p-0 m-0 text-[13px]">
-            {bookLinks.slice(0, 40).map(([a, b, votes]) => (
+            {bookList.top.map(([a, b, votes]) => (
               <li key={`${a}-${b}`} className="flex items-baseline justify-between gap-3">
                 <Rich text={`${verseRef(a)} and ${verseRef(b)}`} />
                 <span className="text-[11px] tabular-nums text-[color:var(--viz-muted)]" title="Votes on OpenBible.info">{votes.toLocaleString("en-GB")}</span>

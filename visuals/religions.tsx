@@ -1,16 +1,20 @@
 "use client"
 
-import { BarChart, RangeChart } from "@/components/visuals/charts"
+import { BarChart, RangeChart, SERIES } from "@/components/visuals/charts"
 import { CompareTable, Rich, VisualCard } from "@/components/visuals/kit"
 import { WorldMap } from "@/components/visuals/geo"
 import { WORLD } from "@/components/visuals/maps/world"
 import BY_COUNTRY from "@/visuals/data/religion-by-country.json"
-import { useTopicPage } from "@/components/topic-context"
 
 const PEW_2025 = {
   label: "Pew Research Center, \"How the Global Religious Landscape Changed From 2010 to 2020\" (2025)",
   url: "https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/",
 }
+
+/** The map and the bar chart share these groups, so each group has one colour on both. */
+const GROUPS = ["Christians", "Muslims", "Unaffiliated", "Hindus", "Buddhists", "Jews", "Other religions"] as const
+
+const groupColour = (g: (typeof GROUPS)[number]) => SERIES[GROUPS.indexOf(g)]
 
 function Shares() {
   return (
@@ -25,20 +29,18 @@ function Shares() {
         unit="%"
         max={30}
         data={[
-          { label: "Christians", value: 28.8, display: "28.8% (2.3 billion)", highlight: true },
-          { label: "Muslims", value: 25.6, display: "25.6% (2.0 billion)" },
-          { label: "Unaffiliated", value: 24.2, display: "24.2% (1.9 billion)" },
-          { label: "Hindus", value: 14.9, display: "14.9% (1.2 billion)" },
-          { label: "Buddhists", value: 4.1, display: "4.1% (324 million)" },
-          { label: "Other religions", value: 2.2, display: "2.2% (172 million)" },
-          { label: "Jews", value: 0.2, display: "0.2% (14.8 million)" },
+          { label: "Christians", value: 28.8, display: "28.8% (2.3 billion)", color: groupColour("Christians") },
+          { label: "Muslims", value: 25.6, display: "25.6% (2.0 billion)", color: groupColour("Muslims") },
+          { label: "Unaffiliated", value: 24.2, display: "24.2% (1.9 billion)", color: groupColour("Unaffiliated") },
+          { label: "Hindus", value: 14.9, display: "14.9% (1.2 billion)", color: groupColour("Hindus") },
+          { label: "Buddhists", value: 4.1, display: "4.1% (324 million)", color: groupColour("Buddhists") },
+          { label: "Other religions", value: 2.2, display: "2.2% (172 million)", color: groupColour("Other religions") },
+          { label: "Jews", value: 0.2, display: "0.2% (14.8 million)", color: groupColour("Jews") },
         ]}
       />
     </VisualCard>
   )
 }
-
-const GROUPS = ["Christians", "Muslims", "Unaffiliated", "Hindus", "Buddhists", "Jews", "Other religions"] as const
 
 function ReligionMap() {
   const values = Object.fromEntries(Object.entries(BY_COUNTRY as Record<string, { g: string; s: number }>).map(([k, v]) => [k, v.g]))
@@ -114,11 +116,10 @@ const ROWS: readonly R[] = [
 ]
 
 function Comparison() {
-  const { openSection } = useTopicPage()
   return (
     <VisualCard
       title={`All ${ROWS.length} religions compared`}
-      subtitle="The religions examined in depth, side by side. Filter by family or search; the names under the table open each religion's section."
+      subtitle="The religions examined in depth, side by side. Filter by family or search, and select a name to open that religion's section."
       note={"Most of these traditions began before Jesus, so their scriptures say nothing about him. The views given for those are of later teachers, and they are not binding on every follower."}
       sources={[
         { label: "Wikipedia, \"Buddhism and Christianity\"", url: "https://en.wikipedia.org/wiki/Buddhism_and_Christianity" },
@@ -141,15 +142,8 @@ function Comparison() {
           { key: "founder", label: "Founder" },
           { key: "jesus", label: "View of Jesus" },
         ]}
-        rows={ROWS.map(([, name, family, god, founded, founder, jesus]) => ({ name, family, god, founded, founder, jesus }))}
+        rows={ROWS.map(([section, name, family, god, founded, founder, jesus]) => ({ name: `[${name}](/categories/religions#section-${section})`, family, god, founded, founder, jesus }))}
       />
-      <div className="mt-3 flex flex-wrap gap-1.5">
-        {ROWS.map(([section, name]) => (
-          <button key={section} type="button" className="viz-chip" onClick={() => openSection(section)}>
-            {name}
-          </button>
-        ))}
-      </div>
     </VisualCard>
   )
 }

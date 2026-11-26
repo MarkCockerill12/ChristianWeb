@@ -546,6 +546,10 @@ export function TopicPage({
           <>
             <SectionHeading title="In depth" />
 
+            {category.sectionsNote && (
+              <p className="-mt-1 mb-5 max-w-3xl text-xs sm:text-sm italic leading-relaxed text-gray-600">{category.sectionsNote}</p>
+            )}
+
             {beforeSearch}
 
             {subtopics.length >= CONTENTS_MIN_SECTIONS && <ContentsCard subtopics={subtopics} onOpen={openSection} />}
@@ -570,7 +574,7 @@ export function TopicPage({
               onSelectTag={setSelectedTag}
             />
 
-            <div className={subtopicListClassName}>
+            <div className={category.sectionRail ? `${subtopicListClassName} section-rail` : subtopicListClassName}>
               {filtered.map((sub) => {
                 const card = (
                   <SubtopicCard

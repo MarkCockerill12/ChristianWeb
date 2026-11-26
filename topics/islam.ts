@@ -348,6 +348,21 @@ The problem cuts two ways. Anyone who rejects the hadith to avoid such errors, a
 
 <?viz islam/manuscripts?>
 
+
+**Why Uthman burned the other copies, and the usual defence.** The report itself gives the reason: people in the provinces were quarrelling over how the Quran should be recited, and Uthman's committee was told that where they disagreed with Zayd ibn Thabit they should write in the dialect of Quraysh[^251][^260]. Muslims usually answer that the burning preserved the Quran by uniting the community on one authorised text, and that the destroyed copies held personal notes, abrogated verses or dialect forms rather than a different Quran[^261][^262].
+
+The defence explains why Uthman acted, but it does not show that the result is what was revealed. Muhammad is reported as saying that the Quran "has been revealed to be recited in seven different ways" (*sab'at ahruf*, سبعة أحرف, seven modes)[^263]. If the other copies preserved some of those revealed modes, burning them destroyed revealed text. If they did not, the variants were errors that circulated among the companions themselves. Either way, the evidence that would let anyone check Uthman's text against the earlier copies was the evidence that was burned[^262][^251]. Ibn Masud, whom Muhammad named as one of the four foremost experts on the Quran, objected that the work had been given to the younger Zayd, and he is reported as telling the people of Iraq to keep their copies and hide them[^260][^250].
+
+**One Quran, many readings.** Uthman's text was written without vowels and mostly without the dots that tell some Arabic letters apart, so it could be read in more than one way. In the tenth century Ibn Mujahid (died 936) selected seven readers whose readings were accepted, later scholars added three more, and each reading has two transmitters, giving twenty authorised transmissions[^259][^264]. Today almost all printed Qurans follow Hafs from Asim, while Warsh from Nafi is used across much of North Africa, and the two are printed as separate editions[^265][^266].
+
+The differences are mostly small, but some change the meaning[^259][^261]:
+
+* **Who speaks to Mary.** In Hafs the angel says he has come so "that I may give you" a son. In Warsh it is so "that He may give you" a son (Quran 19:19)[^105][^259].
+* **Who the angels are.** Hafs calls the angels those "who are servants of the Most Merciful", where Warsh has those "who are with the Most Merciful", a different word from a difference in dotting (Quran 43:19)[^259].
+* **An extra letter.** In Quran 42:30 Warsh has a consonant, *fa*, that Hafs does not, which changes the written text itself and not just its vowels[^259].
+
+Muslim scholars hold that all the canonical readings were revealed and were transmitted by so many people that none can be doubted, so the differences enrich rather than corrupt the text[^261][^259]. That is a coherent position, but it is not the popular claim that today's Quran is identical letter for letter with a single original, and the choice of which readings count was made by scholars three centuries after Muhammad[^264][^259].
+
 **A fair statement.** After Uthman the text was transmitted with considerable care, and the Quran is an unusually stable book from then on. That is not the claim being made. The claim is divine preservation of what was revealed, and on Islam's own reports some of it was burned, some forgotten and some lost.
 
 The New Testament's variants, by contrast, are visible in thousands of manuscripts across several regions because no authority ever tried to destroy the alternatives, which is why the original can be reconstructed. The [Bible translations topic](/categories/bible-translations) sets out that evidence.
@@ -360,11 +375,11 @@ The New Testament's variants, by contrast, are visible in thousands of manuscrip
       title: "Contradictions and Abrogation",
       tags: ["Quran", "Errors"],
       content: `
-The Quran says that had it been from anyone other than God, people "would have certainly found in it many inconsistencies" (Quran 4:82)[^260]. It also tells Muslims that some of its verses have been replaced: "If We ever abrogate a verse or cause it to be forgotten, We replace it with a better or similar one" (Quran 2:106)[^261][^45]. Critics in Muhammad's lifetime saw what this meant: "when We replace a verse with another", the Quran reports, "they say, you are just a fabricator" (Quran 16:101)[^262]. Muslim scholars developed a whole science of which verses cancel which[^45][^183][^261].
+The Quran says that had it been from anyone other than God, people "would have certainly found in it many inconsistencies" (Quran 4:82)[^267]. It also tells Muslims that some of its verses have been replaced: "If We ever abrogate a verse or cause it to be forgotten, We replace it with a better or similar one" (Quran 2:106)[^268][^45]. Critics in Muhammad's lifetime saw what this meant: "when We replace a verse with another", the Quran reports, "they say, you are just a fabricator" (Quran 16:101)[^269]. Muslim scholars developed a whole science of which verses cancel which[^45][^183][^268].
 
-**No compulsion, or fighting until they pay?** "Let there be no compulsion in religion" (Quran 2:256)[^263][^145] is the verse most often quoted to outsiders. Against it stand "kill the polytheists who violated their treaties wherever you find them" (Quran 9:5)[^264][^183][^261] and "fight those who do not believe in Allah and the Last Day" among the people of the Scripture "until they pay the tax, willingly submitting, fully humbled" (Quran 9:29)[^265]. Muhammad said: "I have been ordered to fight against the people until they testify that none has the right to be worshipped but Allah"[^266]. Classical scholars debated whether the sword verse abrogated earlier tolerant ones, and many held that it did[^267]. Modern Muslims often restrict the later verses to their historical setting. The order of the verses and the record of the conquests are harder to explain that way.
+**No compulsion, or fighting until they pay?** "Let there be no compulsion in religion" (Quran 2:256)[^270][^145] is the verse most often quoted to outsiders. Against it stand "kill the polytheists who violated their treaties wherever you find them" (Quran 9:5)[^271][^183][^268] and "fight those who do not believe in Allah and the Last Day" among the people of the Scripture "until they pay the tax, willingly submitting, fully humbled" (Quran 9:29)[^272]. Muhammad said: "I have been ordered to fight against the people until they testify that none has the right to be worshipped but Allah"[^273]. Classical scholars debated whether the sword verse abrogated earlier tolerant ones, and many held that it did[^274]. Modern Muslims often restrict the later verses to their historical setting. The order of the verses and the record of the conquests are harder to explain that way.
 
-**Arithmetic that does not add up.** Quran 4:11-12 sets fixed shares of an estate[^268]. Take a man who dies leaving two daughters, both parents and a wife. The daughters receive two-thirds, each parent one-sixth, and the wife one-eighth. That comes to 27/24 of the estate, which is more than there is. Sunni jurists handle it by reducing every share proportionally, a procedure called *'awl* that is not in the Quran and that follows a ruling of the caliph Umar; Ibn Abbas opposed it, and Shia jurists reject it and reduce only some heirs[^269]. A rule given by an all-knowing God would not need a human correction for the sum.
+**Arithmetic that does not add up.** Quran 4:11-12 sets fixed shares of an estate[^275]. Take a man who dies leaving two daughters, both parents and a wife. The daughters receive two-thirds, each parent one-sixth, and the wife one-eighth. That comes to 27/24 of the estate, which is more than there is. Sunni jurists handle it by reducing every share proportionally, a procedure called *'awl* that is not in the Quran and that follows a ruling of the caliph Umar; Ibn Abbas opposed it, and Shia jurists reject it and reduce only some heirs[^276]. A rule given by an all-knowing God would not need a human correction for the sum.
 `,
     },
     {
@@ -374,16 +389,16 @@ The Quran says that had it been from anyone other than God, people "would have c
       content: `
 This is the most serious difficulty in Islam, because it does not depend on any disputed science or history.
 
-**The Quran affirms the Bible.** It tells the Christians of Muhammad's day: "let the people of the Gospel judge by what Allah has revealed in it" (Quran 5:47)[^270]. It tells Jews and Christians that they "have nothing to stand on unless you observe the Torah, the Gospel, and what has been revealed to you" (Quran 5:68)[^271]. It even tells Muhammad, if in doubt, to "ask those who read the Scripture before you" (Quran 10:94)[^272]. And it states that "none can change His words" (Quran 6:115)[^273].
+**The Quran affirms the Bible.** It tells the Christians of Muhammad's day: "let the people of the Gospel judge by what Allah has revealed in it" (Quran 5:47)[^277]. It tells Jews and Christians that they "have nothing to stand on unless you observe the Torah, the Gospel, and what has been revealed to you" (Quran 5:68)[^278]. It even tells Muhammad, if in doubt, to "ask those who read the Scripture before you" (Quran 10:94)[^279]. And it states that "none can change His words" (Quran 6:115)[^280].
 
 **The Bible contradicts the Quran.** The Gospels teach that Jesus was crucified, died and rose, that he is the Son of God, and that he is the only way to the Father.
 
-**The usual answer is that the Bible was corrupted.** This doctrine (*tahrif* (تَحْرِيف, corruption of Scripture)) is widely held[^274][^275], but it produces a dilemma with no exit.
+**The usual answer is that the Bible was corrupted.** This doctrine (*tahrif* (تَحْرِيف, corruption of Scripture)) is widely held[^281][^282], but it produces a dilemma with no exit.
 
 * If the Bible of Muhammad's day was reliable, the Quran is false, because it contradicts that Bible on the central facts.
 * If the Bible of Muhammad's day was already corrupted, the Quran is still false, because it tells Christians to judge by a corrupted book and to consult its readers, and says that God's words cannot be changed.
 
-**The manuscripts close the remaining route.** The suggestion that the corruption came after Muhammad fails because the text survives from well before him. Codex Sinaiticus and Codex Vaticanus were copied in the fourth century, about three hundred years before the Quran[^276][^277][^278][^279]. The Bible that Muhammad's contemporaries held is the Bible Christians read now.
+**The manuscripts close the remaining route.** The suggestion that the corruption came after Muhammad fails because the text survives from well before him. Codex Sinaiticus and Codex Vaticanus were copied in the fourth century, about three hundred years before the Quran[^283][^284][^285][^286]. The Bible that Muhammad's contemporaries held is the Bible Christians read now.
 `,
     },
     {
@@ -391,9 +406,9 @@ This is the most serious difficulty in Islam, because it does not depend on any 
       title: "Does the Bible Predict Muhammad?",
       tags: ["Bible", "Objections"],
       content: `
-**The claim.** The Quran says that Jesus gave "good news of a messenger after me whose name will be Ahmad" (Quran 61:6)[^280][^281][^282], and that Muhammad is the one "whose description they find in their Torah and the Gospel" (Quran 7:157)[^283]. Many passages have therefore been offered as predictions of him. Every one of them can be refuted from its own context, and the Quran's claim sets up a test: if his description is not in the Torah and Gospel that existed in his day, the Quran is mistaken. Those texts survive from before his time.
+**The claim.** The Quran says that Jesus gave "good news of a messenger after me whose name will be Ahmad" (Quran 61:6)[^287][^288][^289], and that Muhammad is the one "whose description they find in their Torah and the Gospel" (Quran 7:157)[^290]. Many passages have therefore been offered as predictions of him. Every one of them can be refuted from its own context, and the Quran's claim sets up a test: if his description is not in the Torah and Gospel that existed in his day, the Quran is mistaken. Those texts survive from before his time.
 
-**Deuteronomy 18:15-18.** God will raise up a prophet "like you from among their fellow Israelites". The argument is that Ishmael's descendants are the brothers of Israel. The Hebrew of verse 15 is *miqqirbekha me'achekha* (מִקִּרְבְּךָ מֵאַחֶיךָ, from your midst, from your brothers), and "from your midst" places the prophet inside Israel[^284]. The same phrase in Deuteronomy 17:15 forbids a foreign king, and it plainly means fellow Israelites. Deuteronomy 18:1-2 uses "fellow Israelites" of the other tribes of Israel. Deuteronomy 34:10 says that no prophet like Moses had arisen, one "whom the LORD knew face to face", and Muhammad by his own account never spoke with God face to face. Peter applies the passage to Jesus (Acts 3:22-26).
+**Deuteronomy 18:15-18.** God will raise up a prophet "like you from among their fellow Israelites". The argument is that Ishmael's descendants are the brothers of Israel. The Hebrew of verse 15 is *miqqirbekha me'achekha* (מִקִּרְבְּךָ מֵאַחֶיךָ, from your midst, from your brothers), and "from your midst" places the prophet inside Israel[^291]. The same phrase in Deuteronomy 17:15 forbids a foreign king, and it plainly means fellow Israelites. Deuteronomy 18:1-2 uses "fellow Israelites" of the other tribes of Israel. Deuteronomy 34:10 says that no prophet like Moses had arisen, one "whom the LORD knew face to face", and Muhammad by his own account never spoke with God face to face. Peter applies the passage to Jesus (Acts 3:22-26).
 
 **Deuteronomy 33:2.** "The LORD came from Sinai... he shone forth from Mount Paran." Paran is identified with Mecca, because Ishmael lived in the desert of Paran (Genesis 21:21). Yet Israel camped in Paran after leaving Sinai (Numbers 10:12), in the wilderness south of Canaan and over a thousand kilometres from Mecca, and the verse describes the past, the LORD coming to give the law to Moses.
 
@@ -403,7 +418,7 @@ This is the most serious difficulty in Islam, because it does not depend on any 
 
 **Ishmael.** Genesis 17:20-21 promises Ishmael blessing and twelve rulers, and in the same sentence says, "But my covenant I will establish with Isaac." The promise to Ishmael is real, and the covenant line is explicitly elsewhere.
 
-**The Paraclete.** The strongest and most popular claim concerns Jesus' promise of "another advocate" (*parakletos* (παράκλητος, advocate)) in John 14 to 16. Many Muslim writers argue that this is Muhammad[^281], and some say the original word was *periklytos* (περικλυτός, praised one), "praised one", which would match the meaning of Ahmad. No Greek manuscript of John has that reading. The text answers the claim directly:
+**The Paraclete.** The strongest and most popular claim concerns Jesus' promise of "another advocate" (*parakletos* (παράκλητος, advocate)) in John 14 to 16. Many Muslim writers argue that this is Muhammad[^288], and some say the original word was *periklytos* (περικλυτός, praised one), "praised one", which would match the meaning of Ahmad. No Greek manuscript of John has that reading. The text answers the claim directly:
 
 * He is "the Spirit of truth", "the Holy Spirit" (John 14:17, 26).
 * The world "neither sees him nor knows him. But you know him, for he lives with you and will be in you" (John 14:17). Those words were spoken to the disciples six centuries before Muhammad.
@@ -411,11 +426,11 @@ This is the most serious difficulty in Islam, because it does not depend on any 
 * He comes in Jesus' name, and "will glorify me" (John 14:26; 16:14). Muhammad denied Jesus' divinity and crucifixion.
 * Jesus told the disciples to wait in Jerusalem for him (Acts 1:4-5), and he came at Pentecost, days later (Acts 2).
 
-**The Gospel of Barnabas.** This work has Jesus deny being the Messiah and foretell Muhammad by name, and it is sometimes offered as the true Gospel. Scholars date it to the late medieval period or later. It uses medieval Italian conventions, and it has a jubilee every hundred years, a rule introduced by Pope Boniface VIII in 1300, where the Jewish jubilee is every fifty[^285][^286]. It also contradicts the Quran by denying that Jesus is the Messiah.
+**The Gospel of Barnabas.** This work has Jesus deny being the Messiah and foretell Muhammad by name, and it is sometimes offered as the true Gospel. Scholars date it to the late medieval period or later. It uses medieval Italian conventions, and it has a jubilee every hundred years, a rule introduced by Pope Boniface VIII in 1300, where the Jewish jubilee is every fifty[^292][^293]. It also contradicts the Quran by denying that Jesus is the Messiah.
 
 **The result.** The Quran calls these Scriptures a witness to Muhammad, yet none of the proposed passages describes him. The [prophecy topic](/categories/prophecy) sets out what the Old Testament does foretell.
 
-**See also:** [Jewish Objections to Jesus as Messiah (Other Religions)](/categories/religions#section-jewish-objections).
+**See also:** [Jewish Objections to Jesus as Messiah (Prophecy)](/categories/prophecy#section-jewish-objections).
 `,
     },
     {
@@ -427,23 +442,23 @@ Islam's picture of the afterlife is vivid and concrete, and comes in part from t
 
 **Paradise.**
 
-* **Gardens and rivers.** "Rivers of fresh water, rivers of milk that never changes in taste, rivers of wine delicious to drink, and rivers of pure honey" (Quran 47:15)[^287]. Wine forbidden on earth is promised there. Believers recline on thrones, "waited on by eternal youths" who look like "scattered pearls" (Quran 76:19)[^288].
-* **The maidens.** "We will pair them to maidens with gorgeous eyes" (حُورٍ عِينٍ, *hurin 'in*, Quran 44:54)[^289], "like pristine pearls" (Quran 56:22-23)[^290], "reserved in pavilions" (Quran 55:72)[^291], whom "no human or jinn has ever touched" (Quran 55:56)[^292]. God has made them "virgins, loving and of equal age" (Quran 56:36-37)[^293], and the righteous receive "full-bosomed maidens of equal age" (كَوَاعِبَ, *kawa'iba*, Quran 78:33)[^294]. Ibn Kathir reports Ibn Abbas and Mujahid explaining the word as "round breasts", maidens "with fully developed breasts"[^295].
-* **Their bodies.** "Everyone of them will have two wives; the marrow of the bones of the wives' legs will be seen through the flesh out of excessive beauty"[^296][^297], and "there would be none without a wife in Paradise"[^297][^296].
-* **The pavilion.** "In Paradise there is a pavilion made of a single hollow pearl sixty miles wide, in each corner of which there are wives who will not see those in the other corners; and the believers will visit and enjoy them"[^298].
-* **The martyr.** He "is married to seventy two wives" and may intercede for seventy relatives. Tirmidhi grades this report *hasan sahih*; it is not in Bukhari or Muslim[^299]. The popular "72 virgins for everyone" goes beyond the report.
-* **Women.** "Whether male or female", believers enter paradise, and the Quran promises reward to men and women alike (Quran 33:35)[^300]. The specific descriptions of pleasure are nonetheless written from a man's point of view.
+* **Gardens and rivers.** "Rivers of fresh water, rivers of milk that never changes in taste, rivers of wine delicious to drink, and rivers of pure honey" (Quran 47:15)[^294]. Wine forbidden on earth is promised there. Believers recline on thrones, "waited on by eternal youths" who look like "scattered pearls" (Quran 76:19)[^295].
+* **The maidens.** "We will pair them to maidens with gorgeous eyes" (حُورٍ عِينٍ, *hurin 'in*, Quran 44:54)[^296], "like pristine pearls" (Quran 56:22-23)[^297], "reserved in pavilions" (Quran 55:72)[^298], whom "no human or jinn has ever touched" (Quran 55:56)[^299]. God has made them "virgins, loving and of equal age" (Quran 56:36-37)[^300], and the righteous receive "full-bosomed maidens of equal age" (كَوَاعِبَ, *kawa'iba*, Quran 78:33)[^301]. Ibn Kathir reports Ibn Abbas and Mujahid explaining the word as "round breasts", maidens "with fully developed breasts"[^302].
+* **Their bodies.** "Everyone of them will have two wives; the marrow of the bones of the wives' legs will be seen through the flesh out of excessive beauty"[^303][^304], and "there would be none without a wife in Paradise"[^304][^303].
+* **The pavilion.** "In Paradise there is a pavilion made of a single hollow pearl sixty miles wide, in each corner of which there are wives who will not see those in the other corners; and the believers will visit and enjoy them"[^305].
+* **The martyr.** He "is married to seventy two wives" and may intercede for seventy relatives. Tirmidhi grades this report *hasan sahih*; it is not in Bukhari or Muslim[^306]. The popular "72 virgins for everyone" goes beyond the report.
+* **Women.** "Whether male or female", believers enter paradise, and the Quran promises reward to men and women alike (Quran 33:35)[^307]. The specific descriptions of pleasure are nonetheless written from a man's point of view.
 * **God.** The hadith above ends with nothing preventing believers from seeing their Lord "except the curtain of Majesty over His Face". Fellowship with God is not what the texts dwell on.
 
 **Hell.**
 
-* **Fire.** "Whenever their skin is burnt completely, We will replace it so they will constantly taste the punishment" (Quran 4:56)[^301]. Earthly fire is "one of 70 parts" of hell's[^302].
-* **Clothing and water.** "Garments of Fire will be cut out for them and boiling water will be poured over their heads, melting whatever is in their bellies, along with their skin. And awaiting them are maces of iron" (Quran 22:19-21)[^303].
-* **Food and drink.** They drink "oozing pus, which they will sip with difficulty", and "death will overwhelm them from every side, yet they will not be able to die" (Quran 14:16-17)[^304]. They eat from the tree of Zaqqum, which grows "in the depths of Hell" (Quran 37:64-67)[^305], and it boils in the belly "like molten metal" (Quran 44:45-46)[^306].
-* **The lightest punishment.** "A man under whose arch of the feet a smoldering ember will be placed so that his brain will boil because of it"[^307]. Muhammad's uncle Abu Talib, who protected him all his life and did not convert, "is in a shallow fire"[^308].
-* **Women in hell.** "I looked at Hell and saw that the majority of its inhabitants were women"[^309][^138], because they "are ungrateful to their husbands"[^139][^138].
-* **Everyone passes over it.** "There is none of you who will not pass over it" (Quran 19:71)[^310]. Muhammad said that no one, including himself, enters paradise by deeds alone, only by God's mercy.
-* **Ransom.** "When it will be the Day of Resurrection Allah would deliver to every Muslim a Jew or a Christian and say: That is your rescue from Hell-Fire"[^311].
+* **Fire.** "Whenever their skin is burnt completely, We will replace it so they will constantly taste the punishment" (Quran 4:56)[^308]. Earthly fire is "one of 70 parts" of hell's[^309].
+* **Clothing and water.** "Garments of Fire will be cut out for them and boiling water will be poured over their heads, melting whatever is in their bellies, along with their skin. And awaiting them are maces of iron" (Quran 22:19-21)[^310].
+* **Food and drink.** They drink "oozing pus, which they will sip with difficulty", and "death will overwhelm them from every side, yet they will not be able to die" (Quran 14:16-17)[^311]. They eat from the tree of Zaqqum, which grows "in the depths of Hell" (Quran 37:64-67)[^312], and it boils in the belly "like molten metal" (Quran 44:45-46)[^313].
+* **The lightest punishment.** "A man under whose arch of the feet a smoldering ember will be placed so that his brain will boil because of it"[^314]. Muhammad's uncle Abu Talib, who protected him all his life and did not convert, "is in a shallow fire"[^315].
+* **Women in hell.** "I looked at Hell and saw that the majority of its inhabitants were women"[^316][^138], because they "are ungrateful to their husbands"[^139][^138].
+* **Everyone passes over it.** "There is none of you who will not pass over it" (Quran 19:71)[^317]. Muhammad said that no one, including himself, enters paradise by deeds alone, only by God's mercy.
+* **Ransom.** "When it will be the Day of Resurrection Allah would deliver to every Muslim a Jew or a Christian and say: That is your rescue from Hell-Fire"[^318].
 
 **How this compares.** The Bible also speaks of hell in severe terms, as the [hell topic](/categories/hell) sets out. The largest differences are in what heaven is and how it is reached. Jesus said that at the resurrection people "will neither marry nor be given in marriage" (Matthew 22:30). The centre of the New Testament's hope is God himself: "God's dwelling place is now among the people... He will wipe every tear from their eyes" (Revelation 21:3-4). And the believer goes there on the ground of a finished work, with assurance, not on the outcome of a scale. Nobody is offered as a ransom for anyone else, except the one who gave himself.
 `,
@@ -455,11 +470,11 @@ Islam's picture of the afterlife is vivid and concrete, and comes in part from t
       content: `
 The Quran honours Jesus: born of a virgin, called the Messiah, a worker of miracles. It denies the two things that matter most.
 
-**He was not crucified.** "They neither killed nor crucified him, it was only made to appear so" (شُبِّهَ لَهُمْ, *shubbiha lahum*, Quran 4:157)[^312][^183]. This single verse, written about six hundred years after the event, by a man in Arabia with no access to the sources, stands against every first-century source there is. Christian writers, the Roman historian Tacitus and the Jewish historian Josephus all report the execution, and his crucifixion is among the most secure facts of ancient history[^313][^314]. If God made someone else look like Jesus, he deceived the disciples, and on the Quran's own account he founded Christianity by that deception. The [resurrection topic](/categories/resurrection) sets out the evidence.
+**He was not crucified.** "They neither killed nor crucified him, it was only made to appear so" (شُبِّهَ لَهُمْ, *shubbiha lahum*, Quran 4:157)[^319][^183]. This single verse, written about six hundred years after the event, by a man in Arabia with no access to the sources, stands against every first-century source there is. Christian writers, the Roman historian Tacitus and the Jewish historian Josephus all report the execution, and his crucifixion is among the most secure facts of ancient history[^320][^321]. If God made someone else look like Jesus, he deceived the disciples, and on the Quran's own account he founded Christianity by that deception. The [resurrection topic](/categories/resurrection) sets out the evidence.
 
-**He is not the Son of God.** The Dome of the Rock in Jerusalem, built in 691 and the earliest large Islamic monument, carries inscriptions aimed directly at Christians[^315]. "Those who say Allah is one in a Trinity have certainly fallen into disbelief" (Quran 5:73)[^316][^183]. The reasoning given is that Jesus and Mary "both ate food" (Quran 5:75), which answers a belief Christians do not hold. The [Trinity topic](/categories/trinity) sets out what they do hold.
+**He is not the Son of God.** The Dome of the Rock in Jerusalem, built in 691 and the earliest large Islamic monument, carries inscriptions aimed directly at Christians[^322]. "Those who say Allah is one in a Trinity have certainly fallen into disbelief" (Quran 5:73)[^323][^183]. The reasoning given is that Jesus and Mary "both ate food" (Quran 5:75), which answers a belief Christians do not hold. The [Trinity topic](/categories/trinity) sets out what they do hold.
 
-**What Islam itself says of the two.** Muslims teach that Jesus was born of a virgin and that Muhammad was not (Quran 19:20). They teach that Jesus was "a pure son" (Quran 19:19) who is never told to seek forgiveness, while Muhammad is told to do so more than once (Quran 47:19). The Quran credits Jesus with healing the blind and the leper and raising the dead (Quran 3:49), and when Muhammad is asked for signs it replies that "Signs are only with Allah" and that the Book is enough (Quran 29:50-51)[^317]. Later hadith attribute miracles to Muhammad, such as the splitting of the moon, but the Quran itself does not credit him with healing or raising anyone. On Islam's own account, then, the one it calls a lesser prophet is the one without sin, born of a virgin and raising the dead, and those facts raise the question of why he should not be followed above the one who came after him.
+**What Islam itself says of the two.** Muslims teach that Jesus was born of a virgin and that Muhammad was not (Quran 19:20). They teach that Jesus was "a pure son" (Quran 19:19) who is never told to seek forgiveness, while Muhammad is told to do so more than once (Quran 47:19). The Quran credits Jesus with healing the blind and the leper and raising the dead (Quran 3:49), and when Muhammad is asked for signs it replies that "Signs are only with Allah" and that the Book is enough (Quran 29:50-51)[^324]. Later hadith attribute miracles to Muhammad, such as the splitting of the moon, but the Quran itself does not credit him with healing or raising anyone. On Islam's own account, then, the one it calls a lesser prophet is the one without sin, born of a virgin and raising the dead, and those facts raise the question of why he should not be followed above the one who came after him.
 
 **The consequences.** Without the cross there is no atonement. Islam offers a scale and an unknown verdict; the gospel gives a sinner a substitute and a certain one.
 
@@ -473,20 +488,20 @@ The Quran honours Jesus: born of a virgin, called the Messiah, a worker of mirac
       content: `
 Christianity spread for three centuries as a persecuted minority with no army. Islam spread within a generation by conquest, as its own historians record with pride.
 
-**The first wars.** When Muhammad died, Arabian tribes that tried to leave the new state were brought back by force in the Ridda (apostasy) wars of 632 to 633[^318][^319].
+**The first wars.** When Muhammad died, Arabian tribes that tried to leave the new state were brought back by force in the Ridda (apostasy) wars of 632 to 633[^325][^326].
 
-**The great conquests.** Muslim armies took Syria and Palestine between 634 and 638, breaking Byzantine power at the Yarmuk in 636[^320][^321][^62]. They broke the Persian army at al-Qadisiyyah[^322][^323] and ended the Sasanian Empire by 651[^324][^325], took Egypt between 639 and 642[^326][^321], and entered Spain in 711[^327][^328], until the advance into France was checked near Tours in 732[^329][^330]. Within about a century of Muhammad's death the old Christian heartlands of the Near East and North Africa were under Muslim rule[^331][^332].
+**The great conquests.** Muslim armies took Syria and Palestine between 634 and 638, breaking Byzantine power at the Yarmuk in 636[^327][^328][^62]. They broke the Persian army at al-Qadisiyyah[^329][^330] and ended the Sasanian Empire by 651[^331][^332], took Egypt between 639 and 642[^333][^328], and entered Spain in 711[^334][^335], until the advance into France was checked near Tours in 732[^336][^337]. Within about a century of Muhammad's death the old Christian heartlands of the Near East and North Africa were under Muslim rule[^338][^339].
 
 <?viz islam/conquest-map?>
 
 
-**Life under Islam.** Jews and Christians could keep their faith as *dhimmi*, protected subjects who paid the jizya tax[^333][^334], with the humbling that Quran 9:29 requires, and the theologian al-Razi described the tax as an incentive to convert[^335][^265]. The Pact of Umar, the traditional statement of their terms, has Christians promise not to erect a monastery or church or restore any place of worship in need of repair[^336][^337]. Conversion was often gradual, and historians caution against imagining forced mass conversion as the rule[^338]. This was tolerance by the standards of its age, and it was also a permanent second-class status.
+**Life under Islam.** Jews and Christians could keep their faith as *dhimmi*, protected subjects who paid the jizya tax[^340][^341], with the humbling that Quran 9:29 requires, and the theologian al-Razi described the tax as an incentive to convert[^342][^272]. The Pact of Umar, the traditional statement of their terms, has Christians promise not to erect a monastery or church or restore any place of worship in need of repair[^343][^344]. Conversion was often gradual, and historians caution against imagining forced mass conversion as the rule[^345]. This was tolerance by the standards of its age, and it was also a permanent second-class status.
 
-**Civil war.** The first civil war of 656 to 661 began within a generation of Muhammad[^6][^339]. Three of the first four caliphs were assassinated[^62][^340].
+**Civil war.** The first civil war of 656 to 661 began within a generation of Muhammad[^6][^346]. Three of the first four caliphs were assassinated[^62][^347].
 
-**Crusades and Constantinople.** After the Seljuk victory at Manzikert in 1071 opened Anatolia[^341][^342], the Byzantine emperor appealed to the West, and the First Crusade followed[^343][^344]. The Crusades included real atrocities by Christians, among them massacres, which Jesus' teaching condemns[^345][^346]. They were also a late response to four and a half centuries of conquest. The Ottomans took Constantinople in 1453[^347][^348] and took Christian boys as a levy for their army and state, the *devshirme*[^349].
+**Crusades and Constantinople.** After the Seljuk victory at Manzikert in 1071 opened Anatolia[^348][^349], the Byzantine emperor appealed to the West, and the First Crusade followed[^350][^351]. The Crusades included real atrocities by Christians, among them massacres, which Jesus' teaching condemns[^352][^353]. They were also a late response to four and a half centuries of conquest. The Ottomans took Constantinople in 1453[^354][^355] and took Christian boys as a levy for their army and state, the *devshirme*[^356].
 
-**Slavery.** An estimated 10 to 18 million Africans were enslaved by Arab traders between the seventh and twentieth centuries[^350][^135]. **Armenians.** The Ottoman state's destruction of its Armenian Christians during the First World War is among the worst crimes of the modern era, though it had nationalist as well as religious motives[^351][^352].
+**Slavery.** An estimated 10 to 18 million Africans were enslaved by Arab traders between the seventh and twentieth centuries[^357][^135]. **Armenians.** The Ottoman state's destruction of its Armenian Christians during the First World War is among the worst crimes of the modern era, though it had nationalist as well as religious motives[^358][^359].
 
 **A fair statement.** Muslim civilisation also produced great achievement in medicine, mathematics and scholarship, and most Muslims living now are peaceful and want nothing to do with those who kill in Islam's name. The argument here concerns the founder and the pattern he set: a religion that spread by the sword in its first century has a different origin from one whose founder was killed by the sword and whose first followers died rather than draw it.
 `,
@@ -496,17 +511,17 @@ Christianity spread for three centuries as a persecuted minority with no army. I
       title: "From the Caliphs to Today",
       tags: ["History"],
       content: `
-**The first caliphs (632 to 661).** Abu Bakr, Umar, Uthman and Ali succeeded Muhammad, and under them the conquests began[^353][^354]. Their rule ended in civil war.
+**The first caliphs (632 to 661).** Abu Bakr, Umar, Uthman and Ali succeeded Muhammad, and under them the conquests began[^360][^361]. Their rule ended in civil war.
 
-**The Umayyads (661 to 750).** Ruling from Damascus, this dynasty took the empire from Spain to Central Asia and made Arabic the language of government[^355][^356]. The Dome of the Rock is theirs.
+**The Umayyads (661 to 750).** Ruling from Damascus, this dynasty took the empire from Spain to Central Asia and made Arabic the language of government[^362][^363]. The Dome of the Rock is theirs.
 
-**The Abbasids (750 to 1258).** They overthrew the Umayyads, moved the capital to Baghdad, and presided over the height of Islamic learning, until the Mongols sacked Baghdad in 1258[^357][^358].
+**The Abbasids (750 to 1258).** They overthrew the Umayyads, moved the capital to Baghdad, and presided over the height of Islamic learning, until the Mongols sacked Baghdad in 1258[^364][^365].
 
-**Al-Andalus (711 to 1492).** Muslim rule in Spain produced a brilliant culture. Periods of relative tolerance alternated with periods of harsh rule, and it ended with the fall of Granada in 1492[^359].
+**Al-Andalus (711 to 1492).** Muslim rule in Spain produced a brilliant culture. Periods of relative tolerance alternated with periods of harsh rule, and it ended with the fall of Granada in 1492[^366].
 
-**The Ottomans (about 1300 to 1924).** The Ottoman sultans claimed the caliphate, and Turkey abolished it in 1924[^360][^361]. It has not been restored by any widely recognised authority.
+**The Ottomans (about 1300 to 1924).** The Ottoman sultans claimed the caliphate, and Turkey abolished it in 1924[^367][^368]. It has not been restored by any widely recognised authority.
 
-**Modern movements.** Muhammad ibn Abd al-Wahhab's strict reform movement of the eighteenth century allied with the House of Saud and shaped Saudi Arabia[^362][^363]. The Muslim Brotherhood, founded by Hassan al-Banna in Egypt in 1928, sought to order society by sharia[^364][^365]. In 2014 the Islamic State declared a caliphate in Iraq and Syria and restored slavery and public executions, citing the early sources[^366]. The great majority of Muslims and their scholars reject it, and its victims were mostly Muslims. Its existence still raises the question of what the founder's example permits.
+**Modern movements.** Muhammad ibn Abd al-Wahhab's strict reform movement of the eighteenth century allied with the House of Saud and shaped Saudi Arabia[^369][^370]. The Muslim Brotherhood, founded by Hassan al-Banna in Egypt in 1928, sought to order society by sharia[^371][^372]. In 2014 the Islamic State declared a caliphate in Iraq and Syria and restored slavery and public executions, citing the early sources[^373]. The great majority of Muslims and their scholars reject it, and its victims were mostly Muslims. Its existence still raises the question of what the founder's example permits.
 `,
     },
     {
@@ -520,11 +535,11 @@ Christianity spread for three centuries as a persecuted minority with no army. I
 
 **"The Trinity is three gods, and it is illogical."** Christians confess one God. The doctrine says one in essence and three in person, not one and three in the same sense. See [the Trinity](/categories/trinity).
 
-**"Paul invented Christianity."** The creed Paul quotes in 1 Corinthians 15 was formed within a few years of the crucifixion and received from those before him, and he records that Peter, James and John extended him fellowship (Galatians 2:9). The Quran also praises Jesus' disciples as standing up for God (Quran 61:14)[^367], which leaves it unexplained how the movement they led went wrong so early and left no trace of the supposed original.
+**"Paul invented Christianity."** The creed Paul quotes in 1 Corinthians 15 was formed within a few years of the crucifixion and received from those before him, and he records that Peter, James and John extended him fellowship (Galatians 2:9). The Quran also praises Jesus' disciples as standing up for God (Quran 61:14)[^374], which leaves it unexplained how the movement they led went wrong so early and left no trace of the supposed original.
 
-**"No one can produce anything like the Quran."** The challenge (Quran 2:23)[^368] names no objective test. Literary excellence is not evidence of divine authorship, or Homer and Shakespeare would qualify. Muhammad's Meccan critics themselves dismissed its stories as tales of the ancients.
+**"No one can produce anything like the Quran."** The challenge (Quran 2:23)[^375] names no objective test. Literary excellence is not evidence of divine authorship, or Homer and Shakespeare would qualify. Muhammad's Meccan critics themselves dismissed its stories as tales of the ancients.
 
-**"The Quran predicted modern science."** Such claims are read back after science discovers something, and depend on stretching Arabic words[^369]. A book with these errors cannot be saved by reading modern physics into its vaguest lines.
+**"The Quran predicted modern science."** Such claims are read back after science discovers something, and depend on stretching Arabic words[^376]. A book with these errors cannot be saved by reading modern physics into its vaguest lines.
 `,
     },
     {
@@ -534,18 +549,18 @@ Christianity spread for three centuries as a persecuted minority with no army. I
       content: `
 A weak argument is easily refuted and damages the strong ones beside it, and several circulate among Christians.
 
-* **"Allah is a moon god."** Arabic-speaking Christians and Jews use Allah as the word for God[^370][^371]. The problem with Islam's God lies in what the Quran says about him, not in the name.
-* **"The seas that do not mix."** Critics and apologists both cite the Quran's two seas with a barrier between them (Quran 55:19-20)[^372]. The waters meant can always be redefined, and nothing is settled.
+* **"Allah is a moon god."** Arabic-speaking Christians and Jews use Allah as the word for God[^377][^378]. The problem with Islam's God lies in what the Quran says about him, not in the name.
+* **"The seas that do not mix."** Critics and apologists both cite the Quran's two seas with a barrier between them (Quran 55:19-20)[^379]. The waters meant can always be redefined, and nothing is settled.
 * **Word-level disputes over embryology.** The stages in Quran 23:14, where bones come before flesh, are argued over by reading the Arabic words loosely or strictly. The claim about the source of semen is plainer, and it is the better one to raise.
 
-* **"Taqiyya means Muslims are always allowed to lie."** *Taqiyya* (تقية, caution, prudence) is the permission to conceal one's faith under threat of persecution or death, drawn from Quran 16:106, which excuses one "compelled while his heart is secure in faith", and Quran 3:28[^373][^374][^375]. It was developed mainly in Shia Islam, whose followers were often persecuted, and most Sunni scholars limit it to duress. Using it to claim that nothing a Muslim says can be trusted cannot be disproved by any answer, insults sincere Muslims and ends the conversation.
+* **"Taqiyya means Muslims are always allowed to lie."** *Taqiyya* (تقية, caution, prudence) is the permission to conceal one's faith under threat of persecution or death, drawn from Quran 16:106, which excuses one "compelled while his heart is secure in faith", and Quran 3:28[^380][^381][^382]. It was developed mainly in Shia Islam, whose followers were often persecuted, and most Sunni scholars limit it to duress. Using it to claim that nothing a Muslim says can be trusted cannot be disproved by any answer, insults sincere Muslims and ends the conversation.
 
 * **Treating all Muslims as the worst Muslims.** Most reject terrorism and many are ashamed of it. Pressing the point on the person in front of you is unjust, and it closes the conversation.
 * **Winning the argument and losing the person.** Peter's instruction covers this: "with gentleness and respect" (1 Peter 3:15).
 `,
     },
   ],
-    sources: [
+      sources: [
     "1. [Academic] Pew Research Center. 'How the Global Religious Landscape Changed From 2010 to 2020.' https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/",
     "2. [Reference] BBC Religions. 'Islam: Five Pillars of Islam.' https://www.bbc.co.uk/religion/religions/islam/practices/fivepillars.shtml",
     "3. [Wikipedia] 'Five Pillars of Islam.' https://en.wikipedia.org/wiki/Five_Pillars_of_Islam",
@@ -805,122 +820,129 @@ A weak argument is easily refuted and damages the strong ones beside it, and sev
     "257. [Academic] 'Birmingham Qur'an manuscript dated among the oldest in the world - University of Birmingham.' University of Birmingham. https://www.birmingham.ac.uk/news/latest/2015/07/quran-manuscript-22-07-15.aspx",
     "258. [Wikipedia] 'Birmingham Quran manuscript.' https://en.wikipedia.org/wiki/Birmingham_Quran_manuscript",
     "259. [Wikipedia] 'Qira'at.' https://en.wikipedia.org/wiki/Qira%27at",
-    "260. [Primary Source] The Quran 4:82. Quran.com. https://quran.com/4/82",
-    "261. [Primary Source] The Quran 2:106. Quran.com. https://quran.com/2/106",
-    "262. [Primary Source] The Quran 16:101. Quran.com. https://quran.com/16/101",
-    "263. [Primary Source] The Quran 2:256. Quran.com. https://quran.com/2/256",
-    "264. [Primary Source] The Quran 9:5. Quran.com. https://quran.com/9/5",
-    "265. [Primary Source] The Quran 9:29. Quran.com. https://quran.com/9/29",
-    "266. [Primary Source] Sahih al-Bukhari 25. Hadith Unlocked. https://hadithunlocked.com/bukhari:25",
-    "267. [Wikipedia] 'Sword Verse.' https://en.wikipedia.org/wiki/Sword_Verse",
-    "268. [Primary Source] The Quran 4:11-12. Quran.com. https://quran.com/4/11-12",
-    "269. [Reference] Majalla. ''Awl.' https://majalla.org/ilm/awl/",
-    "270. [Primary Source] The Quran 5:47. Quran.com. https://quran.com/5/47",
-    "271. [Primary Source] The Quran 5:68. Quran.com. https://quran.com/5/68",
-    "272. [Primary Source] The Quran 10:94. Quran.com. https://quran.com/10/94",
-    "273. [Primary Source] The Quran 6:115. Quran.com. https://quran.com/6/115",
-    "274. [Wikipedia] 'Tahrif.' https://en.wikipedia.org/wiki/Tahrif",
-    "275. [Academic] Gordon Nickel. Early Muslim Accusations of Taḥrīf:Muqātil Ibn Sulaymān’s Commentary On Key Qur’anic Verses. BRILL eBooks, 2007. https://doi.org/10.1163/ej.9789004155589.i-421.53",
-    "276. [Encyclopedia] Catholic Encyclopedia (1913), New Advent. 'Codex Vaticanus.' https://www.newadvent.org/cathen/04086a.htm",
-    "277. [Archaeology] 'What’s Missing from Codex Sinaiticus, the Oldest New Testament?.' Biblical Archaeology Society. https://www.biblicalarchaeology.org/daily/biblical-topics/bible-versions-and-translations/absent-from-codex-sinaiticus-oldest-new-testament/",
-    "278. [Wikipedia] 'Codex Vaticanus.' https://en.wikipedia.org/wiki/Codex_Vaticanus",
-    "279. [Wikipedia] 'Codex Sinaiticus.' https://en.wikipedia.org/wiki/Codex_Sinaiticus",
-    "280. [Primary Source] The Quran 61:6. Quran.com. https://quran.com/61/6",
-    "281. [Wikipedia] 'Paraclete.' https://en.wikipedia.org/wiki/Paraclete",
-    "282. [Encyclopedia] Catholic Encyclopedia (1913), New Advent. 'Paraclete.' https://www.newadvent.org/cathen/11469a.htm",
-    "283. [Primary Source] The Quran 7:157. Quran.com. https://quran.com/7/157",
-    "284. [Reference] Bible Hub Interlinear Bible. 'Deuteronomy 18:15.' https://biblehub.com/interlinear/deuteronomy/18-15.htm",
-    "285. [Wikipedia] 'Gospel of Barnabas.' https://en.wikipedia.org/wiki/Gospel_of_Barnabas",
-    "286. [Encyclopedia] Catholic Encyclopedia (1913), New Advent. 'Holy Year of Jubilee.' https://www.newadvent.org/cathen/08531c.htm",
-    "287. [Primary Source] The Quran 47:15. Quran.com. https://quran.com/47/15",
-    "288. [Primary Source] The Quran 76:19. Quran.com. https://quran.com/76/19",
-    "289. [Primary Source] The Quran 44:54. Quran.com. https://quran.com/44/54",
-    "290. [Primary Source] The Quran 56:22-23. Quran.com. https://quran.com/56/22-23",
-    "291. [Primary Source] The Quran 55:72. Quran.com. https://quran.com/55/72",
-    "292. [Primary Source] The Quran 55:56. Quran.com. https://quran.com/55/56",
-    "293. [Primary Source] The Quran 56:36-37. Quran.com. https://quran.com/56/36-37",
-    "294. [Primary Source] The Quran 78:33. Quran.com. https://quran.com/78/33",
-    "295. [Primary Source] Ibn Kathir, Tafsir on Quran 78:33. Quran.com. https://quran.com/78/33/tafsirs/en-tafisr-ibn-kathir",
-    "296. [Primary Source] Sahih al-Bukhari 3245. Hadith Unlocked. https://hadithunlocked.com/bukhari:3245",
-    "297. [Primary Source] Sahih Muslim 2834a. Hadith Unlocked. https://hadithunlocked.com/muslim:2834a",
-    "298. [Primary Source] Sahih al-Bukhari 4879. Hadith Unlocked. https://hadithunlocked.com/bukhari:4879",
-    "299. [Primary Source] Jami at-Tirmidhi 1663. Hadith Unlocked. https://hadithunlocked.com/tirmidhi:1663",
-    "300. [Primary Source] The Quran 33:35. Quran.com. https://quran.com/33/35",
-    "301. [Primary Source] The Quran 4:56. Quran.com. https://quran.com/4/56",
-    "302. [Primary Source] Sahih al-Bukhari 3265. Hadith Unlocked. https://hadithunlocked.com/bukhari:3265",
-    "303. [Primary Source] The Quran 22:19-21. Quran.com. https://quran.com/22/19-21",
-    "304. [Primary Source] The Quran 14:16-17. Quran.com. https://quran.com/14/16-17",
-    "305. [Primary Source] The Quran 37:64-67. Quran.com. https://quran.com/37/64-67",
-    "306. [Primary Source] The Quran 44:45-46. Quran.com. https://quran.com/44/45-46",
-    "307. [Primary Source] Sahih al-Bukhari 6561. Hadith Unlocked. https://hadithunlocked.com/bukhari:6561",
-    "308. [Primary Source] Sahih al-Bukhari 3883. Hadith Unlocked. https://hadithunlocked.com/bukhari:3883",
-    "309. [Primary Source] Sahih al-Bukhari 3241. Hadith Unlocked. https://hadithunlocked.com/bukhari:3241",
-    "310. [Primary Source] The Quran 19:71. Quran.com. https://quran.com/19/71",
-    "311. [Primary Source] Sahih Muslim 2767a. Hadith Unlocked. https://hadithunlocked.com/muslim:2767a",
-    "312. [Primary Source] The Quran 4:157. Quran.com. https://quran.com/4/157",
-    "313. [Wikipedia] 'Crucifixion of Jesus.' https://en.wikipedia.org/wiki/Crucifixion_of_Jesus",
-    "314. [Primary Source] Tacitus, Annals, book 15. Internet Classics Archive, MIT. https://classics.mit.edu/Tacitus/annals.11.xv.html",
-    "315. [Wikipedia] 'Dome of the Rock.' https://en.wikipedia.org/wiki/Dome_of_the_Rock",
-    "316. [Primary Source] The Quran 5:73-75. Quran.com. https://quran.com/5/72-75",
-    "317. [Primary Source] The Quran 29:50-51. Quran.com. https://quran.com/29/50-51",
-    "318. [Encyclopedia] World History Encyclopedia. 'Ridda Wars.' https://www.worldhistory.org/Ridda_Wars/",
-    "319. [Wikipedia] 'Ridda Wars.' https://en.wikipedia.org/wiki/Ridda_Wars",
-    "320. [Wikipedia] 'Muslim conquest of the Levant.' https://en.wikipedia.org/wiki/Muslim_conquest_of_the_Levant",
-    "321. [Wikipedia] 'Battle of Yarmuk.' https://en.wikipedia.org/wiki/Battle_of_Yarmuk",
-    "322. [Academic] 'ʿARAB ii. Arab conquest of Iran.' Encyclopaedia Iranica. https://www.iranicaonline.org/articles/arab-ii",
-    "323. [Wikipedia] 'Battle of al-Qādisiyyah.' https://en.wikipedia.org/wiki/Battle_of_al-Q%C4%81disiyyah",
-    "324. [Encyclopedia] World History Encyclopedia. 'Sasanian Empire.' https://www.worldhistory.org/Sasanian_Empire/",
-    "325. [Wikipedia] 'Sasanian Empire.' https://en.wikipedia.org/wiki/Sasanian_Empire",
-    "326. [Wikipedia] 'Muslim conquest of Egypt.' https://en.wikipedia.org/wiki/Muslim_conquest_of_Egypt",
-    "327. [Wikipedia] 'Umayyad conquest of Hispania.' https://en.wikipedia.org/wiki/Umayyad_conquest_of_Hispania",
-    "328. [Academic] Collins. Visigothic Spain 409–711. Spain, 2000. https://doi.org/10.1093/oso/9780198206194.003.0003",
-    "329. [Wikipedia] 'Battle of Tours.' https://en.wikipedia.org/wiki/Battle_of_Tours",
-    "330. [Primary Source] Edward Gibbon, The Decline and Fall of the Roman Empire, chapter 52. Christian Classics Ethereal Library. https://www.ccel.org/g/gibbon/decline/volume2/chap52.htm",
-    "331. [Wikipedia] 'Early Muslim conquests.' https://en.wikipedia.org/wiki/Early_Muslim_conquests",
-    "332. [Academic] Millar. Epilogue Connecting to Muhammad?. Religion, Language and Community in the Roman Near East, 2013. https://doi.org/10.5871/bacad/9780197265574.003.0005",
-    "333. [Wikipedia] 'Dhimmi.' https://en.wikipedia.org/wiki/Dhimmi",
-    "334. [Academic] Bernard Lewis, on non-Muslims under Islamic rule. Internet History Sourcebooks, Fordham University. https://www.fordham.edu/halsall/med/lewis1.html",
-    "335. [Wikipedia] 'Jizya.' https://en.wikipedia.org/wiki/Jizya",
-    "336. [Primary Source] The Pact of Umar. Internet History Sourcebooks, Fordham University. https://sourcebooks.fordham.edu/source/pact-umar.asp",
-    "337. [Wikipedia] 'Pact of Umar.' https://en.wikipedia.org/wiki/Pact_of_Umar",
-    "338. [Wikipedia] 'Spread of Islam.' https://en.wikipedia.org/wiki/Spread_of_Islam",
-    "339. [Wikipedia] 'First Fitna.' https://en.wikipedia.org/wiki/First_Fitna",
-    "340. [Wikipedia] 'Rashidun Caliphate.' https://en.wikipedia.org/wiki/Rashidun_Caliphate",
-    "341. [Academic] Kaya. 1071 BATTLE OF MANZIKERT AND THE MULTILAYERED POLITICAL STRUCTURE OF ANATOLIA A Critical Review Based on Turkish, Kurdish, and Byzantine Sources., 2026. https://doi.org/10.2139/ssrn.7436660",
-    "342. [Wikipedia] 'Battle of Manzikert.' https://en.wikipedia.org/wiki/Battle_of_Manzikert",
-    "343. [Encyclopedia] World History Encyclopedia. 'First Crusade.' https://www.worldhistory.org/First_Crusade/",
-    "344. [Wikipedia] 'First Crusade.' https://en.wikipedia.org/wiki/First_Crusade",
-    "345. [Wikipedia] 'Crusades.' https://en.wikipedia.org/wiki/Crusades",
-    "346. [Encyclopedia] World History Encyclopedia. 'Crusades.' https://www.worldhistory.org/Crusades/",
-    "347. [Academic] Harris. The Fall of Constantinople. The Oxford Handbook of History and International Relations, 2023. https://doi.org/10.1093/oxfordhb/9780198873457.013.35",
-    "348. [Wikipedia] 'Fall of Constantinople.' https://en.wikipedia.org/wiki/Fall_of_Constantinople",
-    "349. [Wikipedia] 'Devshirme.' https://en.wikipedia.org/wiki/Devshirme",
-    "350. [Wikipedia] 'Arab slave trade.' https://en.wikipedia.org/wiki/Arab_slave_trade",
-    "351. [Academic] United States Holocaust Memorial Museum, Holocaust Encyclopedia. 'The Armenian Genocide (1915-16): Overview.' https://encyclopedia.ushmm.org/content/en/article/the-armenian-genocide-1915-16-overview",
-    "352. [Wikipedia] 'Armenian genocide.' https://en.wikipedia.org/wiki/Armenian_genocide",
-    "353. [Encyclopedia] World History Encyclopedia. 'Islamic Caliphates.' https://www.worldhistory.org/Caliphate/",
-    "354. [Wikipedia] 'Caliphate.' https://en.wikipedia.org/wiki/Caliphate",
-    "355. [Encyclopedia] World History Encyclopedia. 'Umayyad Dynasty.' https://www.worldhistory.org/Umayyad_Caliphate/",
-    "356. [Wikipedia] 'Umayyad Caliphate.' https://en.wikipedia.org/wiki/Umayyad_Caliphate",
-    "357. [Encyclopedia] World History Encyclopedia. 'Abbasid Dynasty.' https://www.worldhistory.org/Abbasid_Caliphate/",
-    "358. [Wikipedia] 'Abbasid Caliphate.' https://en.wikipedia.org/wiki/Abbasid_Caliphate",
-    "359. [Wikipedia] 'Al-Andalus.' https://en.wikipedia.org/wiki/Al-Andalus",
-    "360. [Encyclopedia] World History Encyclopedia. 'Ottoman Empire.' https://www.worldhistory.org/Ottoman_Empire/",
-    "361. [Wikipedia] 'Ottoman Caliphate.' https://en.wikipedia.org/wiki/Ottoman_Caliphate",
-    "362. [Academic] David Commins. From Wahhabi to Salafi. Cambridge University Press eBooks, 2015. https://doi.org/10.1017/cbo9781139047586.011",
-    "363. [Wikipedia] 'Wahhabism.' https://en.wikipedia.org/wiki/Wahhabism",
-    "364. [Academic] Rachel Ehrenfeld. The Muslim Brotherhood Evolution: An Overview. American Foreign Policy Interests, 2011. https://doi.org/10.1080/10803920.2011.571059",
-    "365. [Wikipedia] 'Muslim Brotherhood.' https://en.wikipedia.org/wiki/Muslim_Brotherhood",
-    "366. [Wikipedia] 'Islamic State.' https://en.wikipedia.org/wiki/Islamic_State",
-    "367. [Primary Source] The Quran 61:14. Quran.com. https://quran.com/61/14",
-    "368. [Primary Source] The Quran 2:23. Quran.com. https://quran.com/2/23",
-    "369. [Wikipedia] 'Quran and miracles.' https://en.wikipedia.org/wiki/Quran_and_miracles",
-    "370. [Wikipedia] 'Allah.' https://en.wikipedia.org/wiki/Allah",
-    "371. [Encyclopedia] Catholic Encyclopedia (1913), New Advent. 'Allah.' https://www.newadvent.org/cathen/01316a.htm",
-    "372. [Primary Source] The Quran 55:19-20. Quran.com. https://quran.com/55/19-20",
-    "373. [Wikipedia] 'Taqiyya.' https://en.wikipedia.org/wiki/Taqiyya",
-    "374. [Primary Source] The Quran 16:106. Quran.com. https://quran.com/16/106",
-    "375. [Primary Source] The Quran 3:28. Quran.com. https://quran.com/3/28"
+    "260. [Primary Source] Jami at-Tirmidhi 3104. Sunnah.com. Including Ibn Masud's objection to Zayd ibn Thabit copying the codices. https://sunnah.com/tirmidhi:3104",
+    "261. [Islamic Source] Islamic Awareness. 'Recitation of the Quran in Various Qira'at and Related Issues.' The Muslim case that all canonical readings are revealed. https://www.islamic-awareness.org/quran/text/qiraat/",
+    "262. [Wikipedia] 'Ahruf.' The seven modes of revelation and their relation to the readings. https://en.wikipedia.org/wiki/Ahruf",
+    "263. [Primary Source] Sahih al-Bukhari 4992. Sunnah.com. The Quran revealed to be recited in seven ways. https://sunnah.com/bukhari:4992",
+    "264. [Wikipedia] 'Abu Bakr Ibn Mujahid.' The tenth-century scholar who fixed the seven readings. https://en.wikipedia.org/wiki/Ibn_Mujahid",
+    "265. [Wikipedia] 'Hafs.' The transmitter of the reading used in most of the Muslim world. https://en.wikipedia.org/wiki/Hafs",
+    "266. [Wikipedia] 'Warsh recitation.' The reading used across much of North Africa. https://en.wikipedia.org/wiki/Warsh_recitation",
+    "267. [Primary Source] The Quran 4:82. Quran.com. https://quran.com/4/82",
+    "268. [Primary Source] The Quran 2:106. Quran.com. https://quran.com/2/106",
+    "269. [Primary Source] The Quran 16:101. Quran.com. https://quran.com/16/101",
+    "270. [Primary Source] The Quran 2:256. Quran.com. https://quran.com/2/256",
+    "271. [Primary Source] The Quran 9:5. Quran.com. https://quran.com/9/5",
+    "272. [Primary Source] The Quran 9:29. Quran.com. https://quran.com/9/29",
+    "273. [Primary Source] Sahih al-Bukhari 25. Hadith Unlocked. https://hadithunlocked.com/bukhari:25",
+    "274. [Wikipedia] 'Sword Verse.' https://en.wikipedia.org/wiki/Sword_Verse",
+    "275. [Primary Source] The Quran 4:11-12. Quran.com. https://quran.com/4/11-12",
+    "276. [Reference] Majalla. ''Awl.' https://majalla.org/ilm/awl/",
+    "277. [Primary Source] The Quran 5:47. Quran.com. https://quran.com/5/47",
+    "278. [Primary Source] The Quran 5:68. Quran.com. https://quran.com/5/68",
+    "279. [Primary Source] The Quran 10:94. Quran.com. https://quran.com/10/94",
+    "280. [Primary Source] The Quran 6:115. Quran.com. https://quran.com/6/115",
+    "281. [Wikipedia] 'Tahrif.' https://en.wikipedia.org/wiki/Tahrif",
+    "282. [Academic] Gordon Nickel. Early Muslim Accusations of Taḥrīf:Muqātil Ibn Sulaymān’s Commentary On Key Qur’anic Verses. BRILL eBooks, 2007. https://doi.org/10.1163/ej.9789004155589.i-421.53",
+    "283. [Encyclopedia] Catholic Encyclopedia (1913), New Advent. 'Codex Vaticanus.' https://www.newadvent.org/cathen/04086a.htm",
+    "284. [Archaeology] 'What’s Missing from Codex Sinaiticus, the Oldest New Testament?.' Biblical Archaeology Society. https://www.biblicalarchaeology.org/daily/biblical-topics/bible-versions-and-translations/absent-from-codex-sinaiticus-oldest-new-testament/",
+    "285. [Wikipedia] 'Codex Vaticanus.' https://en.wikipedia.org/wiki/Codex_Vaticanus",
+    "286. [Wikipedia] 'Codex Sinaiticus.' https://en.wikipedia.org/wiki/Codex_Sinaiticus",
+    "287. [Primary Source] The Quran 61:6. Quran.com. https://quran.com/61/6",
+    "288. [Wikipedia] 'Paraclete.' https://en.wikipedia.org/wiki/Paraclete",
+    "289. [Encyclopedia] Catholic Encyclopedia (1913), New Advent. 'Paraclete.' https://www.newadvent.org/cathen/11469a.htm",
+    "290. [Primary Source] The Quran 7:157. Quran.com. https://quran.com/7/157",
+    "291. [Reference] Bible Hub Interlinear Bible. 'Deuteronomy 18:15.' https://biblehub.com/interlinear/deuteronomy/18-15.htm",
+    "292. [Wikipedia] 'Gospel of Barnabas.' https://en.wikipedia.org/wiki/Gospel_of_Barnabas",
+    "293. [Encyclopedia] Catholic Encyclopedia (1913), New Advent. 'Holy Year of Jubilee.' https://www.newadvent.org/cathen/08531c.htm",
+    "294. [Primary Source] The Quran 47:15. Quran.com. https://quran.com/47/15",
+    "295. [Primary Source] The Quran 76:19. Quran.com. https://quran.com/76/19",
+    "296. [Primary Source] The Quran 44:54. Quran.com. https://quran.com/44/54",
+    "297. [Primary Source] The Quran 56:22-23. Quran.com. https://quran.com/56/22-23",
+    "298. [Primary Source] The Quran 55:72. Quran.com. https://quran.com/55/72",
+    "299. [Primary Source] The Quran 55:56. Quran.com. https://quran.com/55/56",
+    "300. [Primary Source] The Quran 56:36-37. Quran.com. https://quran.com/56/36-37",
+    "301. [Primary Source] The Quran 78:33. Quran.com. https://quran.com/78/33",
+    "302. [Primary Source] Ibn Kathir, Tafsir on Quran 78:33. Quran.com. https://quran.com/78/33/tafsirs/en-tafisr-ibn-kathir",
+    "303. [Primary Source] Sahih al-Bukhari 3245. Hadith Unlocked. https://hadithunlocked.com/bukhari:3245",
+    "304. [Primary Source] Sahih Muslim 2834a. Hadith Unlocked. https://hadithunlocked.com/muslim:2834a",
+    "305. [Primary Source] Sahih al-Bukhari 4879. Hadith Unlocked. https://hadithunlocked.com/bukhari:4879",
+    "306. [Primary Source] Jami at-Tirmidhi 1663. Hadith Unlocked. https://hadithunlocked.com/tirmidhi:1663",
+    "307. [Primary Source] The Quran 33:35. Quran.com. https://quran.com/33/35",
+    "308. [Primary Source] The Quran 4:56. Quran.com. https://quran.com/4/56",
+    "309. [Primary Source] Sahih al-Bukhari 3265. Hadith Unlocked. https://hadithunlocked.com/bukhari:3265",
+    "310. [Primary Source] The Quran 22:19-21. Quran.com. https://quran.com/22/19-21",
+    "311. [Primary Source] The Quran 14:16-17. Quran.com. https://quran.com/14/16-17",
+    "312. [Primary Source] The Quran 37:64-67. Quran.com. https://quran.com/37/64-67",
+    "313. [Primary Source] The Quran 44:45-46. Quran.com. https://quran.com/44/45-46",
+    "314. [Primary Source] Sahih al-Bukhari 6561. Hadith Unlocked. https://hadithunlocked.com/bukhari:6561",
+    "315. [Primary Source] Sahih al-Bukhari 3883. Hadith Unlocked. https://hadithunlocked.com/bukhari:3883",
+    "316. [Primary Source] Sahih al-Bukhari 3241. Hadith Unlocked. https://hadithunlocked.com/bukhari:3241",
+    "317. [Primary Source] The Quran 19:71. Quran.com. https://quran.com/19/71",
+    "318. [Primary Source] Sahih Muslim 2767a. Hadith Unlocked. https://hadithunlocked.com/muslim:2767a",
+    "319. [Primary Source] The Quran 4:157. Quran.com. https://quran.com/4/157",
+    "320. [Wikipedia] 'Crucifixion of Jesus.' https://en.wikipedia.org/wiki/Crucifixion_of_Jesus",
+    "321. [Primary Source] Tacitus, Annals, book 15. Internet Classics Archive, MIT. https://classics.mit.edu/Tacitus/annals.11.xv.html",
+    "322. [Wikipedia] 'Dome of the Rock.' https://en.wikipedia.org/wiki/Dome_of_the_Rock",
+    "323. [Primary Source] The Quran 5:73-75. Quran.com. https://quran.com/5/72-75",
+    "324. [Primary Source] The Quran 29:50-51. Quran.com. https://quran.com/29/50-51",
+    "325. [Encyclopedia] World History Encyclopedia. 'Ridda Wars.' https://www.worldhistory.org/Ridda_Wars/",
+    "326. [Wikipedia] 'Ridda Wars.' https://en.wikipedia.org/wiki/Ridda_Wars",
+    "327. [Wikipedia] 'Muslim conquest of the Levant.' https://en.wikipedia.org/wiki/Muslim_conquest_of_the_Levant",
+    "328. [Wikipedia] 'Battle of Yarmuk.' https://en.wikipedia.org/wiki/Battle_of_Yarmuk",
+    "329. [Academic] 'ʿARAB ii. Arab conquest of Iran.' Encyclopaedia Iranica. https://www.iranicaonline.org/articles/arab-ii",
+    "330. [Wikipedia] 'Battle of al-Qādisiyyah.' https://en.wikipedia.org/wiki/Battle_of_al-Q%C4%81disiyyah",
+    "331. [Encyclopedia] World History Encyclopedia. 'Sasanian Empire.' https://www.worldhistory.org/Sasanian_Empire/",
+    "332. [Wikipedia] 'Sasanian Empire.' https://en.wikipedia.org/wiki/Sasanian_Empire",
+    "333. [Wikipedia] 'Muslim conquest of Egypt.' https://en.wikipedia.org/wiki/Muslim_conquest_of_Egypt",
+    "334. [Wikipedia] 'Umayyad conquest of Hispania.' https://en.wikipedia.org/wiki/Umayyad_conquest_of_Hispania",
+    "335. [Academic] Collins. Visigothic Spain 409–711. Spain, 2000. https://doi.org/10.1093/oso/9780198206194.003.0003",
+    "336. [Wikipedia] 'Battle of Tours.' https://en.wikipedia.org/wiki/Battle_of_Tours",
+    "337. [Primary Source] Edward Gibbon, The Decline and Fall of the Roman Empire, chapter 52. Christian Classics Ethereal Library. https://www.ccel.org/g/gibbon/decline/volume2/chap52.htm",
+    "338. [Wikipedia] 'Early Muslim conquests.' https://en.wikipedia.org/wiki/Early_Muslim_conquests",
+    "339. [Academic] Millar. Epilogue Connecting to Muhammad?. Religion, Language and Community in the Roman Near East, 2013. https://doi.org/10.5871/bacad/9780197265574.003.0005",
+    "340. [Wikipedia] 'Dhimmi.' https://en.wikipedia.org/wiki/Dhimmi",
+    "341. [Academic] Bernard Lewis, on non-Muslims under Islamic rule. Internet History Sourcebooks, Fordham University. https://www.fordham.edu/halsall/med/lewis1.html",
+    "342. [Wikipedia] 'Jizya.' https://en.wikipedia.org/wiki/Jizya",
+    "343. [Primary Source] The Pact of Umar. Internet History Sourcebooks, Fordham University. https://sourcebooks.fordham.edu/source/pact-umar.asp",
+    "344. [Wikipedia] 'Pact of Umar.' https://en.wikipedia.org/wiki/Pact_of_Umar",
+    "345. [Wikipedia] 'Spread of Islam.' https://en.wikipedia.org/wiki/Spread_of_Islam",
+    "346. [Wikipedia] 'First Fitna.' https://en.wikipedia.org/wiki/First_Fitna",
+    "347. [Wikipedia] 'Rashidun Caliphate.' https://en.wikipedia.org/wiki/Rashidun_Caliphate",
+    "348. [Academic] Kaya. 1071 BATTLE OF MANZIKERT AND THE MULTILAYERED POLITICAL STRUCTURE OF ANATOLIA A Critical Review Based on Turkish, Kurdish, and Byzantine Sources., 2026. https://doi.org/10.2139/ssrn.7436660",
+    "349. [Wikipedia] 'Battle of Manzikert.' https://en.wikipedia.org/wiki/Battle_of_Manzikert",
+    "350. [Encyclopedia] World History Encyclopedia. 'First Crusade.' https://www.worldhistory.org/First_Crusade/",
+    "351. [Wikipedia] 'First Crusade.' https://en.wikipedia.org/wiki/First_Crusade",
+    "352. [Wikipedia] 'Crusades.' https://en.wikipedia.org/wiki/Crusades",
+    "353. [Encyclopedia] World History Encyclopedia. 'Crusades.' https://www.worldhistory.org/Crusades/",
+    "354. [Academic] Harris. The Fall of Constantinople. The Oxford Handbook of History and International Relations, 2023. https://doi.org/10.1093/oxfordhb/9780198873457.013.35",
+    "355. [Wikipedia] 'Fall of Constantinople.' https://en.wikipedia.org/wiki/Fall_of_Constantinople",
+    "356. [Wikipedia] 'Devshirme.' https://en.wikipedia.org/wiki/Devshirme",
+    "357. [Wikipedia] 'Arab slave trade.' https://en.wikipedia.org/wiki/Arab_slave_trade",
+    "358. [Academic] United States Holocaust Memorial Museum, Holocaust Encyclopedia. 'The Armenian Genocide (1915-16): Overview.' https://encyclopedia.ushmm.org/content/en/article/the-armenian-genocide-1915-16-overview",
+    "359. [Wikipedia] 'Armenian genocide.' https://en.wikipedia.org/wiki/Armenian_genocide",
+    "360. [Encyclopedia] World History Encyclopedia. 'Islamic Caliphates.' https://www.worldhistory.org/Caliphate/",
+    "361. [Wikipedia] 'Caliphate.' https://en.wikipedia.org/wiki/Caliphate",
+    "362. [Encyclopedia] World History Encyclopedia. 'Umayyad Dynasty.' https://www.worldhistory.org/Umayyad_Caliphate/",
+    "363. [Wikipedia] 'Umayyad Caliphate.' https://en.wikipedia.org/wiki/Umayyad_Caliphate",
+    "364. [Encyclopedia] World History Encyclopedia. 'Abbasid Dynasty.' https://www.worldhistory.org/Abbasid_Caliphate/",
+    "365. [Wikipedia] 'Abbasid Caliphate.' https://en.wikipedia.org/wiki/Abbasid_Caliphate",
+    "366. [Wikipedia] 'Al-Andalus.' https://en.wikipedia.org/wiki/Al-Andalus",
+    "367. [Encyclopedia] World History Encyclopedia. 'Ottoman Empire.' https://www.worldhistory.org/Ottoman_Empire/",
+    "368. [Wikipedia] 'Ottoman Caliphate.' https://en.wikipedia.org/wiki/Ottoman_Caliphate",
+    "369. [Academic] David Commins. From Wahhabi to Salafi. Cambridge University Press eBooks, 2015. https://doi.org/10.1017/cbo9781139047586.011",
+    "370. [Wikipedia] 'Wahhabism.' https://en.wikipedia.org/wiki/Wahhabism",
+    "371. [Academic] Rachel Ehrenfeld. The Muslim Brotherhood Evolution: An Overview. American Foreign Policy Interests, 2011. https://doi.org/10.1080/10803920.2011.571059",
+    "372. [Wikipedia] 'Muslim Brotherhood.' https://en.wikipedia.org/wiki/Muslim_Brotherhood",
+    "373. [Wikipedia] 'Islamic State.' https://en.wikipedia.org/wiki/Islamic_State",
+    "374. [Primary Source] The Quran 61:14. Quran.com. https://quran.com/61/14",
+    "375. [Primary Source] The Quran 2:23. Quran.com. https://quran.com/2/23",
+    "376. [Wikipedia] 'Quran and miracles.' https://en.wikipedia.org/wiki/Quran_and_miracles",
+    "377. [Wikipedia] 'Allah.' https://en.wikipedia.org/wiki/Allah",
+    "378. [Encyclopedia] Catholic Encyclopedia (1913), New Advent. 'Allah.' https://www.newadvent.org/cathen/01316a.htm",
+    "379. [Primary Source] The Quran 55:19-20. Quran.com. https://quran.com/55/19-20",
+    "380. [Wikipedia] 'Taqiyya.' https://en.wikipedia.org/wiki/Taqiyya",
+    "381. [Primary Source] The Quran 16:106. Quran.com. https://quran.com/16/106",
+    "382. [Primary Source] The Quran 3:28. Quran.com. https://quran.com/3/28"
   ],
   lastUpdated: "10-11-2026"
 }

@@ -29,37 +29,80 @@ function SourceDates() {
   return (
     <VisualCard
       title="When the sources were written"
-      subtitle="The texts behind the most-cited parallels, set against the New Testament. Egyptian myths of Osiris and Horus are far older (the Pyramid Texts go back to the third millennium BC), but the fullest connected telling is Plutarch's. Hover a bar for details."
-      note="Ranges are approximate scholarly dates. The Gospel dates follow the canon topic."
+      subtitle="Every source the page discusses, from Horus and the Babylonian epics to the Roman emperors, before and after the New Testament. The older sources are real, but the details claimed as parallels to Jesus are mostly found only in the later ones. Hover or tap a bar for what each source says."
+      note="Ranges are approximate scholarly dates. Gospel dates follow the canon topic. Composition and the earliest surviving copy can differ by centuries."
       sources={[
+        WIKI("Pyramid Texts"),
+        WIKI("Dumuzid"),
+        WIKI("Code of Hammurabi"),
+        WIKI("Atra-Hasis"),
+        WIKI("Great Hymn to the Aten"),
+        WIKI("Instruction of Amenemope"),
+        WIKI("Enūma Eliš", "Enuma Elish"),
+        WIKI("Gilgamesh flood myth"),
+        WIKI("Sargon of Akkad"),
+        WIKI("Fall of Babylon"),
+        WIKI("Imperial cult of ancient Rome"),
+        WIKI("Priene calendar inscription"),
+        WIKI("Avesta"),
+        WIKI("Mitra"),
+        WIKI("Baal Cycle"),
+        WIKI("Dionysus"),
+        WIKI("Adonis"),
+        WIKI("The Bacchae"),
+        WIKI("Mahabharata"),
+        WIKI("Attis"),
         WIKI("Dating the Bible"),
         WIKI("Plutarch"),
         WIKI("Mithraic mysteries"),
-        WIKI("Pausanias (geographer)", "Pausanias"),
         WIKI("Apollonius of Tyana"),
         WIKI("Sol Invictus"),
         WIKI("Bhagavata Purana"),
+        WIKI("Saoshyant"),
+        WIKI("Denkard"),
+        { label: "Sacred Texts, The Pyramid Texts (Mercer translation)", url: "https://sacred-texts.com/egy/pyt/index.htm" },
+        { label: "Perseus, Euripides, Bacchae", url: "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0092" },
+        { label: "Perseus, Herodotus, Histories 2.171", url: "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=2:chapter=171" },
       ]}
     >
       <RangeChart
-        min={0}
+        min={-2500}
         max={1000}
-        ticks={[0, 200, 400, 600, 800, 1000]}
-        format={(n) => `AD ${n}`}
-        groups={["New Testament", "Claimed parallel"]}
-        labelWidth={210}
+        ticks={[-2500, -2000, -1500, -1000, -500, 1, 500, 1000]}
+        format={(n) => (n < 0 ? `${-n} BC` : `AD ${n}`)}
+        groups={["Before Jesus", "New Testament", "After the New Testament"]}
+        labelWidth={230}
         markers={[{ at: 30, label: "Crucifixion" }]}
         items={[
+          { label: "Pyramid Texts (Horus, Osiris)", start: -2400, end: -2300, group: "Before Jesus", display: "c. 2400-2300 BC", note: "The oldest Egyptian religious texts. Osiris is killed and restored to life as king of the dead, and Horus is his son and avenger. There is no virgin birth, no twelve disciples and no crucifixion." },
+          { label: "Sumerian texts on Dumuzid (Tammuz)", start: -2000, end: -1600, group: "Before Jesus", display: "early 2nd millennium BC", note: "In Inanna's Descent, Dumuzid is taken to the underworld in Inanna's place. The full text, found in the twentieth century, does not end with him rising, which undercut the older dying-and-rising reading." },
+          { label: "Code of Hammurabi", start: -1753, group: "Before Jesus", display: "c. 1753 BC", note: "Babylonian laws sharing the \"if a man\" case form, an eye for an eye and close laws on the goring ox with the Covenant Code of Exodus 20:22 to 23:19. The consensus is that both inherit a common legal tradition." },
+          { label: "Atrahasis (flood story)", start: -1646, end: -1626, group: "Before Jesus", display: "1646-1626 BC copy", note: "The gods send a flood because people have grown too many and noisy; one man is warned, builds a boat and survives. The oldest flood story with the same outline as Noah's, from a copy made under King Ammi-Saduqa." },
+          { label: "Mitra named in a treaty", start: -1400, group: "Before Jesus", display: "c. 1400 BC", note: "Mitra is one of the gods witnessing a treaty between the Hittites and Mitanni. The Indo-Iranian Mitra is a god of covenants, not a dying saviour, and the Roman mysteries of Mithras are a separate, much later cult." },
+          { label: "Great Hymn to the Aten", start: -1353, end: -1336, group: "Before Jesus", display: "14th c. BC", note: "Composed under Akhenaten. Its picture of night, lions and ships resembles Psalm 104, though the Aten is the sun disc itself while the psalm's God is Creator of the sun." },
+          { label: "Baal Cycle (Ugarit)", start: -1300, end: -1100, group: "Before Jesus", display: "c. 1300-1100 BC", note: "Baal is defeated by Mot (Death) and returns. It is a seasonal storm-god myth, with no atonement and no historical setting." },
+          { label: "Instruction of Amenemope", start: -1300, end: -1075, group: "Before Jesus", display: "c. 1300-1075 BC", note: "Egyptian wisdom in thirty chapters. Proverbs 22:17 to 23:11 follows it closely, and Proverbs 22:20 asks, \"Have I not written for you thirty sayings?\" Most scholars hold that the Proverbs passage depends on it." },
+          { label: "Dionysus named on Linear B tablets", start: -1250, end: -1150, group: "Before Jesus", display: "13th-12th c. BC", note: "The name di-wo-nu-so on tablets from Pylos is the earliest mention of Dionysus. The tablets record offerings, not a life story." },
+          { label: "Enuma Elish (earliest copy)", start: -900, end: -800, group: "Before Jesus", display: "9th c. BC copy", note: "Babylonian creation epic. It opens with watery chaos and Marduk splits the sea-monster Tiamat to make sky and earth. Genesis 1 shares the watery start but has no battle among gods." },
+          { label: "Gilgamesh flood; Sargon legend", start: -700, end: -600, group: "Before Jesus", display: "7th c. BC copies", note: "Gilgamesh retells the Atrahasis flood. A Neo-Assyrian text has Sargon of Akkad set adrift as a baby in a reed basket sealed with bitumen, often compared to Moses in Exodus 2." },
+          { label: "Sappho mourns Adonis", start: -600, group: "Before Jesus", display: "c. 600 BC", note: "Adonis dies and is mourned each year. Whether his cult celebrated a return to life is debated, and the clearest statements come from writers of the Christian era." },
+          { label: "Cyrus takes Babylon", start: -539, group: "Before Jesus", display: "539 BC", note: "Cyrus lets the Jewish exiles return, and Isaiah 45:1 calls him the LORD's anointed. Under Persian rule Jews came into contact with Zoroastrian ideas of a final saviour, judgment and resurrection; how far they borrowed them is debated." },
+          { label: "Herodotus on the rites of Osiris", start: -430, group: "Before Jesus", display: "c. 430 BC", note: "Herodotus describes night-time rites at Sais re-enacting Osiris's sufferings, but refuses to describe them further." },
+          { label: "Euripides, Bacchae (Dionysus)", start: -405, group: "Before Jesus", display: "405 BC", note: "Dionysus is the son of Zeus and the mortal Semele, not of a virgin. The play centres on his revenge on King Pentheus." },
+          { label: "Mahabharata and Gita (Krishna)", start: -400, end: 400, group: "Before Jesus", display: "c. 400 BC to AD 400", note: "Composed over some eight centuries. Krishna is the eighth child of Devaki and Vasudeva, and he dies when a hunter's arrow strikes his foot, not by crucifixion." },
+          { label: "Catullus 63 (Attis)", start: -60, group: "Before Jesus", display: "c. 60 BC", note: "The first literary telling of Attis: he castrates himself in a frenzy and lives on as a servant of Cybele. A rising of Attis is described only in sources from the Christian era." },
+          { label: "Julius Caesar declared a god", start: -42, group: "Before Jesus", display: "42 BC", note: "After the Senate deified Caesar, Octavian, the future Augustus, styled himself divi filius, \"son of the deified one\", and put the title on his coins. The Roman world supplied much of the vocabulary Christians later used." },
+          { label: "Priene inscription (Augustus)", start: -9, group: "Before Jesus", display: "9 BC", note: "An inscription in Asia Minor praising Augustus as a saviour sent by Providence and calling his birthday \"the beginning of the good tidings\" (euangelion, the word translated gospel) for the world, often compared with Mark 1:1." },
           { label: "Paul's letters", start: 50, end: 60, group: "New Testament", display: "c. 50-60" },
-          { label: "Mark", start: 65, end: 73, group: "New Testament" },
-          { label: "Matthew and Luke", start: 80, end: 90, group: "New Testament" },
-          { label: "John", start: 90, end: 100, group: "New Testament" },
-          { label: "Roman Mithras cult (monuments)", start: 80, end: 400, group: "Claimed parallel", display: "late 1st to 4th c.", note: "Mithraic temples appear suddenly in the last quarter of the first century AD; the cult was suppressed by the end of the fourth." },
-          { label: "Plutarch on Isis and Osiris", start: 100, group: "Claimed parallel", display: "c. AD 100" },
-          { label: "Pausanias: wine miracle at Elis", start: 150, end: 180, group: "Claimed parallel", display: "2nd century" },
-          { label: "Philostratus, Life of Apollonius", start: 220, end: 240, group: "Claimed parallel", display: "220s or 230s" },
-          { label: "Sol's birthday on 25 December", start: 336, end: 354, group: "Claimed parallel", display: "Chronograph of 354", note: "Aurelian dedicated Sol's temple on 25 December 274, but a regular festival on that day is first recorded in the Chronograph of 354, which lists Christ's birth on the same day." },
-          { label: "Bhagavata Purana (Krishna)", start: 400, end: 1000, group: "Claimed parallel", display: "4th to 10th c." },
+          { label: "The four Gospels", start: 65, end: 100, group: "New Testament", display: "c. 65-100" },
+          { label: "Roman Mithras cult (monuments)", start: 80, end: 400, group: "After the New Testament", display: "late 1st to 4th c.", note: "Mithraic temples appear suddenly in the last quarter of the first century AD; the cult was suppressed by the end of the fourth." },
+          { label: "Plutarch on Isis and Osiris", start: 100, group: "After the New Testament", display: "c. AD 100", note: "The fullest connected telling of the Osiris myth, written after the Gospels." },
+          { label: "Pausanias: wine miracle at Elis", start: 150, end: 180, group: "After the New Testament", display: "2nd century" },
+          { label: "Philostratus, Life of Apollonius", start: 220, end: 240, group: "After the New Testament", display: "220s or 230s" },
+          { label: "Surviving Avesta (Zoroastrian)", start: 224, end: 651, group: "After the New Testament", display: "3rd-7th c.", note: "The Avesta survives at the oldest from the Sasanian empire, so its teaching about a final saviour cannot be shown to be in writing before the Gospels, though parts were handed down orally much earlier." },
+          { label: "Sol's birthday on 25 December", start: 336, end: 354, group: "After the New Testament", display: "Chronograph of 354", note: "Aurelian dedicated Sol's temple on 25 December 274, but a regular festival on that day is first recorded in the Chronograph of 354, which lists Christ's birth on the same day." },
+          { label: "Bhagavata Purana (Krishna)", start: 400, end: 1000, group: "After the New Testament", display: "4th to 10th c." },
+          { label: "Denkard (the Saoshyant)", start: 900, end: 1000, group: "After the New Testament", display: "10th c.", note: "The Zoroastrian saviours conceived by maidens bathing in a lake that preserved Zoroaster's seed are described in Middle Persian texts such as the Denkard, compiled in the tenth century." },
         ]}
       />
     </VisualCard>

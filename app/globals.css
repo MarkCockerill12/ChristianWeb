@@ -513,6 +513,7 @@ body {
   .dark .bg-amber-50 { background-color: #2a1f0a; }
   .dark .bg-red-50 { background-color: #2a1212; }
   .dark .bg-purple-100 { background-color: #2a1a45; }
+  .dark .bg-slate-100 { background-color: #1f2937; }
   .dark .bg-purple-200 { background-color: #3b2463; }
   .dark .hover\:bg-white:hover { background-color: #1f2937; }
   /* Buttons coloured with a fixed brand fill keep white text in both themes. */
@@ -580,3 +581,46 @@ body {
     color: #f3f4f6;
   }
 }
+
+/* A decorative line down the left of a topic's sections, with a node beside each
+   section's title. It sits in the page gutter, so nothing moves to make room. */
+.section-rail {
+  position: relative;
+  --rail-x: -7px;
+}
+@media (min-width: 640px) {
+  .section-rail { --rail-x: -16px; }
+}
+.section-rail::before {
+  content: "";
+  position: absolute;
+  left: calc(var(--rail-x) - 1px);
+  top: 0.75rem;
+  bottom: 0.75rem;
+  width: 2px;
+  border-radius: 1px;
+  background: linear-gradient(to bottom, rgb(147 51 234 / 0.1), rgb(147 51 234 / 0.45) 8%, rgb(147 51 234 / 0.45) 92%, rgb(147 51 234 / 0.1));
+  pointer-events: none;
+}
+.section-rail > [data-slot="card"] { position: relative; }
+.section-rail > [data-slot="card"]::before {
+  content: "";
+  position: absolute;
+  /* The card's 4px left border sits between its edge and this box. */
+  left: calc(var(--rail-x) - 4px - 5px);
+  top: 1.15rem;
+  width: 10px;
+  height: 10px;
+  border-radius: 9999px;
+  background: var(--background);
+  border: 2px solid rgb(147 51 234);
+  pointer-events: none;
+}
+@media (min-width: 640px) {
+  .section-rail > [data-slot="card"]::before { top: 1.75rem; }
+}
+
+/* The two-column "positive aspects / areas of concern" boxes: the markdown pass leaves
+   an empty paragraph between them, whose extra flex gap pushed the second box onto
+   its own line. */
+.topic-prose div[style*="flex-direction: row"] > p:empty { display: none; }

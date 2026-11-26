@@ -361,6 +361,171 @@ export const branchTimeline = [
   { id: "chineseChurch", date: "1954 AD", period: "Modern", color: "red" },
 ];
 
+
+/** Approximate membership of each branch, with the figure's source. Counts are self-reported by most churches and are not comparable across traditions: some count baptised infants, some only adult members. */
+export const branchMembers: Record<string, { count: string; detail: string; sources: ReadonlyArray<{ label: string; url: string }> }> = {
+  "catholic": {
+    count: "Historical",
+    detail: "The undivided church of the first centuries no longer exists as one body. Catholic, Orthodox, Oriental Orthodox and Church of the East all claim descent from it.",
+    sources: [],
+  },
+  "romanCatholic": {
+    count: "1.42 billion",
+    detail: "About 1.422 billion baptised Catholics at the end of 2024, up from 1.406 billion in 2023, by the Vatican's own count. The figure includes the Eastern Catholic churches.",
+    sources: [{ label: "Vatican News, \"New data from Annuario Pontificio 2026 shows Catholics growing\" (2026)", url: "https://www.vaticannews.va/en/vatican-city/news/2026-03/new-data-from-annuario-pontificio-2026-shows-catholics-growing.html" }],
+  },
+  "easternCatholic": {
+    count: "c. 18 million",
+    detail: "17.9 million across 23 churches in the Annuario Pontificio 2016, the largest being the Ukrainian (4.6 million), Syro-Malabar (4.2 million) and Maronite (3.5 million). They are counted within the Catholic total.",
+    sources: [{ label: "USCCB, \"Eastern Catholic Churches Worldwide 2016\" (from the Annuario Pontificio, compiled by Ronald Roberson)", url: "https://www.usccb.org/resources/Eastern-Catholic-Churches-Worldwide-2016-Pie-Chart.pdf" }],
+  },
+  "oldCatholic": {
+    count: "c. 60,000",
+    detail: "The Union of Utrecht churches have roughly 59,000 to 63,000 members by recent estimates; broader counts of all Old Catholic churches run higher.",
+    sources: [{ label: "Wikipedia, \"Union of Utrecht (Old Catholic)\"", url: "https://en.wikipedia.org/wiki/Union_of_Utrecht_(Old_Catholic)" }],
+  },
+  "orientalOrthodox": {
+    count: "c. 50 to 70 million",
+    detail: "Estimates range from about 50 to 72 million. The Ethiopian Orthodox Tewahedo Church alone has about 36 million, by Pew's estimate.",
+    sources: [{ label: "Pew Research Center, \"Orthodox Christianity in the 21st Century\" (2017)", url: "https://www.pewresearch.org/religion/2017/11/08/orthodox-christianity-in-the-21st-century/" }, { label: "Wikipedia, \"Oriental Orthodox Churches\"", url: "https://en.wikipedia.org/wiki/Oriental_Orthodox_Churches" }],
+  },
+  "churchOfTheEast": {
+    count: "c. 300,000 to 400,000",
+    detail: "The Assyrian Church of the East is estimated at 300,000 to 400,000, over a third of them in the United States, with the Ancient Church of the East (split 1968) much smaller.",
+    sources: [{ label: "CNEWA, \"The Assyrian Church of the East\"", url: "https://cnewa.org/?p=33180" }, { label: "Wikipedia, \"Assyrian Church of the East\"", url: "https://en.wikipedia.org/wiki/Assyrian_Church_of_the_East" }],
+  },
+  "easternOrthodox": {
+    count: "c. 200 million",
+    detail: "Pew puts all Orthodox Christians at nearly 260 million, over 100 million of them in Russia. That total includes the Oriental Orthodox (about 50 to 70 million), leaving roughly 200 million Eastern Orthodox.",
+    sources: [{ label: "Pew Research Center, \"Orthodox Christianity in the 21st Century\" (2017)", url: "https://www.pewresearch.org/religion/2017/11/08/orthodox-christianity-in-the-21st-century/" }],
+  },
+  "Lutheran": {
+    count: "78 million+",
+    detail: "78.4 million in the member churches of the Lutheran World Federation in 2023; some Lutheran churches, such as the Missouri Synod, are not members.",
+    sources: [{ label: "Lutheran World Federation, Membership Statistics 2023", url: "https://lutheranworld.org/sites/default/files/2024-06/LWF%20Membership%20Statistics%202023%20-%20EN.pdf" }],
+  },
+  "Reformed/Presbyterian": {
+    count: "c. 80 to 100 million",
+    detail: "The World Communion of Reformed Churches gives 80 to 100 million across its Presbyterian, Reformed, Congregational, United and Waldensian member churches.",
+    sources: [{ label: "Wikipedia, \"World Communion of Reformed Churches\"", url: "https://en.wikipedia.org/wiki/World_Communion_of_Reformed_Churches" }],
+  },
+  "Anabaptist": {
+    count: "c. 2.1 million",
+    detail: "About 2.06 million baptised members in the global Anabaptist family (Mennonite, Brethren in Christ and related churches) in the 2025 Mennonite World Conference census.",
+    sources: [{ label: "Mennonite World Conference, membership, map and statistics", url: "https://mwc-cmm.org/world-map-and-statistics" }],
+  },
+  "Anglican": {
+    count: "c. 85 million",
+    detail: "The Anglican Communion's own best estimate is about 85 million in over 165 countries, more than half in Africa; it says precise counts are very difficult.",
+    sources: [{ label: "Anglican Communion, \"Questions and answers\" (2015)", url: "https://anglicancommunion.org/wp-content/uploads/2026/02/Anglican-Communion-QA-2015.pdf" }],
+  },
+  "Baptist": {
+    count: "51 million+",
+    detail: "The Baptist World Alliance counts 51 million baptised believers in 266 member bodies and 134 countries. Many Baptists, including the Southern Baptist Convention since 2004, are outside the Alliance.",
+    sources: [{ label: "Baptist World Alliance, member unions", url: "https://baptistworld.org/member-unions" }],
+  },
+  "Methodist": {
+    count: "c. 40 to 80 million",
+    detail: "The World Methodist Council claims about 80 million people in its member churches, including adherents; independent counts and the Council's own earlier statistics put members nearer 40 to 51 million.",
+    sources: [{ label: "Wikipedia, \"World Methodist Council\"", url: "https://en.wikipedia.org/wiki/World_Methodist_Council" }],
+  },
+  "Pentecostal": {
+    count: "c. 279 million",
+    detail: "About 279 million Pentecostals in 2010, in Pew's analysis of Center for the Study of Global Christianity estimates.",
+    sources: [{ label: "Pew Research Center, \"Global Christianity: Movements and Denominations\" (2011)", url: "https://www.pewresearch.org/religion/2011/12/19/global-christianity-movements-and-denominations/" }],
+  },
+  "Restorationist": {
+    count: "c. 7.4 million",
+    detail: "About 7.4 million members of the Stone-Campbell churches (Churches of Christ, Christian Churches, Disciples of Christ) worldwide, a 2013 estimate.",
+    sources: [{ label: "Christian History Institute, \"From Stone and Campbell to the Great Communion\"", url: "https://christianhistoryinstitute.org/magazine/article/from-stone-and-campbell-to-the-great-communion" }],
+  },
+  "Episcopal": {
+    count: "c. 1.5 million",
+    detail: "1,547,779 members in 2023, the last year the church published a total; its 2024 report gave none.",
+    sources: [{ label: "The Episcopal Church, 2023 Parochial Report data", url: "https://www.episcopalchurch.org/publicaffairs/episcopal-church-2023-parochial-report-data-now-available/" }],
+  },
+  "evangelicalism": {
+    count: "285 million+",
+    detail: "More than 285 million evangelicals in 2010, counted through evangelical associations or self-identification. They overlap with Pentecostals and charismatics, so the figures cannot be added.",
+    sources: [{ label: "Pew Research Center, \"Global Christianity: Movements and Denominations\" (2011)", url: "https://www.pewresearch.org/religion/2011/12/19/global-christianity-movements-and-denominations/" }],
+  },
+  "charismatic": {
+    count: "c. 305 million",
+    detail: "About 305 million charismatics in mainline and Catholic churches in 2010; with Pentecostals, about 584 million, a quarter of all Christians.",
+    sources: [{ label: "Pew Research Center, \"Global Christianity: Movements and Denominations\" (2011)", url: "https://www.pewresearch.org/religion/2011/12/19/global-christianity-movements-and-denominations/" }],
+  },
+  "plymouthBrethren": {
+    count: "c. 2 to 3 million",
+    detail: "Mostly Open Brethren, estimated at about 2 million in some 26,000 assemblies; the strict Exclusive Brethren number about 50,000.",
+    sources: [{ label: "Christian Today, \"Two hundred years of the Brethren\"", url: "https://www.christiantoday.com/news/two-hundred-years-of-the-brethren-who-are-they-and-what-do-they-believe" }, { label: "University of Manchester Library, Christian Brethren Collections", url: "https://www.library.manchester.ac.uk/rylands/special-collections/subject-areas/christian-brethren-collections/" }],
+  },
+  "salvationArmy": {
+    count: "c. 1.8 million",
+    detail: "1,260,832 senior soldiers, 399,344 junior soldiers and 176,663 adherents in 134 countries (1 January 2024).",
+    sources: [{ label: "The Salvation Army International Headquarters, international statistics", url: "https://www.salvationarmy.org/ihq/statistics" }],
+  },
+  "quakers": {
+    count: "c. 377,000",
+    detail: "An estimated 377,557 adult Quakers in 2017, about half of them in Africa, by the Friends World Committee for Consultation.",
+    sources: [{ label: "Friends Journal, \"New Worldwide Quaker Map Released\"", url: "https://www.friendsjournal.org/new-worldwide-quaker-released/" }],
+  },
+  "seventhDayAdventist": {
+    count: "23.7 million",
+    detail: "23,684,237 baptised members at the end of 2024, by the church's statistics office. It also reports that more than four in ten people who join later leave.",
+    sources: [{ label: "Seventh-day Adventist Office of Archives, Statistics and Research, world church statistics summary 2024", url: "https://documents.adventistarchives.org/Statistics/Other/SDAWorldChurchStatsSummary2024.pdf" }],
+  },
+  "onenessPentecostal": {
+    count: "1.5 to 30 million (disputed)",
+    detail: "Scholars estimate 1.5 to 5 million; the movement itself claims about 30 million. The largest body, the United Pentecostal Church International, reports about 6 million constituents.",
+    sources: [{ label: "Christianity Today, \"Dividing Over Oneness\"", url: "https://christianitytoday.com/history/issues/issue-58/dividing-over-oneness.html" }, { label: "Wikipedia, \"Oneness Pentecostalism\"", url: "https://en.wikipedia.org/wiki/Oneness_Pentecostalism" }],
+  },
+  "christadelphians": {
+    count: "c. 50,000",
+    detail: "About 50,000 in some 120 countries. The Christadelphians publish no official membership figures.",
+    sources: [{ label: "Wikipedia, \"Christadelphians\"", url: "https://en.wikipedia.org/wiki/Christadelphians" }],
+  },
+  "iglesiaNiCristo": {
+    count: "c. 2.8 million",
+    detail: "2,806,524 people in the Philippines (2.6% of the population) gave Iglesia ni Cristo as their religion in the 2020 census; the church also has congregations abroad.",
+    sources: [{ label: "Philippine Statistics Authority, religious affiliation, 2020 census", url: "https://www.psa.gov.ph/statistics/population-and-housing/node/1684041576" }],
+  },
+  "messianicJudaism": {
+    count: "c. 350,000",
+    detail: "An estimated 350,000 worldwide in 2012 (175,000 to 250,000 in the United States, 10,000 to 30,000 in Israel). Broader definitions give up to 1.5 million.",
+    sources: [{ label: "Wikipedia, \"Messianic Judaism\"", url: "https://en.wikipedia.org/wiki/Messianic_Judaism" }],
+  },
+  "africanInitiated": {
+    count: "83 million+",
+    detail: "Over 83 million adherents by the World Council of Churches' estimate (2002); the Kimbanguist Church claims 5 million.",
+    sources: [{ label: "World Council of Churches, \"African Instituted (Independent) Churches\"", url: "https://www.oikoumene.org/item-3" }],
+  },
+  "chineseChurch": {
+    count: "c. 20 to 44 million",
+    detail: "The government counted 38 million Protestants and about 6 million Catholics in 2018; surveys analysed by Pew found 19.9 million adults who call themselves Christian. Unregistered churches make every count uncertain.",
+    sources: [{ label: "Pew Research Center, \"China's Christian population appears to have stopped growing\" (2023)", url: "https://www.pewresearch.org/short-reads/2023/12/12/chinas-christian-population-appears-to-have-stopped-growing-after-rising-rapidly-in-the-1980s-and-90s/" }],
+  },
+  "nonDenominational": {
+    count: "c. 7% of US adults",
+    detail: "Nondenominational Protestants are about 7% of American adults in Pew's 2023-24 Religious Landscape Study, the second-largest Protestant family and the only one that has grown since 2007. Worldwide, independent churches are counted in many different ways.",
+    sources: [{ label: "Pew Research Center, \"Religious Landscape Study: Religious identity\" (2025)", url: "https://www.pewresearch.org/religion/2025/02/26/religious-landscape-study-religious-identity/" }],
+  },
+  "waldensian": {
+    count: "c. 40,000 to 45,000",
+    detail: "About 25,000 in Italy (united with the Methodists since 1975) and 15,000 in Uruguay and Argentina.",
+    sources: [{ label: "American Waldensian Society, Uruguay and Argentina", url: "https://www.waldensian.org/locations/uruguay-and-argentina/" }, { label: "Baylor Religion Watch, \"Waldensians face new challenges in pluralistic and ecumenical Italy\" (2016)", url: "https://religionwatch.web.baylor.edu/news/story/2016/waldensians-face-new-challenges-pluralistic-and-ecumenical-italy" }],
+  },
+  "moravian": {
+    count: "c. 1 million",
+    detail: "About a million worldwide; the Moravian Church in Tanzania, with about 800,000, makes up some 70% of the Unity.",
+    sources: [{ label: "Herrnhuter Missionshilfe, Tanzania", url: "https://www.herrnhuter-missionshilfe.de/en/countries-and-projects/tanzania" }],
+  },
+  "congregationalist": {
+    count: "No single count",
+    detail: "There is no worldwide census. Most Congregational churches are now in united churches or the World Communion of Reformed Churches; the largest, the United Church of Christ in the US, had 683,936 members in 2024.",
+    sources: [{ label: "United Church of Christ, 2024 statistical report", url: "https://www.ucc.org/wp-content/uploads/2026/01/2024statisticalreport.VF_.pdf" }],
+  },
+};
+
 export const branches: Topic = {
   id: "branches",
   title: "What are the different branches of Christianity? ",
@@ -978,7 +1143,7 @@ export const branches: Topic = {
 
       **Distinctive Features:** Synagogue-style worship, use of Hebrew, bridging Jewish and Christian theology[^259]. Not recognized as Judaism by mainstream Jewish movements[^264][^259].
 
-**See also:** [Jewish Objections to Jesus as Messiah (Other Religions)](/categories/religions#section-jewish-objections).
+**See also:** [Jewish Objections to Jesus as Messiah (Prophecy)](/categories/prophecy#section-jewish-objections).
 `,
     },
     {
