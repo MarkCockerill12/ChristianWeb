@@ -166,7 +166,10 @@ None of these claims has been independently verified. No sample of the chariot w
 
 **The Durupınar site.** The geologist Andrew Snelling, a young-earth creationist, examined the claims in 1992 and concluded that the site has a natural geological explanation. David Fasold, who had promoted the site with Wyatt, later co-wrote a 1996 paper with the geologist Lorence Collins concluding that the formation is a common geological structure[^53][^54]. Creationist organisations such as Creation Ministries International reject Wyatt's claims, so the criticism comes from Christians who would welcome a genuine find as well as from sceptics[^53][^51].
 
-**The Ararat anomaly.** A US Air Force reconnaissance flight in 1949 filmed a feature in the ice near the summit of Mount Ararat, then on the border with the Soviet Union. Six frames were released in 1995 to Porcher Taylor of the University of Richmond under the Freedom of Information Act, and later satellite images were taken of the same spot[^55][^52][^56]. Analysts disagree about the images. Farouk El-Baz of Boston University's Center for Remote Sensing said that all the images he had seen could be read as natural landforms, and that the feature looked to him like a ledge of rock in partial shadow under snow and ice. No one has reached and examined it on the ground[^55][^56].
+
+**Since 2026.** Those assessments came before the recent core drilling. A team at the site has since reported charred wood from about nine metres down, identified as fir and radiocarbon dated to the third millennium BC, and this site holds that Durupınar is Noah's Ark. The case rests on the new fieldwork, not on Wyatt's claims[^55]. See [Noah's Ark: The Durupınar Discoveries](/categories/archaeological#section-noahs-ark-durupinar).
+
+**The Ararat anomaly.** A US Air Force reconnaissance flight in 1949 filmed a feature in the ice near the summit of Mount Ararat, then on the border with the Soviet Union. Six frames were released in 1995 to Porcher Taylor of the University of Richmond under the Freedom of Information Act, and later satellite images were taken of the same spot[^56][^52][^57]. Analysts disagree about the images. Farouk El-Baz of Boston University's Center for Remote Sensing said that all the images he had seen could be read as natural landforms, and that the feature looked to him like a ledge of rock in partial shadow under snow and ice. No one has reached and examined it on the ground[^56][^57].
 
 Claims like these spread because they promise proof. When they fail, they damage the credibility of the much stronger archaeological evidence for the Bible, which is why Christian archaeologists and creationist scientists have been among their sharpest critics[^53][^52].
 
@@ -174,7 +177,7 @@ Claims like these spread because they promise proof. When they fail, they damage
 `
     }
   ],
-              sources: [
+                sources: [
     "1. [Reference] Five Millennium Catalog of Solar Eclipses. NASA GSFC eclipse database. https://eclipse.gsfc.nasa.gov/SEcat5/catalog.html",
     "2. [News] NPR. 'Study: Wind May Have Helped Moses Part Red Sea' (interview with Carl Drews, 26 September 2010). https://www.npr.org/transcripts/130112925",
     "3. [Creationist] Answers in Genesis. 'Have NASA Computers Proved Joshua's Long Day?' https://answersingenesis.org/creationism/arguments-to-avoid/have-nasa-computers-proved-joshuas-long-day/",
@@ -229,8 +232,9 @@ Claims like these spread because they promise proof. When they fail, they damage
     "52. [Wikipedia] 'Searches for Noah's Ark.' https://en.wikipedia.org/wiki/Searches_for_Noah%27s_Ark",
     "53. [Christian Source] Creation Ministries International. Andrew Snelling, 'Special report: Amazing Ark expose' (1992). https://creation.com/en/articles/special-report-amazing-ark-expose-1992",
     "54. [Wikipedia] 'Durupinar site.' Including the 1996 Collins and Fasold paper. https://en.wikipedia.org/wiki/Durup%C4%B1nar_site",
-    "55. [Wikipedia] 'Ararat anomaly.' https://en.wikipedia.org/wiki/Ararat_anomaly",
-    "56. [News] NBC News (2006). 'Satellite sleuth closes in on Noah's Ark mystery.' Including Farouk El-Baz's assessment. https://www.nbcnews.com/id/wbna11747932"
+    "55. [Research Team] Noah's Ark Scans. 'It's a Match! Carbon Dating Confirms Wood from the Durupınar Noah's Ark Site is from the Flood Era' (2026). https://noahsarkscans.substack.com/p/its-a-match-carbon-dating-confirms",
+    "56. [Wikipedia] 'Ararat anomaly.' https://en.wikipedia.org/wiki/Ararat_anomaly",
+    "57. [News] NBC News (2006). 'Satellite sleuth closes in on Noah's Ark mystery.' Including Farouk El-Baz's assessment. https://www.nbcnews.com/id/wbna11747932"
   ],
   lastUpdated: "30-10-2026"
 }

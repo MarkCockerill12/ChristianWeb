@@ -175,23 +175,116 @@ Colin Humphreys and Graeme Waddington proposed in 2017 that [Joshua 10:12-13](ht
 `
     },
     {
+      id: "noahs-ark-durupinar",
+      title: "Noah's Ark: The Durupınar Discoveries",
+      tags: ["Old Testament"],
+      content: `
+**Noah's Ark at Durupınar** ([Genesis 8:4](https://www.biblegateway.com/passage/?search=Genesis+8%3A4&version=NIV))
+
+This site's view is that the boat-shaped formation at Durupınar, in eastern Turkey, is Noah's Ark. It lies 16 kilometres south-east of Doğubayazıt and about 29 kilometres south of the summit of Greater Ararat, at roughly 2,000 metres[^135]. Genesis says the Ark came to rest "on the mountains of Ararat", a region rather than one peak.
+
+**The wood is fir**
+
+- Charred wood was recovered from about nine metres down, on the southern slope, enough to fill several bags. Professor Cenker Atila of Sivas Cumhuriyet University reports finding it, and says one piece clearly shows human workmanship, apparently from an axe or knife[^136][^137].
+- The laboratory report identifies the wood as **fir** (*cf. Abies*, of the pine family). The examined piece measured 4.3 by 3.2 centimetres, black and brittle, with no bark, and was studied by light and electron microscopy[^137][^138].
+- "cf." means the wood compares well with fir, so the identification is not final and no particular species is named[^137].
+- The team says fir does not grow in the Ağrı region, which is too dry and extreme for it, so the timber was probably brought from elsewhere. It also cites pollen from nearby Lake Van showing oak steppe-forest, not fir, at that time[^138].
+- Genesis 6:14 calls the Ark's timber *gopher* (גֹפֶר, a wood not otherwise identified). Whether fir is gopher wood cannot be shown from the sample[^139][^137].
+- Tests for pitch or resin, which Genesis 6:14 also mentions, are under way[^137].
+
+**The dating**
+
+- Two samples dated in the United States gave calibrated ranges of **2410–2269 BC** and **2349–2193 BC**[^140][^141].
+- A later summary of the laboratory brief gives 2456–2203 BC (3850 ± 30 radiocarbon years) and 2446–2143 BC (3820 ± 30), from Beta Analytic[^137].
+- Archbishop Ussher's chronology puts the Flood in **2348 BC**, which falls inside these ranges[^142].
+
+**What is still to come**
+
+The findings come from the team investigating the site and have not been peer reviewed. Results from Switzerland and from TÜBİTAK in Turkey are pending, a full report is expected in April or May 2027, and work is due to resume after the snow clears[^137][^136]. A radiocarbon date shows when a tree grew, not when its wood was burnt, buried or built into anything[^143].
+
+**Follow the research:** [Noah's Ark Scans website](https://noahsarkscans.com/), [evidence summary](https://noahsarkscans.com/noahs-ark-evidence), [project news](https://noahsarkscans.com/news), [research papers, including opposing views](https://noahsarkscans.com/research), [lab report on the wood](https://noahsarkscans.substack.com/p/full-lab-report-species-of-charred), [carbon dating announcement](https://noahsarkscans.substack.com/p/its-a-match-carbon-dating-confirms).
+
+**See also:** [Noah's Flood: Global, Regional or Local?](/categories/evolution#section-the-flood), [Ron Wyatt's Claims and the Ararat Anomaly](/categories/nasa#section-wyatt-and-ararat).
+`
+    },
+    {
+      id: "noahs-ark-surveys",
+      title: "Noah's Ark: Surveys and Drilling",
+      tags: ["Old Testament"],
+      content: `
+**Shape and size**
+
+- The formation is measured at 157 metres (515 feet), which matches the 300 cubits of Genesis 6:15 in the Egyptian royal cubit of 52.4 centimetres. The team says its width-to-length proportions also fall within the range of the biblical account[^144][^137]. Other measurements give 164 metres[^135].
+
+**Radar and ground surveys**
+
+- Researchers from Atatürk University and Los Alamos mapped the site with ground-penetrating radar in 1987, and four holes were drilled in 1988[^145].
+- Radar surveys in 2019 report linear structures and right angles down to about seven metres, and a thermal survey looked for surface signs of voids[^145].
+- The team reports corridors, cross-members and room-like chambers on radar, matching conductivity readings, and a boat outline on laser (LiDAR) scans[^144].
+
+**Soil**
+
+- Samples collected in 2024 showed about three times more organic material inside the formation than at the same depths outside[^144][^146].
+
+**Core drilling in 2026**
+
+- With Turkish government permission, the team drilled twelve holes inside the formation and four outside, some to about 20 metres. None of the holes inside reached the solid rock the team expected[^136].
+- The university reported 366 core and soil samples from depths of about 1 to 15 metres[^137].
+- A drill bit broke on an unidentified hard layer at about four to five metres[^137][^146].
+- Drilling broke into underground cavities holding water and mud. Borehole cameras and a small camera robot filmed openings near places where radar had shown anomalies[^137].
+- Pieces of charred wood came from about nine metres down (see the section above)[^136].
+
+**What is planned**
+
+- Wider re-drilling at the hard layer, further laboratory work, and an application to the Turkish authorities for permission to excavate. Other methods under discussion include seismic, magnetometry, microgravity and muon imaging[^137][^147].
+
+**See also:** [Noah's Ark: The Durupınar Discoveries](/categories/archaeological#section-noahs-ark-durupinar).
+`
+    },
+    {
+      id: "noahs-ark-history",
+      title: "Noah's Ark: History of the Site and the Objections",
+      tags: ["Old Testament"],
+      content: `
+**Discovery**
+
+- Local reports say heavy rain and earthquakes exposed the formation in May 1948, and that a shepherd, Reshit Sarihan, found it[^135].
+- In 1959 Captain İlhan Durupınar of the Turkish Army noticed it on an aerial photograph taken for a NATO mapping mission. The site is named after him[^135]. Ara Güler's photograph of 1961 brought it to world attention[^144].
+- An expedition in 1960 dug and dynamited for two days, found only soil and rock, and concluded it was not man-made[^135].
+
+**Later investigators**
+
+- Ron Wyatt promoted the site from 1977, and in 1985 returned with David Fasold and the geophysicist John Baumgardner. Fasold published *The Ark of Noah* in 1988[^135][^145]. Wyatt's wider claims are not accepted, including by creationist organisations (see [Ron Wyatt's Claims](/categories/nasa#section-wyatt-and-ararat)).
+- Large pierced standing stones near Arzap were read by Wyatt and Fasold as anchor or drogue stones. Geologist Lorence Collins found them to be local andesite, with crosses probably carved in Christian times[^135].
+- Turkish universities, including Ağrı İbrahim Çeçen University and Sivas Cumhuriyet University, now work on the site with Noah's Ark Scans. Turkish scientists lead the project, as excavation law requires[^147][^145].
+
+**The case against, and what it does not yet cover**
+
+- Collins and Fasold argued in 1996 that the shape is a natural fold in the rock, that the supposed iron fittings are weathered volcanic minerals, and that the supposed fossil wood is altered rock[^135]. Fasold told an Australian court in 1997 that the Ark claim was nonsense, though friends say he later reconsidered[^135].
+- Turkish and other geologists have explained the formation as a landslide or earthflow, most recently Eşref Atabey in 2025[^145].
+- Those studies were written before the 2026 drilling and the charred wood, and this site's view is that the new finds reopen the question.
+
+**See also:** [Noah's Ark: The Durupınar Discoveries](/categories/archaeological#section-noahs-ark-durupinar).
+`
+    },
+    {
       id: "exodus-evidence",
       title: "Is There Evidence for the Exodus?",
       tags: ["Old Testament", "Disputed finds"],
       content: `
-**The honest starting point.** No inscription or excavation directly records the Exodus, and Egyptian records do not mention it. The mainstream scholarly view is that the Pentateuch does not give an accurate account of Israel's origins and that the Israelites emerged within Canaan, while most scholars hold that a small group of Egyptian origin may have joined them and contributed the story[^135]. An absence of Egyptian records would not be surprising, because Egypt's monuments rarely record defeats, and nomads in the Sinai leave little trace. It is still a real difficulty, particularly for the numbers.
+**The honest starting point.** No inscription or excavation directly records the Exodus, and Egyptian records do not mention it. The mainstream scholarly view is that the Pentateuch does not give an accurate account of Israel's origins and that the Israelites emerged within Canaan, while most scholars hold that a small group of Egyptian origin may have joined them and contributed the story[^148]. An absence of Egyptian records would not be surprising, because Egypt's monuments rarely record defeats, and nomads in the Sinai leave little trace. It is still a real difficulty, particularly for the numbers.
 
 **What is consistent with it.**
 
-* **Semites lived in the Nile Delta.** Avaris, in the region the Bible calls Goshen, had a large Semitic population, part of which remained after the Egyptians retook the city in the sixteenth century BC[^136][^137].
-* **Pharaoh's store city.** Exodus 1:11 says the Israelites built Rameses. Pi-Ramesses was built by Ramesses II in the thirteenth century BC on the same site[^138][^139].
-* **"Yahweh" in Egyptian lists.** A temple list at Soleb, from the time of Amenhotep III, names a land of the "Shasu of Yhw", which may be the earliest occurrence of the divine name, and would place worshippers of Yahweh among nomads south of Canaan. The reading and its significance are debated[^140].
+* **Semites lived in the Nile Delta.** Avaris, in the region the Bible calls Goshen, had a large Semitic population, part of which remained after the Egyptians retook the city in the sixteenth century BC[^149][^150].
+* **Pharaoh's store city.** Exodus 1:11 says the Israelites built Rameses. Pi-Ramesses was built by Ramesses II in the thirteenth century BC on the same site[^151][^152].
+* **"Yahweh" in Egyptian lists.** A temple list at Soleb, from the time of Amenhotep III, names a land of the "Shasu of Yhw", which may be the earliest occurrence of the divine name, and would place worshippers of Yahweh among nomads south of Canaan. The reading and its significance are debated[^153].
 * **Israel in Canaan by 1208 BC.** The Merneptah Stele shows Israel already established as a people by then.
-* **Egyptian names.** Several names in the early priestly line, Moses among them, are widely taken to be Egyptian in origin, which would be an odd thing for a later Israelite writer to invent[^141][^142].
+* **Egyptian names.** Several names in the early priestly line, Moses among them, are widely taken to be Egyptian in origin, which would be an odd thing for a later Israelite writer to invent[^154][^155].
 
 **The date.** There are two main proposals. 1 Kings 6:1 puts the Exodus 480 years before Solomon's temple, which gives about 1446 BC, while Exodus 1:11 and the archaeology of Pi-Ramesses fit about 1260 BC better. Conservative scholars defend both.
 
-**The numbers.** The text's 600,000 men (Exodus 12:37) imply a population of about 2.5 million, far more than the land or the archaeology of Sinai and Canaan can support[^143]. Some scholars take the Hebrew *elef* (אֶלֶף, thousand, or a clan) as a group or clan, not "a thousand", which brings the total down sharply[^144]. Others defend the plain figure.
+**The numbers.** The text's 600,000 men (Exodus 12:37) imply a population of about 2.5 million, far more than the land or the archaeology of Sinai and Canaan can support[^156]. Some scholars take the Hebrew *elef* (אֶלֶף, thousand, or a clan) as a group or clan, not "a thousand", which brings the total down sharply[^157]. Others defend the plain figure.
 
 **Assessment.** The evidence is consistent with a historical Exodus in the setting the Bible describes, and it does not confirm one. Whatever else it shows, Israel remembered itself from the start as a nation of freed slaves, an unlikely origin for a people to invent. The [NASA topic](/categories/nasa) covers the physics of the Red Sea crossing.
 
@@ -205,22 +298,22 @@ Colin Humphreys and Graeme Waddington proposed in 2017 that [Joshua 10:12-13](ht
       content: `
 **King David**
 
-- **Tel Dan Stele** (9th century BC): References "House of David"[^145][^146][^147][^148]
+- **Tel Dan Stele** (9th century BC): References "House of David"[^158][^159][^160][^161]
 
 <?viz img/tel-dan?>
 
 
 
-- **Mesha Stele**: Records Moab's revolt against the house of Omri and names Israelite territory[^149][^150][^151]. Whether line 31 also reads "House of David" is contested: André Lemaire read it that way, while Finkelstein, Na'aman and Römer read the name of Balak[^152][^153][^154]
-- Confirms David's historical existence and dynasty[^155][^156][^157]
+- **Mesha Stele**: Records Moab's revolt against the house of Omri and names Israelite territory[^162][^163][^164]. Whether line 31 also reads "House of David" is contested: André Lemaire read it that way, while Finkelstein, Na'aman and Römer read the name of Balak[^165][^166][^167]
+- Confirms David's historical existence and dynasty[^168][^169][^170]
 
 <?viz img/mesha-stele?>
 
 
 **King Jehu & the Black Obelisk of Shalmaneser III**
 
-- Neo-Assyrian black limestone monument discovered in Nimrud in 1846 (c. 825 BC)[^158][^159][^160].
-- Contains one of the earliest contemporary depictions of a biblical figure, showing King Jehu of Israel (or his representative) bowing and presenting tribute to King Shalmaneser III[^161][^162].
+- Neo-Assyrian black limestone monument discovered in Nimrud in 1846 (c. 825 BC)[^171][^172][^173].
+- Contains one of the earliest contemporary depictions of a biblical figure, showing King Jehu of Israel (or his representative) bowing and presenting tribute to King Shalmaneser III[^174][^175].
 - Corroborates the historical existence of the northern kingdom and its interactions with Assyrian rulers mentioned in Kings.
 
 <?viz img/black-obelisk?>
@@ -228,18 +321,18 @@ Colin Humphreys and Graeme Waddington proposed in 2017 that [Joshua 10:12-13](ht
 
 **Pontius Pilate**
 
-- **Pilate Stone** discovered at Caesarea Maritima (1961)[^163][^164][^165]
-  - Confirms Pilate as "Prefect of Judea" with correct title and timeframe[^166][^167][^168]
-  - Confirms the name and office of the governor who tried Jesus[^169][^170]
+- **Pilate Stone** discovered at Caesarea Maritima (1961)[^176][^177][^178]
+  - Confirms Pilate as "Prefect of Judea" with correct title and timeframe[^179][^180][^181]
+  - Confirms the name and office of the governor who tried Jesus[^182][^183]
 
 <?viz img/pilate-stone?>
 
 
 **King Hezekiah & Sennacherib's Prism**
 
-- **Sennacherib's (Taylor) Prism**: Assyrian account of siege of Jerusalem[^171][^172]. It corroborates the biblical story of King Hezekiah and the Assyrian invasion[^173][^174][^175].
-  - Matches biblical account in [2 Kings 18-19](https://www.biblegateway.com/passage/?search=2+Kings+18-19&version=NIV) and [Isaiah 36-37](https://biblegateway.com/passage/?search=Isaiah+36-37&version=NIV)[^176][^174].
-  - **Hezekiah's Seal**: Personal seal (bulla) of King Hezekiah discovered[^177][^178][^179].
+- **Sennacherib's (Taylor) Prism**: Assyrian account of siege of Jerusalem[^184][^185]. It corroborates the biblical story of King Hezekiah and the Assyrian invasion[^186][^187][^188].
+  - Matches biblical account in [2 Kings 18-19](https://www.biblegateway.com/passage/?search=2+Kings+18-19&version=NIV) and [Isaiah 36-37](https://biblegateway.com/passage/?search=Isaiah+36-37&version=NIV)[^189][^187].
+  - **Hezekiah's Seal**: Personal seal (bulla) of King Hezekiah discovered[^190][^191][^192].
 
 <?viz img/sennacherib-prism?>
 
@@ -247,15 +340,15 @@ Colin Humphreys and Graeme Waddington proposed in 2017 that [Joshua 10:12-13](ht
 
 **King Jehoiachin's Rations**
 
-- 2 Kings 25:27-30 records that Evil-Merodach, king of Babylon, released Jehoiachin, the exiled king of Judah, from prison and gave him "a regular allowance as long as he lived"[^180][^181]
-  - Clay tablets excavated from Nebuchadnezzar's palace at Babylon list oil rations for "Ya'ukin, king of the land of Yahud" and his sons, dated to about 592 BC[^181][^182][^183]
-  - The tablets confirm Jehoiachin's captivity in Babylon and his status there as a king supported by the court, and the name of Evil-Merodach is the Babylonian Amel-Marduk, who reigned from 562 to 560 BC[^182][^180]
+- 2 Kings 25:27-30 records that Evil-Merodach, king of Babylon, released Jehoiachin, the exiled king of Judah, from prison and gave him "a regular allowance as long as he lived"[^193][^194]
+  - Clay tablets excavated from Nebuchadnezzar's palace at Babylon list oil rations for "Ya'ukin, king of the land of Yahud" and his sons, dated to about 592 BC[^194][^195][^196]
+  - The tablets confirm Jehoiachin's captivity in Babylon and his status there as a king supported by the court, and the name of Evil-Merodach is the Babylonian Amel-Marduk, who reigned from 562 to 560 BC[^195][^193]
 
 **Caiaphas the High Priest**
 
-- **Caiaphas Ossuary**: Limestone burial box with inscription[^184][^185][^186]
+- **Caiaphas Ossuary**: Limestone burial box with inscription[^197][^198][^199]
   - Confirms the high priest who presided over Jesus's trial: [Matthew 26:57](https://biblegateway.com/passage/?search=Matthew+26%3A57&version=NIV), [Mark 14:53](https://biblegateway.com/passage/?search=Mark+14%3A53&version=NIV), [Luke 22:54](https://biblegateway.com/passage/?search=Luke+22%3A54&version=NIV), [John 18:13](https://biblegateway.com/passage/?search=John+18%3A13&version=NIV)
-  - Dating matches Gospel timeline[^187][^188]
+  - Dating matches Gospel timeline[^200][^201]
 
 <?viz img/caiaphas-ossuary?>
 
@@ -266,22 +359,22 @@ Colin Humphreys and Graeme Waddington proposed in 2017 that [Joshua 10:12-13](ht
       title: "Extra-Biblical Historical Sources",
       tags: ["Texts and manuscripts"],
       content: `
-Non-Christian writers of the ancient world attest Jesus's existence[^189][^190][^191]:
+Non-Christian writers of the ancient world attest Jesus's existence[^202][^203][^204]:
 
 **Roman Sources**
 
-- **Tacitus** (c. 116 AD): "*Christus, from whom the name had its origin, suffered the extreme penalty during the reign of Tiberius at the hands of one of our procurators, Pontius Pilatus*"[^192][^193][^194][^195][^196][^197]
-  - **Suetonius** (c. 121 AD): References Christians and "Chrestus"[^198][^199][^200]
-  - **Pliny the Younger** (c. 112 AD): Letters describe early Christian worship practices[^201][^202][^203][^204][^205]
+- **Tacitus** (c. 116 AD): "*Christus, from whom the name had its origin, suffered the extreme penalty during the reign of Tiberius at the hands of one of our procurators, Pontius Pilatus*"[^205][^206][^207][^208][^209][^210]
+  - **Suetonius** (c. 121 AD): References Christians and "Chrestus"[^211][^212][^213]
+  - **Pliny the Younger** (c. 112 AD): Letters describe early Christian worship practices[^214][^215][^216][^217][^218]
 **Jewish Sources**
 
-- **Flavius Josephus** (c. 93-94 AD): Mentions Jesus in the *Testimonium Flavianum*, which is considered authentic in its core but partially interpolated by later Christian scribes[^206][^207][^208]
-  - **The Talmud**: References Jesus (Yeshua) and his execution[^209][^210][^211][^212]
-  - **Mara bar Sarapion** (after 73 AD, date debated): References the execution of the "wise king" of the Jews, widely but not universally taken to mean Jesus[^213][^214][^215]
+- **Flavius Josephus** (c. 93-94 AD): Mentions Jesus in the *Testimonium Flavianum*, which is considered authentic in its core but partially interpolated by later Christian scribes[^219][^220][^221]
+  - **The Talmud**: References Jesus (Yeshua) and his execution[^222][^223][^224][^225]
+  - **Mara bar Sarapion** (after 73 AD, date debated): References the execution of the "wise king" of the Jews, widely but not universally taken to mean Jesus[^226][^227][^228]
 **Greek Sources**
 
-- **Lucian of Samosata** (c. 170 AD): Satirically describes Christians worshipping "the crucified sage"[^216][^217][^218]
-  - **Celsus** (c. 178 AD): Anti-Christian writer who doesn't deny Jesus's existence[^219][^220][^221][^222][^223]
+- **Lucian of Samosata** (c. 170 AD): Satirically describes Christians worshipping "the crucified sage"[^229][^230][^231]
+  - **Celsus** (c. 178 AD): Anti-Christian writer who doesn't deny Jesus's existence[^232][^233][^234][^235][^236]
 `
     },
     {
@@ -291,22 +384,22 @@ Non-Christian writers of the ancient world attest Jesus's existence[^189][^190][
       content: `
 **First-Century Palestine**
 
-- Excavations confirm Gospel descriptions of[^224]:
-  - Synagogue practices and architecture[^225][^226][^227][^228][^229]
-  - Jewish burial customs[^230][^231][^232]
-  - Roman administrative procedures[^233][^234][^235]
-  - Economic activities (fishing, agriculture, crafts)[^236][^237][^238]
+- Excavations confirm Gospel descriptions of[^237]:
+  - Synagogue practices and architecture[^238][^239][^240][^241][^242]
+  - Jewish burial customs[^243][^244][^245]
+  - Roman administrative procedures[^246][^247][^248]
+  - Economic activities (fishing, agriculture, crafts)[^249][^250][^251]
 
 **Nazareth**
 
-- Archaeological evidence confirms first-century settlement[^239][^240][^241][^242]
-  - Residential quarters and agricultural terraces from Jesus's time[^243][^244][^245]
-  - Challenges claims that Nazareth didn't exist in the first century[^246][^247][^248]
+- Archaeological evidence confirms first-century settlement[^252][^253][^254][^255]
+  - Residential quarters and agricultural terraces from Jesus's time[^256][^257][^258]
+  - Challenges claims that Nazareth didn't exist in the first century[^259][^260][^261]
 **Jerusalem**
 
-- Temple Mount excavations reveal Herodian construction[^249][^250][^251][^252][^253]
-  - **Warning Stone**: Inscription forbidding Gentiles in temple courts[^254][^255][^256]
-  - Confirms Gospel accounts of temple practices and layout[^257][^258]
+- Temple Mount excavations reveal Herodian construction[^262][^263][^264][^265][^266]
+  - **Warning Stone**: Inscription forbidding Gentiles in temple courts[^267][^268][^269]
+  - Confirms Gospel accounts of temple practices and layout[^270][^271]
 
 <?viz img/warning-stone?>
 
@@ -319,9 +412,9 @@ Non-Christian writers of the ancient world attest Jesus's existence[^189][^190][
       content: `
 **New Testament Manuscripts**
 
-- **P52 (John Rylands Papyrus)**: Fragment of [John 18](https://biblegateway.com/passage/?search=John+18&version=NIV), assigned on handwriting to the first half of the second century, with later palaeographic work widening the range to roughly 125-175 AD[^259][^260][^261]
-  - **P66, P75**: Substantial early copies of John, and of Luke and John, from around 200 AD[^262][^263][^264][^265]
-  - Over 5,800 Greek manuscripts provide textual reliability[^266][^267][^268]
+- **P52 (John Rylands Papyrus)**: Fragment of [John 18](https://biblegateway.com/passage/?search=John+18&version=NIV), assigned on handwriting to the first half of the second century, with later palaeographic work widening the range to roughly 125-175 AD[^272][^273][^274]
+  - **P66, P75**: Substantial early copies of John, and of Luke and John, from around 200 AD[^275][^276][^277][^278]
+  - Over 5,800 Greek manuscripts provide textual reliability[^279][^280][^281]
 
 <?viz img/p52?>
 
@@ -330,12 +423,12 @@ Non-Christian writers of the ancient world attest Jesus's existence[^189][^190][
 
 **Old Testament Manuscripts**
 
-- **Dead Sea Scrolls**: Push the manuscript evidence for the Hebrew Bible back by roughly a thousand years[^269][^270][^271][^272]. The scrolls agree with the medieval Masoretic Text closely, with differences that are overwhelmingly spelling and word order, though the biblical manuscripts among them represent several text traditions rather than one, about 60 percent of them proto-Masoretic[^273][^274][^275].
-  - **Ketef Hinnom Silver Scrolls**: Two rolled silver amulets discovered in Jerusalem in 1979, paleographically dated to c. 600 BC[^276][^277][^278]. They contain a variation of the Priestly Blessing (Numbers 6:24-26) and represent the **oldest surviving fragments of a biblical text ever found**, predating the Dead Sea Scrolls by several centuries.
-  - **Isaiah Scroll**: A complete scroll of Isaiah a thousand years older than the oldest Hebrew copies previously known, agreeing with them in substance while carrying some 2,600 mostly orthographic variants[^279][^280][^281].
-  - **Biblical canon**: Evidence for established Hebrew scriptures before Christ[^282][^283][^284][^285].
-  - **Nash Papyrus**: Ten Commandments from 2nd century BC[^286][^287][^288]
-  - **Aleppo Codex**: Medieval manuscript matching ancient texts[^289][^290][^291]
+- **Dead Sea Scrolls**: Push the manuscript evidence for the Hebrew Bible back by roughly a thousand years[^282][^283][^284][^285]. The scrolls agree with the medieval Masoretic Text closely, with differences that are overwhelmingly spelling and word order, though the biblical manuscripts among them represent several text traditions rather than one, about 60 percent of them proto-Masoretic[^286][^287][^288].
+  - **Ketef Hinnom Silver Scrolls**: Two rolled silver amulets discovered in Jerusalem in 1979, paleographically dated to c. 600 BC[^289][^290][^291]. They contain a variation of the Priestly Blessing (Numbers 6:24-26) and represent the **oldest surviving fragments of a biblical text ever found**, predating the Dead Sea Scrolls by several centuries.
+  - **Isaiah Scroll**: A complete scroll of Isaiah a thousand years older than the oldest Hebrew copies previously known, agreeing with them in substance while carrying some 2,600 mostly orthographic variants[^292][^293][^294].
+  - **Biblical canon**: Evidence for established Hebrew scriptures before Christ[^295][^296][^297][^298].
+  - **Nash Papyrus**: Ten Commandments from 2nd century BC[^299][^300][^301]
+  - **Aleppo Codex**: Medieval manuscript matching ancient texts[^302][^303][^304]
 
 <?viz img/ketef-hinnom?>
 
@@ -353,21 +446,21 @@ Non-Christian writers of the ancient world attest Jesus's existence[^189][^190][
       content: `
 **The Shroud of Turin**
 
-The Shroud of Turin is a linen cloth bearing the faint image of a crucified man. It is one of the most intensely studied and debated artifacts in the world.[^292][^293][^294] 
+The Shroud of Turin is a linen cloth bearing the faint image of a crucified man. It is one of the most intensely studied and debated artifacts in the world.[^305][^306][^307] 
 
 <?viz img/shroud-face?>
 
 
-- **Image & Physical Analysis (STURP, 1978)**: The Shroud of Turin Research Project (STURP) concluded the image was *not* a painting, scorch, or stain, as the image-forming substance has no pigment and resides only on the topmost micro-fibers[^295][^296][^297][^298]. They also found the image contains unique three-dimensional spatial information.
-  - **Contradictory Dating 1: Radiocarbon (1988)**: The most notable test, published in *Nature*, used radiocarbon dating on samples from a corner of the cloth. The results dated the linen to the medieval period (1260-1390 AD)[^299][^300][^301][^302].
-  - **Contradictory Dating 2: WAXS (2022)**: A newer study by Dr. Liberato De Caro, using Wide-Angle X-ray Scattering (WAXS) to analyze the natural aging of cellulose, dated a thread taken near the 1988 radiocarbon sampling area to approximately 2,000 years ago, consistent with a 1st-century origin[^303]. The technique has not been independently replicated on the Shroud, and its result assumes the cloth was kept at an average of about 20 to 22.5 °C through some thirteen centuries of unknown history, a storage history that cannot be checked; De Caro himself has called for X-ray measurements by several laboratories[^304].
-  - **The Sample Controversy**: Proponents of the 1st-century date argue the 1988 C-14 test was flawed because its sample was taken from an outer corner that was "invisibly re-woven" or patched during the medieval period (e.g., after a 1532 fire), making the sample unrepresentative of the original cloth[^305][^306][^307][^308]. A 2010 re-examination of a surviving piece of the dated sample by Freer-Waters and Jull found no evidence of coatings or dyes, and their observations were consistent with it coming from the main cloth, so the question remains disputed[^309].
-  - **Botanical Evidence (Pollen)**: Analysis has identified numerous pollen grains, some of which have been claimed to be from plant species unique to the Judea/Jerusalem region[^310][^311][^312]. This evidence, like the shroud itself, remains highly debated.
+- **Image & Physical Analysis (STURP, 1978)**: The Shroud of Turin Research Project (STURP) concluded the image was *not* a painting, scorch, or stain, as the image-forming substance has no pigment and resides only on the topmost micro-fibers[^308][^309][^310][^311]. They also found the image contains unique three-dimensional spatial information.
+  - **Contradictory Dating 1: Radiocarbon (1988)**: The most notable test, published in *Nature*, used radiocarbon dating on samples from a corner of the cloth. The results dated the linen to the medieval period (1260-1390 AD)[^312][^313][^314][^315].
+  - **Contradictory Dating 2: WAXS (2022)**: A newer study by Dr. Liberato De Caro, using Wide-Angle X-ray Scattering (WAXS) to analyze the natural aging of cellulose, dated a thread taken near the 1988 radiocarbon sampling area to approximately 2,000 years ago, consistent with a 1st-century origin[^316]. The technique has not been independently replicated on the Shroud, and its result assumes the cloth was kept at an average of about 20 to 22.5 °C through some thirteen centuries of unknown history, a storage history that cannot be checked; De Caro himself has called for X-ray measurements by several laboratories[^317].
+  - **The Sample Controversy**: Proponents of the 1st-century date argue the 1988 C-14 test was flawed because its sample was taken from an outer corner that was "invisibly re-woven" or patched during the medieval period (e.g., after a 1532 fire), making the sample unrepresentative of the original cloth[^318][^319][^320][^321]. A 2010 re-examination of a surviving piece of the dated sample by Freer-Waters and Jull found no evidence of coatings or dyes, and their observations were consistent with it coming from the main cloth, so the question remains disputed[^322].
+  - **Botanical Evidence (Pollen)**: Analysis has identified numerous pollen grains, some of which have been claimed to be from plant species unique to the Judea/Jerusalem region[^323][^324][^325]. This evidence, like the shroud itself, remains highly debated.
 `
     }
   ],
 
-              sources: [
+                sources: [
     "1. [Encyclopedia] InfoPlease. 'Biblical Archaeology.' https://www.infoplease.com/encyclopedia/social-science/cultures/archaeology/biblical-archaeology",
     "2. [Academic] Oxford Academic. 'Cline, E. Biblical Archaeology: A Very Short Introduction.' https://academic.oup.com/book/479",
     "3. [Wikipedia] 'Biblical Archaeology.' https://en.wikipedia.org/wiki/Biblical_archaeology",
@@ -502,184 +595,197 @@ The Shroud of Turin is a linen cloth bearing the faint image of a crucified man.
     "132. [Commentary] Bible Hub. 'Commentaries on 2 Kings 7:6.' https://biblehub.com/commentaries/2_kings/7-6.htm",
     "133. [Wikipedia] 'Hattusa.' The Hittite capital at Boğazköy and its tablet archive. https://en.wikipedia.org/wiki/Hattusa",
     "134. [Primary Source] UNESCO World Heritage Centre. 'Hattusha: the Hittite Capital.' https://whc.unesco.org/en/list/377",
-    "135. [Wikipedia] 'The Exodus.' https://en.wikipedia.org/wiki/The_Exodus",
-    "136. [Wikipedia] 'Avaris.' https://en.wikipedia.org/wiki/Avaris",
-    "137. [Encyclopedia] World History Encyclopedia. 'Avaris.' https://www.worldhistory.org/Avaris/",
-    "138. [Encyclopedia] World History Encyclopedia. 'Pi-Ramesses.' https://www.worldhistory.org/Pi-Ramesses/",
-    "139. [Wikipedia] 'Pi-Ramesses.' https://en.wikipedia.org/wiki/Pi-Ramesses",
-    "140. [Wikipedia] 'Shasu.' https://en.wikipedia.org/wiki/Shasu",
-    "141. [Wikipedia] 'Moses.' https://en.wikipedia.org/wiki/Moses",
-    "142. [Commentary] Commentaries on Exodus 2:10. Bible Hub. https://biblehub.com/commentaries/exodus/2-10.htm",
-    "143. [Archaeology] Biblical Archaeology Society. 'Exodus: Fact or Fiction?' https://www.biblicalarchaeology.org/daily/biblical-topics/exodus/exodus-fact-or-fiction/",
-    "144. [Wikipedia] 'Book of Numbers.' https://en.wikipedia.org/wiki/Book_of_Numbers",
-    "145. [Academic] Zvi. On the Reading 'bytdwd' in the Aramaic Stele From Tel Dan. Journal for the Study of the Old Testament, 1994. https://doi.org/10.1177/030908929401906403",
-    "146. [Archaeology] Biblical Archaeology Society Library. 'Biran and Naveh, David Found at Dan.' https://library.biblicalarchaeology.org/article/david-found-at-dan/",
-    "147. [Archaeology] Biblical Archaeology Society. 'The Tel Dan Inscription: The First Historical Evidence of King David.' https://www.biblicalarchaeology.org/daily/biblical-artifacts/the-tel-dan-inscription-the-first-historical-evidence-of-the-king-david-bible-story/",
-    "148. [Wikipedia] 'Tel Dan stele.' https://en.wikipedia.org/wiki/Tel_Dan_stele",
-    "149. [Encyclopedia] 'Moabite Stone [Mesha Stele].' World History Encyclopedia. https://www.worldhistory.org/Moabite_Stone_%5BMesha_Stele%5D/",
-    "150. [Encyclopedia] Encyclopaedia Britannica. 'Mesha Stele.' https://www.britannica.com/topic/Mesha-Stele",
-    "151. [Wikipedia] 'Mesha Stele.' https://en.wikipedia.org/wiki/Mesha_Stele",
-    "152. [Academic] Tel Aviv. 'Finkelstein, Na'aman and Romer, Restoring Line 31 in the Mesha Stele.' https://www.tandfonline.com/doi/full/10.1080/03344355.2019.1586378",
-    "153. [Archaeology] Biblical Archaeology Society. 'Scholars Identify Biblical King Balak on the Mesha Stele.' https://www.biblicalarchaeology.org/daily/biblical-artifacts/inscriptions/biblical-king-balak-mesha-stele/",
-    "154. [Archaeology] Biblical Archaeology Society. 'The Mesha Stele and King David of the Bible.' https://www.biblicalarchaeology.org/daily/biblical-artifacts/inscriptions/the-mesha-stele-and-king-david-of-the-bible/",
-    "155. [Archaeology] Associates for Biblical Research. 'The Evidence for King David and an Update on the Tel Dan Stela.' https://biblearchaeology.org/research/chronological-categories/united-monarchy/5246-the-evidence-for-king-david-and-an-update-on-the-tel-dan-stela",
-    "156. [Wikipedia] 'House of David.' https://en.wikipedia.org/wiki/House_of_David",
-    "157. [Academic] Bible Odyssey, Society of Biblical Literature. 'David.' https://www.bibleodyssey.org/people/david/",
-    "158. [Archaeology] The British Museum. 'The Black Obelisk of Shalmaneser III, BM 1848,1104.1.' https://www.britishmuseum.org/collection/object/W_1848-1104-1",
-    "159. [Wikipedia] 'Black Obelisk of Shalmaneser III.' https://en.wikipedia.org/wiki/Black_Obelisk_of_Shalmaneser_III",
-    "160. [Archaeology] Oracc, University of Pennsylvania. 'The Black Obelisk of Shalmaneser III.' https://oracc.museum.upenn.edu/nimrud/livesofobjects/blackobelisk/",
-    "161. [Academic] Tyndale House, Cambridge. 'The Black Obelisk.' https://tyndalehouse.com/2020/11/20/the-black-obelisk/",
-    "162. [Encyclopedia] World History Encyclopedia. 'The Black Obelisk of Shalmaneser III at the British Museum.' https://etc.worldhistory.org/photos/black-obelisk-of-shalmaneser-iii-british-museum/",
-    "163. [Encyclopedia] World History Encyclopedia. 'Pontius Pilate.' https://www.worldhistory.org/Pontius_Pilate/",
-    "164. [Wikipedia] 'Pilate Stone.' https://en.wikipedia.org/wiki/Pilate_stone",
-    "165. [Archaeology] Madain Project. 'Pilate Inscription Stone.' https://madainproject.com/pilate_stone",
-    "166. [Encyclopedia] Encyclopedia Britannica. 'Pontius Pilate.' https://www.britannica.com/biography/Pontius-Pilate",
-    "167. [Reference] Livius. 'Pontius Pilate.' https://www.livius.org/articles/person/pontius-pilate/",
-    "168. [Academic] Ministry Magazine. 'Pontius Pilate and the Caesarea Inscription.' https://www.ministrymagazine.org/archive/1975/04/pontius-pilate-and-the-caesarea-inscription",
-    "169. [Archaeology] Bible Archaeology Report. 'Pontius Pilate: An Archaeological Biography.' https://biblearchaeologyreport.com/2019/10/11/pontius-pilate-an-archaeological-biography/",
-    "170. [Wikipedia] 'Pontius Pilate.' https://en.wikipedia.org/wiki/Pontius_Pilate",
-    "171. [Academic] CDLI (Oxford). 'The Taylor Prism.' https://cdli.ox.ac.uk/wiki/doku.php?id=taylor_prism",
-    "172. [Wikipedia] 'Sennacherib's Annals.' https://en.wikipedia.org/wiki/Sennacherib%27s_Annals",
-    "173. [Archaeology] The British Museum. 'The Taylor Prism.' https://www.britishmuseum.org/collection/object/W_1855-1003-1",
-    "174. [Archaeology] Bible Archaeology Report. 'Three Assyrian Inscriptions About Hebrew Kings.' https://biblearchaeologyreport.com/2019/03/15/three-assyrian-inscriptions-about-hebrew-kings/",
-    "175. [Encyclopedia] World History Encyclopedia. 'Sennacherib.' https://www.worldhistory.org/Sennacherib/",
-    "176. [Wikipedia] 'Hezekiah.' https://en.wikipedia.org/wiki/Hezekiah",
-    "177. [News] Smithsonian Magazine. 'Is This the Seal of the Prophet Isaiah?' https://www.smithsonianmag.com/smart-news/seal-prophet-isaiah-180968255/",
-    "178. [Wikipedia] 'King Hezekiah Bulla.' https://en.wikipedia.org/wiki/King_Hezekiah_bulla",
-    "179. [Archaeology] Biblical Archaeology Society. 'Royal Seal of Hezekiah Comes to Light.' https://www.biblicalarchaeology.org/daily/news/king-hezekiah-in-the-bible-royal-seal-of-hezekiah-comes-to-light/",
-    "180. [Commentary] Bible Hub. 'Commentaries on 2 Kings 25:29.' https://biblehub.com/commentaries/2_kings/25-29.htm",
-    "181. [Wikipedia] 'Jehoiachin's Rations Tablets.' https://en.wikipedia.org/wiki/Jehoiachin%27s_Rations_Tablets",
-    "182. [Wikipedia] 'Jehoiachin.' https://en.wikipedia.org/wiki/Jehoiachin",
-    "183. [Archaeology] Bible Archaeology Report. 'King Jehoiachin: An Archaeological Biography.' https://biblearchaeologyreport.com/2020/11/13/king-jehoiachin-an-archaeological-biography/",
-    "184. [Archaeology] Biblical Archaeology Society. 'Burial Cave of the Caiaphas Family.' https://library.biblicalarchaeology.org/article/burial-cave-of-the-caiaphas-family/",
-    "185. [Wikipedia] 'Caiaphas Ossuary.' https://en.wikipedia.org/wiki/Caiaphas_ossuary",
-    "186. [Archaeology] Biblical Archaeology Society Library. 'The Tomb of Caiaphas.' https://library.biblicalarchaeology.org/sidebar/the-tomb-of-caiaphas/",
-    "187. [Academic] Center for Online Judaic Studies. 'Ossuary of the High Priest Caiaphas, 18-36 CE.' https://cojs.org/ossuary_of_the_high_priest_caiaphas-_18-36_ce/",
-    "188. [Wikipedia] 'Caiaphas.' https://en.wikipedia.org/wiki/Caiaphas",
-    "189. [Wikipedia] 'Historicity of Jesus.' https://en.wikipedia.org/wiki/Historicity_of_Jesus",
-    "190. [Encyclopedia] Encyclopaedia Britannica. 'Jesus.' https://www.britannica.com/biography/Jesus",
-    "191. [Wikipedia] 'Jesus.' https://en.wikipedia.org/wiki/Jesus",
-    "192. [Encyclopedia] Encyclopedia Britannica. 'Tacitus.' https://www.britannica.com/biography/Tacitus-Roman-historian",
-    "193. [Primary Source] Tacitus, Annals, book 15, trans. A. J. Church and W. J. Brodribb. Internet Classics Archive, MIT. https://classics.mit.edu/Tacitus/annals.11.xv.html",
-    "194. [Primary Source] Livius. 'Tacitus on the Christians.' https://www.livius.org/sources/content/tacitus/tacitus-on-the-christians/",
-    "195. [Academic] LacusCurtius, University of Chicago. 'Tacitus, Annals Book 15.' https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Tacitus/Annals/15B*.html",
-    "196. [Reference] History for Atheists. 'The Tacitus Reference to Jesus.' https://historyforatheists.com/2017/09/jesus-mythicism-1-the-tacitus-reference-to-jesus/",
-    "197. [Wikipedia] 'Tacitus on Christ.' https://en.wikipedia.org/wiki/Tacitus_on_Christ",
-    "198. [Academic] Rutledge. Suetonius. The Encyclopedia of Ancient History, 2012. https://doi.org/10.1002/9781444338386.wbeah08155",
-    "199. [Academic] LacusCurtius, University of Chicago. 'Suetonius, Life of Claudius.' https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/Claudius*.html",
-    "200. [Wikipedia] 'Suetonius on Christians.' https://en.wikipedia.org/wiki/Suetonius_on_Christians",
-    "201. [Primary Source] Pliny the Younger, Letters 10.96-97. Internet History Sourcebooks, Fordham University. https://sourcebooks.fordham.edu/source/pliny1.asp",
-    "202. [Primary Source] Early Christian Writings. 'Pliny.' https://www.earlychristianwritings.com/text/pliny.html",
-    "203. [Encyclopedia] World History Encyclopedia. 'Pliny the Younger.' https://www.worldhistory.org/Pliny_the_Younger/",
-    "204. [Wikipedia] 'Pliny the Younger on Christians.' https://en.wikipedia.org/wiki/Pliny_the_Younger_on_Christians",
-    "205. [Wikipedia] 'Pliny the Younger.' https://en.wikipedia.org/wiki/Pliny_the_Younger",
-    "206. [Academic] Alice Whealey. The Testimonium Flavianum in Syriac and Arabic. New Testament Studies, 2008. https://doi.org/10.1017/s0028688508000301",
-    "207. [Primary Source] Early Christian Writings. 'Testimonium.' https://www.earlychristianwritings.com/testimonium.html",
-    "208. [Wikipedia] 'Josephus on Jesus.' https://en.wikipedia.org/wiki/Josephus_on_Jesus",
-    "209. [Primary Source] Sefaria. 'Sanhedrin.43a.' https://www.sefaria.org/Sanhedrin.43a",
-    "210. [Academic] Instone-Brewer. Jesus of Nazareth’s Trial in the Uncensored Talmud. Tyndale Bulletin, 2011. https://doi.org/10.53751/001c.29322",
-    "211. [Encyclopedia] Jewish Encyclopedia. 'Jesus of Nazareth.' https://www.jewishencyclopedia.com/articles/8616-jesus-of-nazareth",
-    "212. [Wikipedia] 'Jesus in the Talmud.' https://en.wikipedia.org/wiki/Jesus_in_the_Talmud",
-    "213. [Wikipedia] 'Mara bar Serapion on Jesus.' https://en.wikipedia.org/wiki/Mara_bar_Serapion_on_Jesus",
-    "214. [Academic] Fomicheva. The letter of Mara bar Serapion: the “puzzle” from the Late Antiquity. St. Tikhons' University Review. Series III. Philology, 2025. https://doi.org/10.15382/sturiii202585.109-127",
-    "215. [Academic] Gorgias Encyclopedic Dictionary of the Syriac Heritage. 'Mara bar Serapion, Letter of.' https://gedsh.bethmardutho.org/Mara-bar-Serapion-Letter-of",
-    "216. [Wikipedia] 'Lucian on Christianity.' https://en.wikipedia.org/wiki/Lucian#On_Christianity",
-    "217. [Primary Source] The Tertullian Project. 'Lucian of Samosata, The Death of Peregrine.' https://www.tertullian.org/rpearse/lucian/peregrinus.htm",
-    "218. [Wikipedia] 'Sources for the Historicity of Jesus.' https://en.wikipedia.org/wiki/Sources_for_the_historicity_of_Jesus",
-    "219. [Primary Source] Origen, Against Celsus. New Advent. https://www.newadvent.org/fathers/0416.htm",
-    "220. [Primary Source] 'Celsus, Origen and Hoffmann.' Tertullian Project. https://www.tertullian.org/rpearse/celsus/celsus.htm",
-    "221. [Primary Source] New Advent, Church Fathers. 'Origen, Contra Celsum, Book I.' https://www.newadvent.org/fathers/04161.htm",
-    "222. [Wikipedia] 'Celsus.' https://en.wikipedia.org/wiki/Celsus",
-    "223. [Wikipedia] 'The True Word.' https://en.wikipedia.org/wiki/The_True_Word",
-    "224. [Wikipedia] 'Second Temple Judaism.' https://en.wikipedia.org/wiki/Second_Temple_Judaism",
-    "225. [Wikipedia] 'Ancient Synagogues in Palestine.' https://en.wikipedia.org/wiki/Ancient_synagogues_in_Palestine",
-    "226. [Archaeology] Biblical Archaeology Society. 'Archaeologists Discover New First-Century Synagogue in Magdala.' https://www.biblicalarchaeology.org/daily/new-first-century-synagogue/",
-    "227. [Encyclopedia] World History Encyclopedia. 'The Archaeological Excavations at Magdala.' https://www.worldhistory.org/article/1219/the-archaeological-excavations-at-magdala/",
-    "228. [Archaeology] Magdala Archaeological Park. 'The Archaeology of Magdala.' https://www.magdala.org/archaeology",
-    "229. [Wikipedia] 'Synagogue.' https://en.wikipedia.org/wiki/Synagogue",
-    "230. [Encyclopedia] Jewish Virtual Library. 'Burial Sites and Tombs in Jerusalem of the Second Temple Period.' https://www.jewishvirtuallibrary.org/burial-sites-and-tombs-in-jerusalem-of-the-second-temple-period",
-    "231. [Academic] Jerusalem Perspective. 'Jewish Burial Customs in the First Century.' https://www.jerusalemperspective.com/19613/",
-    "232. [Academic] Journal of Biblical Literature. 'Magness, J. Ossuaries and the Burials of Jesus and James.' https://jamestabor.com/wp-content/uploads/2018/03/BurialJamesJesusMagnessSBL.pdf",
-    "233. [Wikipedia] 'Roman Administration of Judaea (AD 6–135).' https://en.wikipedia.org/wiki/Roman_administration_of_Judaea_(AD_6%E2%80%93135)",
-    "234. [Academic] BYU Studies. 'The Roman Province of Judea: A Historical Overview.' https://byustudies.byu.edu/article/the-roman-province-of-judea-a-historical-overview",
-    "235. [Academic] Journal for the Study of the New Testament. 'Curran, J. Pilate, Barabbas, and the Privilegium Paschale.' https://journals.sagepub.com/doi/10.1177/0142064X241307204",
-    "236. [Academic] K. C. Hanson. 'The Galilean Fishing Economy and the Jesus Tradition.' https://www.kchanson.com/ARTICLES/fishing.html",
-    "237. [Wikipedia] 'Sea of Galilee Boat.' https://en.wikipedia.org/wiki/Sea_of_Galilee_Boat",
-    "238. [Academic] Atiqot 19. 'Wachsmann, S. The Excavations of an Ancient Boat from the Sea of Galilee.' https://www.academia.edu/5058314/The_Excavations_of_an_Ancient_Boat_from_the_Sea_of_Galilee_Lake_Kinneret_Atiqot_19",
-    "239. [Academic] Dark. Early roman-period Nazareth and the sisters of Nazareth convent. The Antiquaries Journal, 2012. https://doi.org/10.1017/s0003581512001308",
-    "240. [Archaeology] Associates for Biblical Research. 'First Century House Unearthed in Nazareth.' https://biblearchaeology.org/current-events-list/3447-first-century-house-unearthed-in-nazareth",
-    "241. [Archaeology] BiblePlaces. 'First Century House Excavated in.' https://www.bibleplaces.com/blog/2009/12/first-century-house-excavated-in/",
-    "242. [Wikipedia] 'Nazareth#History.' https://en.wikipedia.org/wiki/Nazareth#History",
-    "243. [Academic] Bible and Interpretation, University of Arizona. 'The Archaeology of Nazareth in the Early First Century.' https://bibleinterp.arizona.edu/articles/archaeology-nazareth-early-first-century",
-    "244. [News] Jewish Telegraphic Agency. 'Digging Up History in Nazareth.' https://www.jta.org/2009/12/22/ny/digging-up-history",
-    "245. [Archaeology] BiblePlaces. 'Nazareth.' https://www.bibleplaces.com/nazareth/",
-    "246. [Archaeology] Bible Archaeology Report. 'Did First-Century Nazareth Exist?' https://biblearchaeologyreport.com/2018/08/09/did-first-century-nazareth-exist/",
-    "247. [Academic] Bart Ehrman. 'Nazareth in the Time of Jesus: The Archaeological Record.' https://ehrmanblog.org/nazareth-in-the-time-of-jesus-the-archaeological-record/",
-    "248. [Encyclopedia] Encyclopaedia Britannica. 'Nazareth.' https://www.britannica.com/place/Nazareth",
-    "249. [Academic] Shimon Gibson. Archival notes on Robinson's Arch and the Temple Mount/Haram al-Sharif in Jerusalem. Palestine Exploration Quarterly, 2020. https://doi.org/10.1080/00310328.2020.1805907",
-    "250. [Academic] 'The Herodian Temple (Chapter 2) - The Cambridge History of Judaism.' Cambridge University Press. https://www.cambridge.org/core/books/abs/cambridge-history-of-judaism/herodian-temple/B9397E1BC3AB3CD01FB4B78B666B5EC0",
-    "251. [Archaeology] Biblical Archaeology Society. 'The Temple Mount in the Herodian Period.' https://www.biblicalarchaeology.org/daily/biblical-sites-places/jerusalem/the-temple-mount-in-the-herodian-period/",
-    "252. [Wikipedia] 'Robinson's Arch.' https://en.wikipedia.org/wiki/Robinson%27s_Arch",
-    "253. [Wikipedia] 'Herod's Temple.' https://en.wikipedia.org/wiki/Herod%27s_Temple",
-    "254. [Wikipedia] 'Temple Warning Inscription.' https://en.wikipedia.org/wiki/Temple_Warning_inscription",
-    "255. [Archaeology] Armstrong Institute of Biblical Archaeology. 'The Temple Warning Inscriptions.' https://armstronginstitute.org/360-the-temple-warning-inscriptions-closest-thing-to-the-temple-we-have",
-    "256. [News] The Times of Israel. 'Ancient Temple Mount Warning Stone Is Closest Thing We Have to the Temple.' https://www.timesofisrael.com/ancient-temple-mount-warning-stone-is-closest-thing-we-have-to-the-temple/",
-    "257. [Wikipedia] 'Temple Mount.' https://en.wikipedia.org/wiki/Temple_Mount",
-    "258. [Encyclopedia] Jewish Virtual Library. 'The Temple Mount.' https://www.jewishvirtuallibrary.org/the-temple-mount",
-    "259. [Wikipedia] 'Rylands Library Papyrus P52.' https://en.wikipedia.org/wiki/Rylands_Library_Papyrus_P52",
-    "260. [Wikipedia] 'List of New Testament Papyri.' https://en.wikipedia.org/wiki/List_of_New_Testament_papyri",
-    "261. [Academic] Palaeography, Precision and Publicity: Further Thoughts on P.Ryl.III.457 (P52). New Testament Studies. Cambridge University Press. https://resolve.cambridge.org/core/journals/new-testament-studies/article/abs/palaeography-precision-and-publicity-further-thoughts-on-pryliii457-p52/1D4E56BF0E9D4DDDA313D0C2754E2F28",
-    "262. [Academic] Larry Hurtado. 'The Date of P66: Nongbri's New Argument.' https://larryhurtado.wordpress.com/2014/06/03/the-date-of-p66-p-bodmer-ii-nongbris-new-argument/",
-    "263. [Wikipedia] 'Papyrus 66.' https://en.wikipedia.org/wiki/Papyrus_66",
-    "264. [Wikipedia] 'Papyrus 75.' https://en.wikipedia.org/wiki/Papyrus_75",
-    "265. [Wikipedia] 'Biblical Manuscript.' https://en.wikipedia.org/wiki/Biblical_manuscript",
-    "266. [Academic] INTF, University of Munster. 'Kurzgefasste Liste of Greek New Testament Manuscripts.' https://ntvmr.uni-muenster.de/liste",
-    "267. [Wikipedia] 'Institute for New Testament Textual Research.' https://en.wikipedia.org/wiki/Institute_for_New_Testament_Textual_Research",
-    "268. [Academic] Bart Ehrman. 'The Greek Manuscripts of the New Testament.' https://ehrmanblog.org/the-greek-manuscripts-of-the-new-testament/",
-    "269. [Archaeology] Dead Sea Scrolls Foundation. 'Introduction.' https://www.deadseascrolls.org.il/learn-about-the-scrolls/introduction",
-    "270. [Academic] VanderKam. Dead Sea Scrolls. Oxford Research Encyclopedia of Religion, 2025. https://doi.org/10.1093/acrefore/9780199340378.013.1059",
-    "271. [Encyclopedia] Encyclopaedia Britannica. 'Dead Sea Scrolls.' https://www.britannica.com/topic/Dead-Sea-Scrolls",
-    "272. [Wikipedia] 'Dead Sea Scrolls.' https://en.wikipedia.org/wiki/Dead_Sea_Scrolls",
-    "273. [Apologetics] Cold Case Christianity. 'Reliability of the Old Testament.' https://coldcasechristianity.com/writings/establishing-the-reliability-of-the-old-testament-a-timely-test-of-transmission/",
-    "274. [Academic] Text and Canon Institute. 'How Much Can the Most Famous Dead Sea Scroll Prove?.' https://textandcanon.org/how-much-can-the-most-famous-dead-sea-scroll-prove/",
-    "275. [Wikipedia] 'Masoretic Text.' https://en.wikipedia.org/wiki/Masoretic_Text",
-    "276. [Wikipedia] 'Ketef Hinnom Scrolls.' https://en.wikipedia.org/wiki/Ketef_Hinnom_scrolls",
-    "277. [Archaeology] Associates for Biblical Research. 'The Blessing of the Silver Scrolls.' https://biblearchaeology.org/research-articles/the-blessing-of-the-silver-scrolls/",
-    "278. [Academic] Center for Online Judaic Studies. 'Silver Scroll Amulets from Ketef Hinnom, c. 600 BCE.' https://cojs.org/silver_scroll_amulets_from_ketef_hinnom-_c-_600_bce/",
-    "279. [Wikipedia] 'Isaiah Scroll.' https://en.wikipedia.org/wiki/Isaiah_Scroll",
-    "280. [Archaeology] The Israel Museum, Jerusalem. 'The Digital Dead Sea Scrolls: The Great Isaiah Scroll.' http://dss.collections.imj.org.il/isaiah",
-    "281. [Lexicon] Ancient Hebrew Research Center. 'The Great Isaiah Scroll and the Masoretic Text.' https://www.ancient-hebrew.org/dss/great-isaiah-scroll-and-the-masoretic-text.htm",
-    "282. [Apologetics] Logos. 'Dead Sea Scrolls and the Canon.' https://www.logos.com/grow/dead-sea-scrolls-answer-canon-question",
-    "283. [Encyclopedia] 'BIBLE CANON.' Jewish Encyclopedia (1906). https://jewishencyclopedia.com/view.jsp?artid=1025&letter=B&search=Bible%20canon",
-    "284. [Encyclopedia] Encyclopaedia Britannica. 'Biblical Literature.' https://www.britannica.com/topic/biblical-literature",
-    "285. [Wikipedia] 'Development of the Hebrew Bible canon.' https://en.wikipedia.org/wiki/Development_of_the_Hebrew_Bible_canon",
-    "286. [Academic] Cambridge Digital Library. 'Hebrew Manuscripts: Nash Papyrus.' https://cudl.lib.cam.ac.uk/view/MS-OR-00233/1",
-    "287. [Wikipedia] 'Nash Papyrus.' https://en.wikipedia.org/wiki/Nash_Papyrus",
-    "288. [Reference] History of Information. 'The Nash Fragment of the Ten Commandments.' https://www.historyofinformation.com/detail.php?id=2412",
-    "289. [Wikipedia] 'Aleppo Codex.' https://en.wikipedia.org/wiki/Aleppo_Codex",
-    "290. [Reference] The Aleppo Codex. 'The Aleppo Codex Online.' https://www.aleppocodex.org/",
-    "291. [Encyclopedia] Encyclopaedia Britannica. 'Aleppo Codex.' https://www.britannica.com/topic/Aleppo-Codex",
-    "292. [Academic] Shroud.com. 'Dating The Shroud Of Turin: Weighing All The Evidence.' https://www.shroud.com/pdfs/stlschneiderpaper.pdf",
-    "293. [Wikipedia] 'Shroud of Turin.' https://en.wikipedia.org/wiki/Shroud_of_Turin",
-    "294. [Encyclopedia] Encyclopaedia Britannica. 'Shroud of Turin.' https://www.britannica.com/topic/Shroud-of-Turin",
-    "295. [Academic] Schwortz, B. 'The Shroud of Turin Research Project 1978 Scientific Examination.' https://www.shroud.com/pdfs/schwortz2p.pdf",
-    "296. [Wikipedia] 'Shroud of Turin Research Project.' https://en.wikipedia.org/wiki/Shroud_of_Turin_Research_Project",
-    "297. [Academic] Rogers and Arnoldi, Melanoidins vol. 4. 'The Shroud of Turin: An Amino-Carbonyl Reaction May Explain the Image Formation.' https://www.shroud.com/pdfs/rogers7.pdf",
-    "298. [Academic] The Medieval Shroud. 'STURP Revisited.' https://medievalshroud.com/sturp-revisited/",
-    "299. [Academic] Damon PE et al. Radiocarbon dating of the Shroud of Turin. Nature, 1989. Reproduced at shroud.com. https://www.shroud.com/nature.htm",
-    "300. [Academic] Nature. 'Damon. Radiocarbon Dating of the Shroud of Turin (1989).' https://www.nature.com/articles/337611a0",
-    "301. [Wikipedia] 'History of the Shroud of Turin.' https://en.wikipedia.org/wiki/History_of_the_Shroud_of_Turin",
-    "302. [Wikipedia] 'Radiocarbon dating of the Shroud of Turin.' https://en.wikipedia.org/wiki/Radiocarbon_dating_of_the_Shroud_of_Turin",
-    "303. [Academic] De Caro, L. et al. (2022). 'X-ray dating of a sample of the Turin Shroud'. Heritage, 5(2), 860-870. https://www.mdpi.com/2571-9408/5/2/860",
-    "304. [News] National Catholic Register. 'New Scientific Technique Dates Shroud of Turin to Around the Time of Christ's Death and Resurrection' (interview with Liberato De Caro, 2022). https://www.ncregister.com/interview/new-scientific-technique-dates-shroud-of-turin-to-around-the-time-of-christ-s-death-and-resurrection",
-    "305. [Academic] Journal of Archaeological Science, Reports. 'An Instructive Inter-Laboratory Comparison: The 1988 Radiocarbon Dating of the Shroud of Turin.' https://www.sciencedirect.com/science/article/pii/S2352409X19301865",
-    "306. [Academic] Entropy. 'Di Lazzaro, P. et al. Statistical and Proactive Analysis of an Inter-Laboratory Comparison: The Radiocarbon Dating of the Shroud of Turin (2020).' https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7597180/",
-    "307. [Academic] Advances in Social Sciences Research Journal. 'Revisiting the Analysis of 1988 Radiocarbon Dating of the Shroud of Turin.' https://journals.scholarpublishing.org/index.php/ASSRJ/article/view/3418",
-    "308. [Academic] ResearchGate. 'Casabianca. Radiocarbon Dating of the Turin Shroud: New Evidence from Raw Data.' https://www.researchgate.net/publication/331956466_Radiocarbon_Dating_of_the_Turin_Shroud_New_Evidence_from_Raw_Data",
-    "309. [Academic] Radiocarbon 52(4). 'Freer-Waters, R. and Jull, A. J. T. Investigating a Dated Piece of the Shroud of Turin (2010).' https://www.cambridge.org/core/journals/radiocarbon/article/investigating-a-dated-piece-of-the-shroud-of-turin/8CC26C322198300E051C49A0BA5B96D9",
-    "310. [Reference] Center for Inquiry. 'Pollens on the 'Shroud': A Study in Deception.' https://centerforinquiry.s3.amazonaws.com/wp-content/uploads/sites/29/1994/07/22165128/p45.pdf",
-    "311. [Academic] Shroud.com. 'Pollen Grains on the Shroud of Turin.' https://www.shroud.com/pdfs/ssi10part4.pdf",
-    "312. [Wikipedia] 'Max Frei.' https://en.wikipedia.org/wiki/Max_Frei"
+    "135. [Reference] Wikipedia. 'Durupinar site.' Including the 1996 Collins and Fasold paper. https://en.wikipedia.org/wiki/Durup%C4%B1nar_site",
+    "136. [News] Jerusalem Post. 'Noah's Ark researchers find possible charred wood fragments bearing tool marks at Durupinar site' (2026). https://www.jpost.com/archaeology/article-915262",
+    "137. [News] Above the Norm News. 'Drilling Begins at the 157-Metre Noah's Ark Formation' (updated 11 December 2026). https://www.abovethenormnews.com/2026/09/22/durupinar-noahs-ark-formation-drilling/",
+    "138. [Research Team] Noah's Ark Scans. 'Full Lab Report: Species of Charred Wood' (2026). https://noahsarkscans.substack.com/p/full-lab-report-species-of-charred",
+    "139. [Lexicon] Bible Hub. Genesis 6:14 interlinear. https://biblehub.com/interlinear/genesis/6-14.htm",
+    "140. [Research Team] Noah's Ark Scans. 'It's a Match! Carbon Dating Confirms Wood from the Durupınar Noah's Ark Site is from the Flood Era' (2026). https://noahsarkscans.substack.com/p/its-a-match-carbon-dating-confirms",
+    "141. [Press Release] GlobeNewswire. 'Carbon Dating Confirms Wood from the Durupınar Noah's Ark Site is from the Flood Era' (24 November 2026). https://www.globenewswire.com/news-release/2026/11/24/3409234/0/en/world-shaking-match-carbon-dating-confirms-wood-from-the-durup%C4%B1nar-noah-s-ark-site-is-from-the-flood-era.html",
+    "142. [Reference] Wikipedia. 'Ussher chronology.' https://en.wikipedia.org/wiki/Ussher_chronology",
+    "143. [News] Arkeonews. 'Wood Samples from Noah's Ark Research Site Dated to 4,300 Years Ago' (2026). https://arkeonews.net/wood-samples-from-noahs-ark-research-site-dated-to-4300-years-ago/",
+    "144. [Research Team] Noah's Ark Scans. Noah's Ark evidence. https://noahsarkscans.com/noahs-ark-evidence",
+    "145. [Research Team] Noah's Ark Scans. Research and reports. https://noahsarkscans.com/research",
+    "146. [Research Team] Noah's Ark Scans. Project news. https://noahsarkscans.com/news",
+    "147. [Research Team] Noah's Ark Scans. Frequently asked questions. https://noahsarkscans.com/faq",
+    "148. [Wikipedia] 'The Exodus.' https://en.wikipedia.org/wiki/The_Exodus",
+    "149. [Wikipedia] 'Avaris.' https://en.wikipedia.org/wiki/Avaris",
+    "150. [Encyclopedia] World History Encyclopedia. 'Avaris.' https://www.worldhistory.org/Avaris/",
+    "151. [Encyclopedia] World History Encyclopedia. 'Pi-Ramesses.' https://www.worldhistory.org/Pi-Ramesses/",
+    "152. [Wikipedia] 'Pi-Ramesses.' https://en.wikipedia.org/wiki/Pi-Ramesses",
+    "153. [Wikipedia] 'Shasu.' https://en.wikipedia.org/wiki/Shasu",
+    "154. [Wikipedia] 'Moses.' https://en.wikipedia.org/wiki/Moses",
+    "155. [Commentary] Commentaries on Exodus 2:10. Bible Hub. https://biblehub.com/commentaries/exodus/2-10.htm",
+    "156. [Archaeology] Biblical Archaeology Society. 'Exodus: Fact or Fiction?' https://www.biblicalarchaeology.org/daily/biblical-topics/exodus/exodus-fact-or-fiction/",
+    "157. [Wikipedia] 'Book of Numbers.' https://en.wikipedia.org/wiki/Book_of_Numbers",
+    "158. [Academic] Zvi. On the Reading 'bytdwd' in the Aramaic Stele From Tel Dan. Journal for the Study of the Old Testament, 1994. https://doi.org/10.1177/030908929401906403",
+    "159. [Archaeology] Biblical Archaeology Society Library. 'Biran and Naveh, David Found at Dan.' https://library.biblicalarchaeology.org/article/david-found-at-dan/",
+    "160. [Archaeology] Biblical Archaeology Society. 'The Tel Dan Inscription: The First Historical Evidence of King David.' https://www.biblicalarchaeology.org/daily/biblical-artifacts/the-tel-dan-inscription-the-first-historical-evidence-of-the-king-david-bible-story/",
+    "161. [Wikipedia] 'Tel Dan stele.' https://en.wikipedia.org/wiki/Tel_Dan_stele",
+    "162. [Encyclopedia] 'Moabite Stone [Mesha Stele].' World History Encyclopedia. https://www.worldhistory.org/Moabite_Stone_%5BMesha_Stele%5D/",
+    "163. [Encyclopedia] Encyclopaedia Britannica. 'Mesha Stele.' https://www.britannica.com/topic/Mesha-Stele",
+    "164. [Wikipedia] 'Mesha Stele.' https://en.wikipedia.org/wiki/Mesha_Stele",
+    "165. [Academic] Tel Aviv. 'Finkelstein, Na'aman and Romer, Restoring Line 31 in the Mesha Stele.' https://www.tandfonline.com/doi/full/10.1080/03344355.2019.1586378",
+    "166. [Archaeology] Biblical Archaeology Society. 'Scholars Identify Biblical King Balak on the Mesha Stele.' https://www.biblicalarchaeology.org/daily/biblical-artifacts/inscriptions/biblical-king-balak-mesha-stele/",
+    "167. [Archaeology] Biblical Archaeology Society. 'The Mesha Stele and King David of the Bible.' https://www.biblicalarchaeology.org/daily/biblical-artifacts/inscriptions/the-mesha-stele-and-king-david-of-the-bible/",
+    "168. [Archaeology] Associates for Biblical Research. 'The Evidence for King David and an Update on the Tel Dan Stela.' https://biblearchaeology.org/research/chronological-categories/united-monarchy/5246-the-evidence-for-king-david-and-an-update-on-the-tel-dan-stela",
+    "169. [Wikipedia] 'House of David.' https://en.wikipedia.org/wiki/House_of_David",
+    "170. [Academic] Bible Odyssey, Society of Biblical Literature. 'David.' https://www.bibleodyssey.org/people/david/",
+    "171. [Archaeology] The British Museum. 'The Black Obelisk of Shalmaneser III, BM 1848,1104.1.' https://www.britishmuseum.org/collection/object/W_1848-1104-1",
+    "172. [Wikipedia] 'Black Obelisk of Shalmaneser III.' https://en.wikipedia.org/wiki/Black_Obelisk_of_Shalmaneser_III",
+    "173. [Archaeology] Oracc, University of Pennsylvania. 'The Black Obelisk of Shalmaneser III.' https://oracc.museum.upenn.edu/nimrud/livesofobjects/blackobelisk/",
+    "174. [Academic] Tyndale House, Cambridge. 'The Black Obelisk.' https://tyndalehouse.com/2020/11/20/the-black-obelisk/",
+    "175. [Encyclopedia] World History Encyclopedia. 'The Black Obelisk of Shalmaneser III at the British Museum.' https://etc.worldhistory.org/photos/black-obelisk-of-shalmaneser-iii-british-museum/",
+    "176. [Encyclopedia] World History Encyclopedia. 'Pontius Pilate.' https://www.worldhistory.org/Pontius_Pilate/",
+    "177. [Wikipedia] 'Pilate Stone.' https://en.wikipedia.org/wiki/Pilate_stone",
+    "178. [Archaeology] Madain Project. 'Pilate Inscription Stone.' https://madainproject.com/pilate_stone",
+    "179. [Encyclopedia] Encyclopedia Britannica. 'Pontius Pilate.' https://www.britannica.com/biography/Pontius-Pilate",
+    "180. [Reference] Livius. 'Pontius Pilate.' https://www.livius.org/articles/person/pontius-pilate/",
+    "181. [Academic] Ministry Magazine. 'Pontius Pilate and the Caesarea Inscription.' https://www.ministrymagazine.org/archive/1975/04/pontius-pilate-and-the-caesarea-inscription",
+    "182. [Archaeology] Bible Archaeology Report. 'Pontius Pilate: An Archaeological Biography.' https://biblearchaeologyreport.com/2019/10/11/pontius-pilate-an-archaeological-biography/",
+    "183. [Wikipedia] 'Pontius Pilate.' https://en.wikipedia.org/wiki/Pontius_Pilate",
+    "184. [Academic] CDLI (Oxford). 'The Taylor Prism.' https://cdli.ox.ac.uk/wiki/doku.php?id=taylor_prism",
+    "185. [Wikipedia] 'Sennacherib's Annals.' https://en.wikipedia.org/wiki/Sennacherib%27s_Annals",
+    "186. [Archaeology] The British Museum. 'The Taylor Prism.' https://www.britishmuseum.org/collection/object/W_1855-1003-1",
+    "187. [Archaeology] Bible Archaeology Report. 'Three Assyrian Inscriptions About Hebrew Kings.' https://biblearchaeologyreport.com/2019/03/15/three-assyrian-inscriptions-about-hebrew-kings/",
+    "188. [Encyclopedia] World History Encyclopedia. 'Sennacherib.' https://www.worldhistory.org/Sennacherib/",
+    "189. [Wikipedia] 'Hezekiah.' https://en.wikipedia.org/wiki/Hezekiah",
+    "190. [News] Smithsonian Magazine. 'Is This the Seal of the Prophet Isaiah?' https://www.smithsonianmag.com/smart-news/seal-prophet-isaiah-180968255/",
+    "191. [Wikipedia] 'King Hezekiah Bulla.' https://en.wikipedia.org/wiki/King_Hezekiah_bulla",
+    "192. [Archaeology] Biblical Archaeology Society. 'Royal Seal of Hezekiah Comes to Light.' https://www.biblicalarchaeology.org/daily/news/king-hezekiah-in-the-bible-royal-seal-of-hezekiah-comes-to-light/",
+    "193. [Commentary] Bible Hub. 'Commentaries on 2 Kings 25:29.' https://biblehub.com/commentaries/2_kings/25-29.htm",
+    "194. [Wikipedia] 'Jehoiachin's Rations Tablets.' https://en.wikipedia.org/wiki/Jehoiachin%27s_Rations_Tablets",
+    "195. [Wikipedia] 'Jehoiachin.' https://en.wikipedia.org/wiki/Jehoiachin",
+    "196. [Archaeology] Bible Archaeology Report. 'King Jehoiachin: An Archaeological Biography.' https://biblearchaeologyreport.com/2020/11/13/king-jehoiachin-an-archaeological-biography/",
+    "197. [Archaeology] Biblical Archaeology Society. 'Burial Cave of the Caiaphas Family.' https://library.biblicalarchaeology.org/article/burial-cave-of-the-caiaphas-family/",
+    "198. [Wikipedia] 'Caiaphas Ossuary.' https://en.wikipedia.org/wiki/Caiaphas_ossuary",
+    "199. [Archaeology] Biblical Archaeology Society Library. 'The Tomb of Caiaphas.' https://library.biblicalarchaeology.org/sidebar/the-tomb-of-caiaphas/",
+    "200. [Academic] Center for Online Judaic Studies. 'Ossuary of the High Priest Caiaphas, 18-36 CE.' https://cojs.org/ossuary_of_the_high_priest_caiaphas-_18-36_ce/",
+    "201. [Wikipedia] 'Caiaphas.' https://en.wikipedia.org/wiki/Caiaphas",
+    "202. [Wikipedia] 'Historicity of Jesus.' https://en.wikipedia.org/wiki/Historicity_of_Jesus",
+    "203. [Encyclopedia] Encyclopaedia Britannica. 'Jesus.' https://www.britannica.com/biography/Jesus",
+    "204. [Wikipedia] 'Jesus.' https://en.wikipedia.org/wiki/Jesus",
+    "205. [Encyclopedia] Encyclopedia Britannica. 'Tacitus.' https://www.britannica.com/biography/Tacitus-Roman-historian",
+    "206. [Primary Source] Tacitus, Annals, book 15, trans. A. J. Church and W. J. Brodribb. Internet Classics Archive, MIT. https://classics.mit.edu/Tacitus/annals.11.xv.html",
+    "207. [Primary Source] Livius. 'Tacitus on the Christians.' https://www.livius.org/sources/content/tacitus/tacitus-on-the-christians/",
+    "208. [Academic] LacusCurtius, University of Chicago. 'Tacitus, Annals Book 15.' https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Tacitus/Annals/15B*.html",
+    "209. [Reference] History for Atheists. 'The Tacitus Reference to Jesus.' https://historyforatheists.com/2017/09/jesus-mythicism-1-the-tacitus-reference-to-jesus/",
+    "210. [Wikipedia] 'Tacitus on Christ.' https://en.wikipedia.org/wiki/Tacitus_on_Christ",
+    "211. [Academic] Rutledge. Suetonius. The Encyclopedia of Ancient History, 2012. https://doi.org/10.1002/9781444338386.wbeah08155",
+    "212. [Academic] LacusCurtius, University of Chicago. 'Suetonius, Life of Claudius.' https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/Claudius*.html",
+    "213. [Wikipedia] 'Suetonius on Christians.' https://en.wikipedia.org/wiki/Suetonius_on_Christians",
+    "214. [Primary Source] Pliny the Younger, Letters 10.96-97. Internet History Sourcebooks, Fordham University. https://sourcebooks.fordham.edu/source/pliny1.asp",
+    "215. [Primary Source] Early Christian Writings. 'Pliny.' https://www.earlychristianwritings.com/text/pliny.html",
+    "216. [Encyclopedia] World History Encyclopedia. 'Pliny the Younger.' https://www.worldhistory.org/Pliny_the_Younger/",
+    "217. [Wikipedia] 'Pliny the Younger on Christians.' https://en.wikipedia.org/wiki/Pliny_the_Younger_on_Christians",
+    "218. [Wikipedia] 'Pliny the Younger.' https://en.wikipedia.org/wiki/Pliny_the_Younger",
+    "219. [Academic] Alice Whealey. The Testimonium Flavianum in Syriac and Arabic. New Testament Studies, 2008. https://doi.org/10.1017/s0028688508000301",
+    "220. [Primary Source] Early Christian Writings. 'Testimonium.' https://www.earlychristianwritings.com/testimonium.html",
+    "221. [Wikipedia] 'Josephus on Jesus.' https://en.wikipedia.org/wiki/Josephus_on_Jesus",
+    "222. [Primary Source] Sefaria. 'Sanhedrin.43a.' https://www.sefaria.org/Sanhedrin.43a",
+    "223. [Academic] Instone-Brewer. Jesus of Nazareth’s Trial in the Uncensored Talmud. Tyndale Bulletin, 2011. https://doi.org/10.53751/001c.29322",
+    "224. [Encyclopedia] Jewish Encyclopedia. 'Jesus of Nazareth.' https://www.jewishencyclopedia.com/articles/8616-jesus-of-nazareth",
+    "225. [Wikipedia] 'Jesus in the Talmud.' https://en.wikipedia.org/wiki/Jesus_in_the_Talmud",
+    "226. [Wikipedia] 'Mara bar Serapion on Jesus.' https://en.wikipedia.org/wiki/Mara_bar_Serapion_on_Jesus",
+    "227. [Academic] Fomicheva. The letter of Mara bar Serapion: the “puzzle” from the Late Antiquity. St. Tikhons' University Review. Series III. Philology, 2025. https://doi.org/10.15382/sturiii202585.109-127",
+    "228. [Academic] Gorgias Encyclopedic Dictionary of the Syriac Heritage. 'Mara bar Serapion, Letter of.' https://gedsh.bethmardutho.org/Mara-bar-Serapion-Letter-of",
+    "229. [Wikipedia] 'Lucian on Christianity.' https://en.wikipedia.org/wiki/Lucian#On_Christianity",
+    "230. [Primary Source] The Tertullian Project. 'Lucian of Samosata, The Death of Peregrine.' https://www.tertullian.org/rpearse/lucian/peregrinus.htm",
+    "231. [Wikipedia] 'Sources for the Historicity of Jesus.' https://en.wikipedia.org/wiki/Sources_for_the_historicity_of_Jesus",
+    "232. [Primary Source] Origen, Against Celsus. New Advent. https://www.newadvent.org/fathers/0416.htm",
+    "233. [Primary Source] 'Celsus, Origen and Hoffmann.' Tertullian Project. https://www.tertullian.org/rpearse/celsus/celsus.htm",
+    "234. [Primary Source] New Advent, Church Fathers. 'Origen, Contra Celsum, Book I.' https://www.newadvent.org/fathers/04161.htm",
+    "235. [Wikipedia] 'Celsus.' https://en.wikipedia.org/wiki/Celsus",
+    "236. [Wikipedia] 'The True Word.' https://en.wikipedia.org/wiki/The_True_Word",
+    "237. [Wikipedia] 'Second Temple Judaism.' https://en.wikipedia.org/wiki/Second_Temple_Judaism",
+    "238. [Wikipedia] 'Ancient Synagogues in Palestine.' https://en.wikipedia.org/wiki/Ancient_synagogues_in_Palestine",
+    "239. [Archaeology] Biblical Archaeology Society. 'Archaeologists Discover New First-Century Synagogue in Magdala.' https://www.biblicalarchaeology.org/daily/new-first-century-synagogue/",
+    "240. [Encyclopedia] World History Encyclopedia. 'The Archaeological Excavations at Magdala.' https://www.worldhistory.org/article/1219/the-archaeological-excavations-at-magdala/",
+    "241. [Archaeology] Magdala Archaeological Park. 'The Archaeology of Magdala.' https://www.magdala.org/archaeology",
+    "242. [Wikipedia] 'Synagogue.' https://en.wikipedia.org/wiki/Synagogue",
+    "243. [Encyclopedia] Jewish Virtual Library. 'Burial Sites and Tombs in Jerusalem of the Second Temple Period.' https://www.jewishvirtuallibrary.org/burial-sites-and-tombs-in-jerusalem-of-the-second-temple-period",
+    "244. [Academic] Jerusalem Perspective. 'Jewish Burial Customs in the First Century.' https://www.jerusalemperspective.com/19613/",
+    "245. [Academic] Journal of Biblical Literature. 'Magness, J. Ossuaries and the Burials of Jesus and James.' https://jamestabor.com/wp-content/uploads/2018/03/BurialJamesJesusMagnessSBL.pdf",
+    "246. [Wikipedia] 'Roman Administration of Judaea (AD 6–135).' https://en.wikipedia.org/wiki/Roman_administration_of_Judaea_(AD_6%E2%80%93135)",
+    "247. [Academic] BYU Studies. 'The Roman Province of Judea: A Historical Overview.' https://byustudies.byu.edu/article/the-roman-province-of-judea-a-historical-overview",
+    "248. [Academic] Journal for the Study of the New Testament. 'Curran, J. Pilate, Barabbas, and the Privilegium Paschale.' https://journals.sagepub.com/doi/10.1177/0142064X241307204",
+    "249. [Academic] K. C. Hanson. 'The Galilean Fishing Economy and the Jesus Tradition.' https://www.kchanson.com/ARTICLES/fishing.html",
+    "250. [Wikipedia] 'Sea of Galilee Boat.' https://en.wikipedia.org/wiki/Sea_of_Galilee_Boat",
+    "251. [Academic] Atiqot 19. 'Wachsmann, S. The Excavations of an Ancient Boat from the Sea of Galilee.' https://www.academia.edu/5058314/The_Excavations_of_an_Ancient_Boat_from_the_Sea_of_Galilee_Lake_Kinneret_Atiqot_19",
+    "252. [Academic] Dark. Early roman-period Nazareth and the sisters of Nazareth convent. The Antiquaries Journal, 2012. https://doi.org/10.1017/s0003581512001308",
+    "253. [Archaeology] Associates for Biblical Research. 'First Century House Unearthed in Nazareth.' https://biblearchaeology.org/current-events-list/3447-first-century-house-unearthed-in-nazareth",
+    "254. [Archaeology] BiblePlaces. 'First Century House Excavated in.' https://www.bibleplaces.com/blog/2009/12/first-century-house-excavated-in/",
+    "255. [Wikipedia] 'Nazareth#History.' https://en.wikipedia.org/wiki/Nazareth#History",
+    "256. [Academic] Bible and Interpretation, University of Arizona. 'The Archaeology of Nazareth in the Early First Century.' https://bibleinterp.arizona.edu/articles/archaeology-nazareth-early-first-century",
+    "257. [News] Jewish Telegraphic Agency. 'Digging Up History in Nazareth.' https://www.jta.org/2009/12/22/ny/digging-up-history",
+    "258. [Archaeology] BiblePlaces. 'Nazareth.' https://www.bibleplaces.com/nazareth/",
+    "259. [Archaeology] Bible Archaeology Report. 'Did First-Century Nazareth Exist?' https://biblearchaeologyreport.com/2018/08/09/did-first-century-nazareth-exist/",
+    "260. [Academic] Bart Ehrman. 'Nazareth in the Time of Jesus: The Archaeological Record.' https://ehrmanblog.org/nazareth-in-the-time-of-jesus-the-archaeological-record/",
+    "261. [Encyclopedia] Encyclopaedia Britannica. 'Nazareth.' https://www.britannica.com/place/Nazareth",
+    "262. [Academic] Shimon Gibson. Archival notes on Robinson's Arch and the Temple Mount/Haram al-Sharif in Jerusalem. Palestine Exploration Quarterly, 2020. https://doi.org/10.1080/00310328.2020.1805907",
+    "263. [Academic] 'The Herodian Temple (Chapter 2) - The Cambridge History of Judaism.' Cambridge University Press. https://www.cambridge.org/core/books/abs/cambridge-history-of-judaism/herodian-temple/B9397E1BC3AB3CD01FB4B78B666B5EC0",
+    "264. [Archaeology] Biblical Archaeology Society. 'The Temple Mount in the Herodian Period.' https://www.biblicalarchaeology.org/daily/biblical-sites-places/jerusalem/the-temple-mount-in-the-herodian-period/",
+    "265. [Wikipedia] 'Robinson's Arch.' https://en.wikipedia.org/wiki/Robinson%27s_Arch",
+    "266. [Wikipedia] 'Herod's Temple.' https://en.wikipedia.org/wiki/Herod%27s_Temple",
+    "267. [Wikipedia] 'Temple Warning Inscription.' https://en.wikipedia.org/wiki/Temple_Warning_inscription",
+    "268. [Archaeology] Armstrong Institute of Biblical Archaeology. 'The Temple Warning Inscriptions.' https://armstronginstitute.org/360-the-temple-warning-inscriptions-closest-thing-to-the-temple-we-have",
+    "269. [News] The Times of Israel. 'Ancient Temple Mount Warning Stone Is Closest Thing We Have to the Temple.' https://www.timesofisrael.com/ancient-temple-mount-warning-stone-is-closest-thing-we-have-to-the-temple/",
+    "270. [Wikipedia] 'Temple Mount.' https://en.wikipedia.org/wiki/Temple_Mount",
+    "271. [Encyclopedia] Jewish Virtual Library. 'The Temple Mount.' https://www.jewishvirtuallibrary.org/the-temple-mount",
+    "272. [Wikipedia] 'Rylands Library Papyrus P52.' https://en.wikipedia.org/wiki/Rylands_Library_Papyrus_P52",
+    "273. [Wikipedia] 'List of New Testament Papyri.' https://en.wikipedia.org/wiki/List_of_New_Testament_papyri",
+    "274. [Academic] Palaeography, Precision and Publicity: Further Thoughts on P.Ryl.III.457 (P52). New Testament Studies. Cambridge University Press. https://resolve.cambridge.org/core/journals/new-testament-studies/article/abs/palaeography-precision-and-publicity-further-thoughts-on-pryliii457-p52/1D4E56BF0E9D4DDDA313D0C2754E2F28",
+    "275. [Academic] Larry Hurtado. 'The Date of P66: Nongbri's New Argument.' https://larryhurtado.wordpress.com/2014/06/03/the-date-of-p66-p-bodmer-ii-nongbris-new-argument/",
+    "276. [Wikipedia] 'Papyrus 66.' https://en.wikipedia.org/wiki/Papyrus_66",
+    "277. [Wikipedia] 'Papyrus 75.' https://en.wikipedia.org/wiki/Papyrus_75",
+    "278. [Wikipedia] 'Biblical Manuscript.' https://en.wikipedia.org/wiki/Biblical_manuscript",
+    "279. [Academic] INTF, University of Munster. 'Kurzgefasste Liste of Greek New Testament Manuscripts.' https://ntvmr.uni-muenster.de/liste",
+    "280. [Wikipedia] 'Institute for New Testament Textual Research.' https://en.wikipedia.org/wiki/Institute_for_New_Testament_Textual_Research",
+    "281. [Academic] Bart Ehrman. 'The Greek Manuscripts of the New Testament.' https://ehrmanblog.org/the-greek-manuscripts-of-the-new-testament/",
+    "282. [Archaeology] Dead Sea Scrolls Foundation. 'Introduction.' https://www.deadseascrolls.org.il/learn-about-the-scrolls/introduction",
+    "283. [Academic] VanderKam. Dead Sea Scrolls. Oxford Research Encyclopedia of Religion, 2025. https://doi.org/10.1093/acrefore/9780199340378.013.1059",
+    "284. [Encyclopedia] Encyclopaedia Britannica. 'Dead Sea Scrolls.' https://www.britannica.com/topic/Dead-Sea-Scrolls",
+    "285. [Wikipedia] 'Dead Sea Scrolls.' https://en.wikipedia.org/wiki/Dead_Sea_Scrolls",
+    "286. [Apologetics] Cold Case Christianity. 'Reliability of the Old Testament.' https://coldcasechristianity.com/writings/establishing-the-reliability-of-the-old-testament-a-timely-test-of-transmission/",
+    "287. [Academic] Text and Canon Institute. 'How Much Can the Most Famous Dead Sea Scroll Prove?.' https://textandcanon.org/how-much-can-the-most-famous-dead-sea-scroll-prove/",
+    "288. [Wikipedia] 'Masoretic Text.' https://en.wikipedia.org/wiki/Masoretic_Text",
+    "289. [Wikipedia] 'Ketef Hinnom Scrolls.' https://en.wikipedia.org/wiki/Ketef_Hinnom_scrolls",
+    "290. [Archaeology] Associates for Biblical Research. 'The Blessing of the Silver Scrolls.' https://biblearchaeology.org/research-articles/the-blessing-of-the-silver-scrolls/",
+    "291. [Academic] Center for Online Judaic Studies. 'Silver Scroll Amulets from Ketef Hinnom, c. 600 BCE.' https://cojs.org/silver_scroll_amulets_from_ketef_hinnom-_c-_600_bce/",
+    "292. [Wikipedia] 'Isaiah Scroll.' https://en.wikipedia.org/wiki/Isaiah_Scroll",
+    "293. [Archaeology] The Israel Museum, Jerusalem. 'The Digital Dead Sea Scrolls: The Great Isaiah Scroll.' http://dss.collections.imj.org.il/isaiah",
+    "294. [Lexicon] Ancient Hebrew Research Center. 'The Great Isaiah Scroll and the Masoretic Text.' https://www.ancient-hebrew.org/dss/great-isaiah-scroll-and-the-masoretic-text.htm",
+    "295. [Apologetics] Logos. 'Dead Sea Scrolls and the Canon.' https://www.logos.com/grow/dead-sea-scrolls-answer-canon-question",
+    "296. [Encyclopedia] 'BIBLE CANON.' Jewish Encyclopedia (1906). https://jewishencyclopedia.com/view.jsp?artid=1025&letter=B&search=Bible%20canon",
+    "297. [Encyclopedia] Encyclopaedia Britannica. 'Biblical Literature.' https://www.britannica.com/topic/biblical-literature",
+    "298. [Wikipedia] 'Development of the Hebrew Bible canon.' https://en.wikipedia.org/wiki/Development_of_the_Hebrew_Bible_canon",
+    "299. [Academic] Cambridge Digital Library. 'Hebrew Manuscripts: Nash Papyrus.' https://cudl.lib.cam.ac.uk/view/MS-OR-00233/1",
+    "300. [Wikipedia] 'Nash Papyrus.' https://en.wikipedia.org/wiki/Nash_Papyrus",
+    "301. [Reference] History of Information. 'The Nash Fragment of the Ten Commandments.' https://www.historyofinformation.com/detail.php?id=2412",
+    "302. [Wikipedia] 'Aleppo Codex.' https://en.wikipedia.org/wiki/Aleppo_Codex",
+    "303. [Reference] The Aleppo Codex. 'The Aleppo Codex Online.' https://www.aleppocodex.org/",
+    "304. [Encyclopedia] Encyclopaedia Britannica. 'Aleppo Codex.' https://www.britannica.com/topic/Aleppo-Codex",
+    "305. [Academic] Shroud.com. 'Dating The Shroud Of Turin: Weighing All The Evidence.' https://www.shroud.com/pdfs/stlschneiderpaper.pdf",
+    "306. [Wikipedia] 'Shroud of Turin.' https://en.wikipedia.org/wiki/Shroud_of_Turin",
+    "307. [Encyclopedia] Encyclopaedia Britannica. 'Shroud of Turin.' https://www.britannica.com/topic/Shroud-of-Turin",
+    "308. [Academic] Schwortz, B. 'The Shroud of Turin Research Project 1978 Scientific Examination.' https://www.shroud.com/pdfs/schwortz2p.pdf",
+    "309. [Wikipedia] 'Shroud of Turin Research Project.' https://en.wikipedia.org/wiki/Shroud_of_Turin_Research_Project",
+    "310. [Academic] Rogers and Arnoldi, Melanoidins vol. 4. 'The Shroud of Turin: An Amino-Carbonyl Reaction May Explain the Image Formation.' https://www.shroud.com/pdfs/rogers7.pdf",
+    "311. [Academic] The Medieval Shroud. 'STURP Revisited.' https://medievalshroud.com/sturp-revisited/",
+    "312. [Academic] Damon PE et al. Radiocarbon dating of the Shroud of Turin. Nature, 1989. Reproduced at shroud.com. https://www.shroud.com/nature.htm",
+    "313. [Academic] Nature. 'Damon. Radiocarbon Dating of the Shroud of Turin (1989).' https://www.nature.com/articles/337611a0",
+    "314. [Wikipedia] 'History of the Shroud of Turin.' https://en.wikipedia.org/wiki/History_of_the_Shroud_of_Turin",
+    "315. [Wikipedia] 'Radiocarbon dating of the Shroud of Turin.' https://en.wikipedia.org/wiki/Radiocarbon_dating_of_the_Shroud_of_Turin",
+    "316. [Academic] De Caro, L. et al. (2022). 'X-ray dating of a sample of the Turin Shroud'. Heritage, 5(2), 860-870. https://www.mdpi.com/2571-9408/5/2/860",
+    "317. [News] National Catholic Register. 'New Scientific Technique Dates Shroud of Turin to Around the Time of Christ's Death and Resurrection' (interview with Liberato De Caro, 2022). https://www.ncregister.com/interview/new-scientific-technique-dates-shroud-of-turin-to-around-the-time-of-christ-s-death-and-resurrection",
+    "318. [Academic] Journal of Archaeological Science, Reports. 'An Instructive Inter-Laboratory Comparison: The 1988 Radiocarbon Dating of the Shroud of Turin.' https://www.sciencedirect.com/science/article/pii/S2352409X19301865",
+    "319. [Academic] Entropy. 'Di Lazzaro, P. et al. Statistical and Proactive Analysis of an Inter-Laboratory Comparison: The Radiocarbon Dating of the Shroud of Turin (2020).' https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7597180/",
+    "320. [Academic] Advances in Social Sciences Research Journal. 'Revisiting the Analysis of 1988 Radiocarbon Dating of the Shroud of Turin.' https://journals.scholarpublishing.org/index.php/ASSRJ/article/view/3418",
+    "321. [Academic] ResearchGate. 'Casabianca. Radiocarbon Dating of the Turin Shroud: New Evidence from Raw Data.' https://www.researchgate.net/publication/331956466_Radiocarbon_Dating_of_the_Turin_Shroud_New_Evidence_from_Raw_Data",
+    "322. [Academic] Radiocarbon 52(4). 'Freer-Waters, R. and Jull, A. J. T. Investigating a Dated Piece of the Shroud of Turin (2010).' https://www.cambridge.org/core/journals/radiocarbon/article/investigating-a-dated-piece-of-the-shroud-of-turin/8CC26C322198300E051C49A0BA5B96D9",
+    "323. [Reference] Center for Inquiry. 'Pollens on the 'Shroud': A Study in Deception.' https://centerforinquiry.s3.amazonaws.com/wp-content/uploads/sites/29/1994/07/22165128/p45.pdf",
+    "324. [Academic] Shroud.com. 'Pollen Grains on the Shroud of Turin.' https://www.shroud.com/pdfs/ssi10part4.pdf",
+    "325. [Wikipedia] 'Max Frei.' https://en.wikipedia.org/wiki/Max_Frei"
   ],
   lastUpdated: "30-10-2026",
 }

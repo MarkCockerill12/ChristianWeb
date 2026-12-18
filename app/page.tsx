@@ -9,6 +9,15 @@ import { StartHere } from "@/components/start-here"
 
 const whatsNewItems: UpdateItem[] = [
   {
+    id: 14,
+    title: "Noah's Ark: The Durupınar Discoveries",
+    description:
+      "A new section in Archaeological Evidence sets out the 2026 findings at Durupınar in Turkey: charred fir wood from about nine metres down, radiocarbon ranges that include Ussher's date for the Flood, the formation's length and the radar, drilling and soil results, the history of the site and the objections, with links to the research team's website and reports.",
+    date: "18/12/2026",
+    category: "New Section",
+    link: "/categories/archaeological#section-noahs-ark-durupinar",
+  },
+  {
     id: 13,
     title: "Over Twenty More Religions, and the Branches of Every Major Faith",
     description:
