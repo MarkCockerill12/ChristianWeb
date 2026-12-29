@@ -414,7 +414,8 @@ Non-Christian writers of the ancient world attest Jesus's existence[^202][^203][
 
 - **P52 (John Rylands Papyrus)**: Fragment of [John 18](https://biblegateway.com/passage/?search=John+18&version=NIV), assigned on handwriting to the first half of the second century, with later palaeographic work widening the range to roughly 125-175 AD[^272][^273][^274]
   - **P66, P75**: Substantial early copies of John, and of Luke and John, from around 200 AD[^275][^276][^277][^278]
-  - Over 5,800 Greek manuscripts provide textual reliability[^279][^280][^281]
+  - **P98**: A papyrus in Cairo previously known to preserve Revelation 1:13 to 2:1[^279]. A further fragment, presented in November 2026 by Lincoln Blumell of Brigham Young University, is reported to carry [Revelation 2:2-3](https://biblegateway.com/passage/?search=Revelation+2%3A2-3&version=NIV), from Jesus' message to the church in Ephesus, on the reused back of a Roman legal document[^280]. Blumell dates the copy to the mid to late second century, which would make it the earliest known manuscript of Revelation; the study has not yet been peer-reviewed[^281].
+  - Over 5,800 Greek manuscripts provide textual reliability[^282][^283][^284]
 
 <?viz img/p52?>
 
@@ -423,12 +424,12 @@ Non-Christian writers of the ancient world attest Jesus's existence[^202][^203][
 
 **Old Testament Manuscripts**
 
-- **Dead Sea Scrolls**: Push the manuscript evidence for the Hebrew Bible back by roughly a thousand years[^282][^283][^284][^285]. The scrolls agree with the medieval Masoretic Text closely, with differences that are overwhelmingly spelling and word order, though the biblical manuscripts among them represent several text traditions rather than one, about 60 percent of them proto-Masoretic[^286][^287][^288].
-  - **Ketef Hinnom Silver Scrolls**: Two rolled silver amulets discovered in Jerusalem in 1979, paleographically dated to c. 600 BC[^289][^290][^291]. They contain a variation of the Priestly Blessing (Numbers 6:24-26) and represent the **oldest surviving fragments of a biblical text ever found**, predating the Dead Sea Scrolls by several centuries.
-  - **Isaiah Scroll**: A complete scroll of Isaiah a thousand years older than the oldest Hebrew copies previously known, agreeing with them in substance while carrying some 2,600 mostly orthographic variants[^292][^293][^294].
-  - **Biblical canon**: Evidence for established Hebrew scriptures before Christ[^295][^296][^297][^298].
-  - **Nash Papyrus**: Ten Commandments from 2nd century BC[^299][^300][^301]
-  - **Aleppo Codex**: Medieval manuscript matching ancient texts[^302][^303][^304]
+- **Dead Sea Scrolls**: Push the manuscript evidence for the Hebrew Bible back by roughly a thousand years[^285][^286][^287][^288]. The scrolls agree with the medieval Masoretic Text closely, with differences that are overwhelmingly spelling and word order, though the biblical manuscripts among them represent several text traditions rather than one, about 60 percent of them proto-Masoretic[^289][^290][^291].
+  - **Ketef Hinnom Silver Scrolls**: Two rolled silver amulets discovered in Jerusalem in 1979, paleographically dated to c. 600 BC[^292][^293][^294]. They contain a variation of the Priestly Blessing (Numbers 6:24-26) and represent the **oldest surviving fragments of a biblical text ever found**, predating the Dead Sea Scrolls by several centuries.
+  - **Isaiah Scroll**: A complete scroll of Isaiah a thousand years older than the oldest Hebrew copies previously known, agreeing with them in substance while carrying some 2,600 mostly orthographic variants[^295][^296][^297].
+  - **Biblical canon**: Evidence for established Hebrew scriptures before Christ[^298][^299][^300][^301].
+  - **Nash Papyrus**: Ten Commandments from 2nd century BC[^302][^303][^304]
+  - **Aleppo Codex**: Medieval manuscript matching ancient texts[^305][^306][^307]
 
 <?viz img/ketef-hinnom?>
 
@@ -446,16 +447,16 @@ Non-Christian writers of the ancient world attest Jesus's existence[^202][^203][
       content: `
 **The Shroud of Turin**
 
-The Shroud of Turin is a linen cloth bearing the faint image of a crucified man. It is one of the most intensely studied and debated artifacts in the world.[^305][^306][^307] 
+The Shroud of Turin is a linen cloth bearing the faint image of a crucified man. It is one of the most intensely studied and debated artifacts in the world.[^308][^309][^310] 
 
 <?viz img/shroud-face?>
 
 
-- **Image & Physical Analysis (STURP, 1978)**: The Shroud of Turin Research Project (STURP) concluded the image was *not* a painting, scorch, or stain, as the image-forming substance has no pigment and resides only on the topmost micro-fibers[^308][^309][^310][^311]. They also found the image contains unique three-dimensional spatial information.
-  - **Contradictory Dating 1: Radiocarbon (1988)**: The most notable test, published in *Nature*, used radiocarbon dating on samples from a corner of the cloth. The results dated the linen to the medieval period (1260-1390 AD)[^312][^313][^314][^315].
-  - **Contradictory Dating 2: WAXS (2022)**: A newer study by Dr. Liberato De Caro, using Wide-Angle X-ray Scattering (WAXS) to analyze the natural aging of cellulose, dated a thread taken near the 1988 radiocarbon sampling area to approximately 2,000 years ago, consistent with a 1st-century origin[^316]. The technique has not been independently replicated on the Shroud, and its result assumes the cloth was kept at an average of about 20 to 22.5 °C through some thirteen centuries of unknown history, a storage history that cannot be checked; De Caro himself has called for X-ray measurements by several laboratories[^317].
-  - **The Sample Controversy**: Proponents of the 1st-century date argue the 1988 C-14 test was flawed because its sample was taken from an outer corner that was "invisibly re-woven" or patched during the medieval period (e.g., after a 1532 fire), making the sample unrepresentative of the original cloth[^318][^319][^320][^321]. A 2010 re-examination of a surviving piece of the dated sample by Freer-Waters and Jull found no evidence of coatings or dyes, and their observations were consistent with it coming from the main cloth, so the question remains disputed[^322].
-  - **Botanical Evidence (Pollen)**: Analysis has identified numerous pollen grains, some of which have been claimed to be from plant species unique to the Judea/Jerusalem region[^323][^324][^325]. This evidence, like the shroud itself, remains highly debated.
+- **Image & Physical Analysis (STURP, 1978)**: The Shroud of Turin Research Project (STURP) concluded the image was *not* a painting, scorch, or stain, as the image-forming substance has no pigment and resides only on the topmost micro-fibers[^311][^312][^313][^314]. They also found the image contains unique three-dimensional spatial information.
+  - **Contradictory Dating 1: Radiocarbon (1988)**: The most notable test, published in *Nature*, used radiocarbon dating on samples from a corner of the cloth. The results dated the linen to the medieval period (1260-1390 AD)[^315][^316][^317][^318].
+  - **Contradictory Dating 2: WAXS (2022)**: A newer study by Dr. Liberato De Caro, using Wide-Angle X-ray Scattering (WAXS) to analyze the natural aging of cellulose, dated a thread taken near the 1988 radiocarbon sampling area to approximately 2,000 years ago, consistent with a 1st-century origin[^319]. The technique has not been independently replicated on the Shroud, and its result assumes the cloth was kept at an average of about 20 to 22.5 °C through some thirteen centuries of unknown history, a storage history that cannot be checked; De Caro himself has called for X-ray measurements by several laboratories[^320].
+  - **The Sample Controversy**: Proponents of the 1st-century date argue the 1988 C-14 test was flawed because its sample was taken from an outer corner that was "invisibly re-woven" or patched during the medieval period (e.g., after a 1532 fire), making the sample unrepresentative of the original cloth[^321][^322][^323][^324]. A 2010 re-examination of a surviving piece of the dated sample by Freer-Waters and Jull found no evidence of coatings or dyes, and their observations were consistent with it coming from the main cloth, so the question remains disputed[^325].
+  - **Botanical Evidence (Pollen)**: Analysis has identified numerous pollen grains, some of which have been claimed to be from plant species unique to the Judea/Jerusalem region[^326][^327][^328]. This evidence, like the shroud itself, remains highly debated.
 `
     }
   ],
@@ -739,53 +740,56 @@ The Shroud of Turin is a linen cloth bearing the faint image of a crucified man.
     "276. [Wikipedia] 'Papyrus 66.' https://en.wikipedia.org/wiki/Papyrus_66",
     "277. [Wikipedia] 'Papyrus 75.' https://en.wikipedia.org/wiki/Papyrus_75",
     "278. [Wikipedia] 'Biblical Manuscript.' https://en.wikipedia.org/wiki/Biblical_manuscript",
-    "279. [Academic] INTF, University of Munster. 'Kurzgefasste Liste of Greek New Testament Manuscripts.' https://ntvmr.uni-muenster.de/liste",
-    "280. [Wikipedia] 'Institute for New Testament Textual Research.' https://en.wikipedia.org/wiki/Institute_for_New_Testament_Textual_Research",
-    "281. [Academic] Bart Ehrman. 'The Greek Manuscripts of the New Testament.' https://ehrmanblog.org/the-greek-manuscripts-of-the-new-testament/",
-    "282. [Archaeology] Dead Sea Scrolls Foundation. 'Introduction.' https://www.deadseascrolls.org.il/learn-about-the-scrolls/introduction",
-    "283. [Academic] VanderKam. Dead Sea Scrolls. Oxford Research Encyclopedia of Religion, 2025. https://doi.org/10.1093/acrefore/9780199340378.013.1059",
-    "284. [Encyclopedia] Encyclopaedia Britannica. 'Dead Sea Scrolls.' https://www.britannica.com/topic/Dead-Sea-Scrolls",
-    "285. [Wikipedia] 'Dead Sea Scrolls.' https://en.wikipedia.org/wiki/Dead_Sea_Scrolls",
-    "286. [Apologetics] Cold Case Christianity. 'Reliability of the Old Testament.' https://coldcasechristianity.com/writings/establishing-the-reliability-of-the-old-testament-a-timely-test-of-transmission/",
-    "287. [Academic] Text and Canon Institute. 'How Much Can the Most Famous Dead Sea Scroll Prove?.' https://textandcanon.org/how-much-can-the-most-famous-dead-sea-scroll-prove/",
-    "288. [Wikipedia] 'Masoretic Text.' https://en.wikipedia.org/wiki/Masoretic_Text",
-    "289. [Wikipedia] 'Ketef Hinnom Scrolls.' https://en.wikipedia.org/wiki/Ketef_Hinnom_scrolls",
-    "290. [Archaeology] Associates for Biblical Research. 'The Blessing of the Silver Scrolls.' https://biblearchaeology.org/research-articles/the-blessing-of-the-silver-scrolls/",
-    "291. [Academic] Center for Online Judaic Studies. 'Silver Scroll Amulets from Ketef Hinnom, c. 600 BCE.' https://cojs.org/silver_scroll_amulets_from_ketef_hinnom-_c-_600_bce/",
-    "292. [Wikipedia] 'Isaiah Scroll.' https://en.wikipedia.org/wiki/Isaiah_Scroll",
-    "293. [Archaeology] The Israel Museum, Jerusalem. 'The Digital Dead Sea Scrolls: The Great Isaiah Scroll.' http://dss.collections.imj.org.il/isaiah",
-    "294. [Lexicon] Ancient Hebrew Research Center. 'The Great Isaiah Scroll and the Masoretic Text.' https://www.ancient-hebrew.org/dss/great-isaiah-scroll-and-the-masoretic-text.htm",
-    "295. [Apologetics] Logos. 'Dead Sea Scrolls and the Canon.' https://www.logos.com/grow/dead-sea-scrolls-answer-canon-question",
-    "296. [Encyclopedia] 'BIBLE CANON.' Jewish Encyclopedia (1906). https://jewishencyclopedia.com/view.jsp?artid=1025&letter=B&search=Bible%20canon",
-    "297. [Encyclopedia] Encyclopaedia Britannica. 'Biblical Literature.' https://www.britannica.com/topic/biblical-literature",
-    "298. [Wikipedia] 'Development of the Hebrew Bible canon.' https://en.wikipedia.org/wiki/Development_of_the_Hebrew_Bible_canon",
-    "299. [Academic] Cambridge Digital Library. 'Hebrew Manuscripts: Nash Papyrus.' https://cudl.lib.cam.ac.uk/view/MS-OR-00233/1",
-    "300. [Wikipedia] 'Nash Papyrus.' https://en.wikipedia.org/wiki/Nash_Papyrus",
-    "301. [Reference] History of Information. 'The Nash Fragment of the Ten Commandments.' https://www.historyofinformation.com/detail.php?id=2412",
-    "302. [Wikipedia] 'Aleppo Codex.' https://en.wikipedia.org/wiki/Aleppo_Codex",
-    "303. [Reference] The Aleppo Codex. 'The Aleppo Codex Online.' https://www.aleppocodex.org/",
-    "304. [Encyclopedia] Encyclopaedia Britannica. 'Aleppo Codex.' https://www.britannica.com/topic/Aleppo-Codex",
-    "305. [Academic] Shroud.com. 'Dating The Shroud Of Turin: Weighing All The Evidence.' https://www.shroud.com/pdfs/stlschneiderpaper.pdf",
-    "306. [Wikipedia] 'Shroud of Turin.' https://en.wikipedia.org/wiki/Shroud_of_Turin",
-    "307. [Encyclopedia] Encyclopaedia Britannica. 'Shroud of Turin.' https://www.britannica.com/topic/Shroud-of-Turin",
-    "308. [Academic] Schwortz, B. 'The Shroud of Turin Research Project 1978 Scientific Examination.' https://www.shroud.com/pdfs/schwortz2p.pdf",
-    "309. [Wikipedia] 'Shroud of Turin Research Project.' https://en.wikipedia.org/wiki/Shroud_of_Turin_Research_Project",
-    "310. [Academic] Rogers and Arnoldi, Melanoidins vol. 4. 'The Shroud of Turin: An Amino-Carbonyl Reaction May Explain the Image Formation.' https://www.shroud.com/pdfs/rogers7.pdf",
-    "311. [Academic] The Medieval Shroud. 'STURP Revisited.' https://medievalshroud.com/sturp-revisited/",
-    "312. [Academic] Damon PE et al. Radiocarbon dating of the Shroud of Turin. Nature, 1989. Reproduced at shroud.com. https://www.shroud.com/nature.htm",
-    "313. [Academic] Nature. 'Damon. Radiocarbon Dating of the Shroud of Turin (1989).' https://www.nature.com/articles/337611a0",
-    "314. [Wikipedia] 'History of the Shroud of Turin.' https://en.wikipedia.org/wiki/History_of_the_Shroud_of_Turin",
-    "315. [Wikipedia] 'Radiocarbon dating of the Shroud of Turin.' https://en.wikipedia.org/wiki/Radiocarbon_dating_of_the_Shroud_of_Turin",
-    "316. [Academic] De Caro, L. et al. (2022). 'X-ray dating of a sample of the Turin Shroud'. Heritage, 5(2), 860-870. https://www.mdpi.com/2571-9408/5/2/860",
-    "317. [News] National Catholic Register. 'New Scientific Technique Dates Shroud of Turin to Around the Time of Christ's Death and Resurrection' (interview with Liberato De Caro, 2022). https://www.ncregister.com/interview/new-scientific-technique-dates-shroud-of-turin-to-around-the-time-of-christ-s-death-and-resurrection",
-    "318. [Academic] Journal of Archaeological Science, Reports. 'An Instructive Inter-Laboratory Comparison: The 1988 Radiocarbon Dating of the Shroud of Turin.' https://www.sciencedirect.com/science/article/pii/S2352409X19301865",
-    "319. [Academic] Entropy. 'Di Lazzaro, P. et al. Statistical and Proactive Analysis of an Inter-Laboratory Comparison: The Radiocarbon Dating of the Shroud of Turin (2020).' https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7597180/",
-    "320. [Academic] Advances in Social Sciences Research Journal. 'Revisiting the Analysis of 1988 Radiocarbon Dating of the Shroud of Turin.' https://journals.scholarpublishing.org/index.php/ASSRJ/article/view/3418",
-    "321. [Academic] ResearchGate. 'Casabianca. Radiocarbon Dating of the Turin Shroud: New Evidence from Raw Data.' https://www.researchgate.net/publication/331956466_Radiocarbon_Dating_of_the_Turin_Shroud_New_Evidence_from_Raw_Data",
-    "322. [Academic] Radiocarbon 52(4). 'Freer-Waters, R. and Jull, A. J. T. Investigating a Dated Piece of the Shroud of Turin (2010).' https://www.cambridge.org/core/journals/radiocarbon/article/investigating-a-dated-piece-of-the-shroud-of-turin/8CC26C322198300E051C49A0BA5B96D9",
-    "323. [Reference] Center for Inquiry. 'Pollens on the 'Shroud': A Study in Deception.' https://centerforinquiry.s3.amazonaws.com/wp-content/uploads/sites/29/1994/07/22165128/p45.pdf",
-    "324. [Academic] Shroud.com. 'Pollen Grains on the Shroud of Turin.' https://www.shroud.com/pdfs/ssi10part4.pdf",
-    "325. [Wikipedia] 'Max Frei.' https://en.wikipedia.org/wiki/Max_Frei"
+    "279. [Wikipedia] 'Papyrus 98.' The previously known portion, Revelation 1:13 to 2:1. https://en.wikipedia.org/wiki/Papyrus_98",
+    "280. [News] Arkeonews. 'Jesus' Message to Ephesus Discovered on the Back of a Roman-Era Land Deed' (2026). https://arkeonews.net/jesus-message-to-ephesus-discovered-on-the-back-of-a-roman-era-land-deed/",
+    "281. [News] National Geographic. Candida Moss, 'These 2026 Discoveries Shed New Light on the Bible' (2026). https://www.nationalgeographic.com/newsletters/article/biblical-archaeology-discoveries-2026-stones-bones",
+    "282. [Academic] INTF, University of Munster. 'Kurzgefasste Liste of Greek New Testament Manuscripts.' https://ntvmr.uni-muenster.de/liste",
+    "283. [Wikipedia] 'Institute for New Testament Textual Research.' https://en.wikipedia.org/wiki/Institute_for_New_Testament_Textual_Research",
+    "284. [Academic] Bart Ehrman. 'The Greek Manuscripts of the New Testament.' https://ehrmanblog.org/the-greek-manuscripts-of-the-new-testament/",
+    "285. [Archaeology] Dead Sea Scrolls Foundation. 'Introduction.' https://www.deadseascrolls.org.il/learn-about-the-scrolls/introduction",
+    "286. [Academic] VanderKam. Dead Sea Scrolls. Oxford Research Encyclopedia of Religion, 2025. https://doi.org/10.1093/acrefore/9780199340378.013.1059",
+    "287. [Encyclopedia] Encyclopaedia Britannica. 'Dead Sea Scrolls.' https://www.britannica.com/topic/Dead-Sea-Scrolls",
+    "288. [Wikipedia] 'Dead Sea Scrolls.' https://en.wikipedia.org/wiki/Dead_Sea_Scrolls",
+    "289. [Apologetics] Cold Case Christianity. 'Reliability of the Old Testament.' https://coldcasechristianity.com/writings/establishing-the-reliability-of-the-old-testament-a-timely-test-of-transmission/",
+    "290. [Academic] Text and Canon Institute. 'How Much Can the Most Famous Dead Sea Scroll Prove?.' https://textandcanon.org/how-much-can-the-most-famous-dead-sea-scroll-prove/",
+    "291. [Wikipedia] 'Masoretic Text.' https://en.wikipedia.org/wiki/Masoretic_Text",
+    "292. [Wikipedia] 'Ketef Hinnom Scrolls.' https://en.wikipedia.org/wiki/Ketef_Hinnom_scrolls",
+    "293. [Archaeology] Associates for Biblical Research. 'The Blessing of the Silver Scrolls.' https://biblearchaeology.org/research-articles/the-blessing-of-the-silver-scrolls/",
+    "294. [Academic] Center for Online Judaic Studies. 'Silver Scroll Amulets from Ketef Hinnom, c. 600 BCE.' https://cojs.org/silver_scroll_amulets_from_ketef_hinnom-_c-_600_bce/",
+    "295. [Wikipedia] 'Isaiah Scroll.' https://en.wikipedia.org/wiki/Isaiah_Scroll",
+    "296. [Archaeology] The Israel Museum, Jerusalem. 'The Digital Dead Sea Scrolls: The Great Isaiah Scroll.' http://dss.collections.imj.org.il/isaiah",
+    "297. [Lexicon] Ancient Hebrew Research Center. 'The Great Isaiah Scroll and the Masoretic Text.' https://www.ancient-hebrew.org/dss/great-isaiah-scroll-and-the-masoretic-text.htm",
+    "298. [Apologetics] Logos. 'Dead Sea Scrolls and the Canon.' https://www.logos.com/grow/dead-sea-scrolls-answer-canon-question",
+    "299. [Encyclopedia] 'BIBLE CANON.' Jewish Encyclopedia (1906). https://jewishencyclopedia.com/view.jsp?artid=1025&letter=B&search=Bible%20canon",
+    "300. [Encyclopedia] Encyclopaedia Britannica. 'Biblical Literature.' https://www.britannica.com/topic/biblical-literature",
+    "301. [Wikipedia] 'Development of the Hebrew Bible canon.' https://en.wikipedia.org/wiki/Development_of_the_Hebrew_Bible_canon",
+    "302. [Academic] Cambridge Digital Library. 'Hebrew Manuscripts: Nash Papyrus.' https://cudl.lib.cam.ac.uk/view/MS-OR-00233/1",
+    "303. [Wikipedia] 'Nash Papyrus.' https://en.wikipedia.org/wiki/Nash_Papyrus",
+    "304. [Reference] History of Information. 'The Nash Fragment of the Ten Commandments.' https://www.historyofinformation.com/detail.php?id=2412",
+    "305. [Wikipedia] 'Aleppo Codex.' https://en.wikipedia.org/wiki/Aleppo_Codex",
+    "306. [Reference] The Aleppo Codex. 'The Aleppo Codex Online.' https://www.aleppocodex.org/",
+    "307. [Encyclopedia] Encyclopaedia Britannica. 'Aleppo Codex.' https://www.britannica.com/topic/Aleppo-Codex",
+    "308. [Academic] Shroud.com. 'Dating The Shroud Of Turin: Weighing All The Evidence.' https://www.shroud.com/pdfs/stlschneiderpaper.pdf",
+    "309. [Wikipedia] 'Shroud of Turin.' https://en.wikipedia.org/wiki/Shroud_of_Turin",
+    "310. [Encyclopedia] Encyclopaedia Britannica. 'Shroud of Turin.' https://www.britannica.com/topic/Shroud-of-Turin",
+    "311. [Academic] Schwortz, B. 'The Shroud of Turin Research Project 1978 Scientific Examination.' https://www.shroud.com/pdfs/schwortz2p.pdf",
+    "312. [Wikipedia] 'Shroud of Turin Research Project.' https://en.wikipedia.org/wiki/Shroud_of_Turin_Research_Project",
+    "313. [Academic] Rogers and Arnoldi, Melanoidins vol. 4. 'The Shroud of Turin: An Amino-Carbonyl Reaction May Explain the Image Formation.' https://www.shroud.com/pdfs/rogers7.pdf",
+    "314. [Academic] The Medieval Shroud. 'STURP Revisited.' https://medievalshroud.com/sturp-revisited/",
+    "315. [Academic] Damon PE et al. Radiocarbon dating of the Shroud of Turin. Nature, 1989. Reproduced at shroud.com. https://www.shroud.com/nature.htm",
+    "316. [Academic] Nature. 'Damon. Radiocarbon Dating of the Shroud of Turin (1989).' https://www.nature.com/articles/337611a0",
+    "317. [Wikipedia] 'History of the Shroud of Turin.' https://en.wikipedia.org/wiki/History_of_the_Shroud_of_Turin",
+    "318. [Wikipedia] 'Radiocarbon dating of the Shroud of Turin.' https://en.wikipedia.org/wiki/Radiocarbon_dating_of_the_Shroud_of_Turin",
+    "319. [Academic] De Caro, L. et al. (2022). 'X-ray dating of a sample of the Turin Shroud'. Heritage, 5(2), 860-870. https://www.mdpi.com/2571-9408/5/2/860",
+    "320. [News] National Catholic Register. 'New Scientific Technique Dates Shroud of Turin to Around the Time of Christ's Death and Resurrection' (interview with Liberato De Caro, 2022). https://www.ncregister.com/interview/new-scientific-technique-dates-shroud-of-turin-to-around-the-time-of-christ-s-death-and-resurrection",
+    "321. [Academic] Journal of Archaeological Science, Reports. 'An Instructive Inter-Laboratory Comparison: The 1988 Radiocarbon Dating of the Shroud of Turin.' https://www.sciencedirect.com/science/article/pii/S2352409X19301865",
+    "322. [Academic] Entropy. 'Di Lazzaro, P. et al. Statistical and Proactive Analysis of an Inter-Laboratory Comparison: The Radiocarbon Dating of the Shroud of Turin (2020).' https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7597180/",
+    "323. [Academic] Advances in Social Sciences Research Journal. 'Revisiting the Analysis of 1988 Radiocarbon Dating of the Shroud of Turin.' https://journals.scholarpublishing.org/index.php/ASSRJ/article/view/3418",
+    "324. [Academic] ResearchGate. 'Casabianca. Radiocarbon Dating of the Turin Shroud: New Evidence from Raw Data.' https://www.researchgate.net/publication/331956466_Radiocarbon_Dating_of_the_Turin_Shroud_New_Evidence_from_Raw_Data",
+    "325. [Academic] Radiocarbon 52(4). 'Freer-Waters, R. and Jull, A. J. T. Investigating a Dated Piece of the Shroud of Turin (2010).' https://www.cambridge.org/core/journals/radiocarbon/article/investigating-a-dated-piece-of-the-shroud-of-turin/8CC26C322198300E051C49A0BA5B96D9",
+    "326. [Reference] Center for Inquiry. 'Pollens on the 'Shroud': A Study in Deception.' https://centerforinquiry.s3.amazonaws.com/wp-content/uploads/sites/29/1994/07/22165128/p45.pdf",
+    "327. [Academic] Shroud.com. 'Pollen Grains on the Shroud of Turin.' https://www.shroud.com/pdfs/ssi10part4.pdf",
+    "328. [Wikipedia] 'Max Frei.' https://en.wikipedia.org/wiki/Max_Frei"
   ],
-  lastUpdated: "30-10-2026",
+  lastUpdated: "29-12-2026",
 }
